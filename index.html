@@ -722,7 +722,8 @@ h2 { font: 400 32px/1 var(--display); text-transform: uppercase; margin: 0; lett
   $("club-skip").onclick = () => { if (clubMode === "pick") { myClub = "none"; store.set("myclub", myClub); } renderHome(); };
 
   // ---------- buy ----------
-  // Payments aren't live yet: the buttons explain that, and a discount code unlocks everything.
+  // In the Android app packs are bought through Google Play. On the website payments aren't
+  // available: the buttons explain that, and a discount code unlocks everything.
   let buying = null;
   function renderBuy(c) {
     buying = c;
@@ -750,7 +751,9 @@ h2 { font: 400 32px/1 var(--display); text-transform: uppercase; margin: 0; lett
   const saveOwned = () => store.set("owned", [...owned]);
   async function purchase(sku, unlockId) {
     if (!window.Billing?.available) return notLive();
-    if (await window.Billing.buy(sku)) {
+    const result = await window.Billing.buy(sku);
+    if (result === "pending") { toast("Payment pending. The pack unlocks once Google confirms it."); return; }
+    if (result) {
       owned.add(unlockId); saveOwned();
       track("purchase", sku);
       toast("Unlocked. Enjoy.");
