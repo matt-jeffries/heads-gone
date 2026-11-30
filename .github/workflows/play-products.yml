@@ -1,0 +1,22 @@
+name: Create Play products
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Dry run (only list what would be created)"
+        type: boolean
+        default: true
+permissions:
+  contents: read
+jobs:
+  create:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+        with: { persist-credentials: false }
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with: { node-version: 20 }
+      - run: node scripts/create-play-products.mjs
+        env:
+          GOOGLE_SERVICE_ACCOUNT: ${{ secrets.GOOGLE_SERVICE_ACCOUNT }}
+          DRY_RUN: ${{ inputs.dry_run }}

@@ -1,4 +1,6 @@
 // Totals for the last N days, for Matt only: /api/stats?key=<STATS_KEY>&days=30
+import { tooMany, sameSecret } from "./_guard.mjs";
+
 const EVENTS = ["open", "turn", "finish", "buy_view", "purchase", "code", "myclub", "error"];
 const LABELS = { open: "App opened", turn: "Turns played", finish: "Games finished", buy_view: "Buy screen opened",
   purchase: "Purchases", code: "Discount code used", myclub: "Picked as my club", error: "Game errors" };
@@ -6,8 +8,12 @@ const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&l
 
 export default async function handler(req, res) {
   res.setHeader("Cache-Control", "no-store");
+  res.setHeader("Referrer-Policy", "no-referrer");
+  res.setHeader("X-Robots-Tag", "noindex");
+  // The key must be long and random (24+ characters) so it can't be guessed; 10 tries a minute.
   const want = process.env.STATS_KEY;
-  if (!want || req.query.key !== want) return res.status(404).send("Not found");
+  if (tooMany(req, "stats", 10)) return res.status(429).send("Slow down");
+  if (!want || want.length < 24 || !sameSecret(req.query.key, want)) return res.status(404).send("Not found");
   const url = process.env.KV_REST_API_URL || process.env.UPSTASH_REDIS_REST_URL;
   const token = process.env.KV_REST_API_TOKEN || process.env.UPSTASH_REDIS_REST_TOKEN;
   if (!url || !token) return res.status(500).send("Storage isn't connected yet.");
