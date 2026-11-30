@@ -4,6 +4,7 @@
 // service account invited in Play Console with "View financial data" and
 // "Manage orders and subscriptions". Nothing about the player is stored.
 import { createSign } from "node:crypto";
+import { tooMany, foreignOrigin } from "./_guard.mjs";
 
 const PACKAGE = "app.headsgone";
 const ITEM = /^(pack_[a-z0-9_-]{1,40}|all_clubs)$/;
@@ -14,18 +15,6 @@ const TOKEN = /^[A-Za-z0-9][A-Za-z0-9._-]{19,499}$/;
 
 let cached = null; // { token, expires }
 
-// A light brake on anyone hammering this endpoint (it spends our Google API quota). Counts per
-// caller per minute, in memory only, so nothing is stored; each server instance counts separately.
-const LIMIT = 120, hits = new Map();
-function tooMany(req) {
-  const who = String(req.headers?.["x-forwarded-for"] || req.socket?.remoteAddress || "").split(",")[0].trim();
-  const minute = Math.floor(Date.now() / 60000);
-  if (hits.size > 5000) hits.clear();
-  const k = minute + "|" + who, n = (hits.get(k) || 0) + 1;
-  hits.set(k, n);
-  for (const key of hits.keys()) if (!key.startsWith(minute + "|")) hits.delete(key);
-  return n > LIMIT;
-}
 const b64url = (s) => Buffer.from(s).toString("base64url");
 
 async function accessToken() {
@@ -52,11 +41,12 @@ async function accessToken() {
 export default async function handler(req, res) {
   res.setHeader("Cache-Control", "no-store");
   if (req.method !== "POST") return res.status(405).end();
+  if (foreignOrigin(req)) return res.status(403).json({ ok: false, error: "forbidden" });
   let body = req.body;
   if (typeof body === "string") { try { body = JSON.parse(body); } catch { body = null; } }
   const itemId = String(body?.itemId ?? ""), token = String(body?.purchaseToken ?? "");
   if (!ITEM.test(itemId) || !TOKEN.test(token)) return res.status(400).json({ ok: false, error: "bad request" });
-  if (tooMany(req)) return res.status(429).json({ ok: false, error: "slow down" });
+  if (tooMany(req, "verify", 120)) return res.status(429).json({ ok: false, error: "slow down" });
   if (!process.env.GOOGLE_SERVICE_ACCOUNT) return res.status(503).json({ ok: false, error: "not configured" });
 
   try {

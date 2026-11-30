@@ -12,6 +12,9 @@ const { chromium } = require("playwright");
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const LIVE = "https://headsgone.app";
 const TYPES = { ".html": "text/html", ".js": "text/javascript", ".json": "application/json", ".webmanifest": "application/manifest+json", ".png": "image/png" };
+// The site's real security headers (CSP etc.), so the tests fail if they ever block the game.
+const SITE_HEADERS = Object.fromEntries(JSON.parse(await readFile(path.join(ROOT, "vercel.json"), "utf8"))
+  .headers.find((h) => h.source === "/(.*)").headers.map((h) => [h.key, h.value]));
 const CATALOG = { pack_magpies: "0.99", all_clubs: "4.99" };   // pack_chelsea etc. deliberately not on sale
 
 let browser;
@@ -37,7 +40,7 @@ async function launch({ app = true, play = {}, storage = {}, verify = "ok", orig
     }
     if (u.origin !== origin) return route.abort();
     const file = path.join(ROOT, u.pathname === "/" ? "index.html" : decodeURIComponent(u.pathname));
-    try { route.fulfill({ status: 200, contentType: TYPES[path.extname(file)] || "application/octet-stream", body: await readFile(file) }); }
+    try { route.fulfill({ status: 200, headers: SITE_HEADERS, contentType: TYPES[path.extname(file)] || "application/octet-stream", body: await readFile(file) }); }
     catch { route.fulfill({ status: 404 }); }
   });
   await addPage(st, { app, play, storage, noPlay });
@@ -49,6 +52,7 @@ async function addPage(st, { app, play = {}, storage, noPlay }) {
   const page = st.page = await st.ctx.newPage();
   st.errors = [];
   page.on("pageerror", (e) => st.errors.push(e.message));
+  page.on("console", (m) => { if (/Content Security Policy|Permissions policy/i.test(m.text())) st.errors.push(m.text()); });
   if (app) {
     await page.addInitScript(() => Object.defineProperty(Document.prototype, "referrer", { get: () => "android-app://app.headsgone/" }));
     if (!noPlay) await page.addInitScript({ path: path.join(ROOT, "tests/fake-play.js") });
@@ -274,4 +278,22 @@ test("?unlock is ignored on the live site but works on previews", async () => {
   const preview = await launch({ app: false, origin: "https://preview.example", url: "/?unlock" });
   assert.match(await packLabel(preview, "The Magpies"), /players$/);
   await done(preview);
+});
+
+test("security headers don't break a full game", async () => {
+  const st = await launch({ app: false });
+  await st.page.locator("#home button", { hasText: "Mixed Bag" }).first().click(); await settle(st, 200);
+  await st.page.click("#pack-play"); await settle(st, 300);
+  await st.page.evaluate(() => { const g = document.getElementById("go"); g.hidden = false; g.click(); });
+  await settle(st, 4500);   // countdown
+  assert.equal(await screen(st), "play");
+  assert.ok((await st.page.textContent("#card-name")).trim().length > 1, "a player's name is showing");
+  await done(st);
+});
+
+test("security headers don't break the full-time animation", async () => {
+  const st = await launch({ app: false, url: "/#fulltime" });
+  await settle(st, 2500);
+  assert.equal(await screen(st), "demo");
+  await done(st);
 });

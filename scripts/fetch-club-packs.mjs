@@ -45,7 +45,9 @@ LIMIT 50`;
       { headers: { "User-Agent": UA, Accept: "application/sparql-results+json" } });
     if (res.ok) {
       const j = await res.json();
-      return [...new Set(j.results.bindings.map((b) => b.pLabel.value).filter((n) => !/^Q\d+$/.test(n)))];
+      return [...new Set(j.results.bindings.map((b) => b.pLabel.value).filter((n) => !/^Q\d+$/.test(n))
+        // Wikidata is open to edits: keep only things that look like a person's name.
+        .filter((n) => n.length <= 40 && /^[\p{L}\p{M}][\p{L}\p{M} .,'’-]*$/u.test(n)))];
     }
     await wait(5000 * (attempt + 1));
   }

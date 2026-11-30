@@ -30,3 +30,10 @@ The discount code works on the website only; in the Android app, packs open only
 covers the server check with Google faked; `tests/billing.test.mjs` drives the game in Chromium with a fake Google Play
 (`tests/fake-play.js`): buying, cancelling, pending, refunds, restores, network failures and the website/app split.
 They run on every pull request (`.github/workflows/tests.yml`).
+
+## Security
+- `vercel.json` sets the security headers (CSP, HSTS, framing, permissions). The browser tests run under the same headers, so a change that the CSP would block fails the tests.
+- `api/_guard.mjs`: per-caller rate limits (memory only), refusing other websites' requests, and constant-time secret checks for the API functions.
+- `STATS_KEY` must be 24+ random characters or the stats page stays hidden.
+- `.vercelignore` keeps tests, scripts, docs and workflows off the live site.
+- Workflow actions are pinned to exact commits.
