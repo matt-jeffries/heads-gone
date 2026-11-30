@@ -1,7 +1,7 @@
 // Checks a Google Play purchase and acknowledges it. Play refunds any purchase that isn't
 // acknowledged within three days, so the app calls this after every buy and on every launch.
 // Needs one env var in Vercel: GOOGLE_SERVICE_ACCOUNT, the whole JSON key of a Google Cloud
-// service account that has been invited in Play Console with "View financial data" and
+// service account invited in Play Console with "View financial data" and
 // "Manage orders and subscriptions". Nothing about the player is stored.
 import { createSign } from "node:crypto";
 
@@ -9,7 +9,23 @@ const PACKAGE = "app.headsgone";
 const ITEM = /^(pack_[a-z0-9_-]{1,40}|all_clubs)$/;
 const API = `https://androidpublisher.googleapis.com/androidpublisher/v3/applications/${PACKAGE}/purchases/products`;
 
+// Google's tokens are long strings of letters, digits, dots, dashes and underscores.
+const TOKEN = /^[A-Za-z0-9][A-Za-z0-9._-]{19,499}$/;
+
 let cached = null; // { token, expires }
+
+// A light brake on anyone hammering this endpoint (it spends our Google API quota). Counts per
+// caller per minute, in memory only, so nothing is stored; each server instance counts separately.
+const LIMIT = 120, hits = new Map();
+function tooMany(req) {
+  const who = String(req.headers?.["x-forwarded-for"] || req.socket?.remoteAddress || "").split(",")[0].trim();
+  const minute = Math.floor(Date.now() / 60000);
+  if (hits.size > 5000) hits.clear();
+  const k = minute + "|" + who, n = (hits.get(k) || 0) + 1;
+  hits.set(k, n);
+  for (const key of hits.keys()) if (!key.startsWith(minute + "|")) hits.delete(key);
+  return n > LIMIT;
+}
 const b64url = (s) => Buffer.from(s).toString("base64url");
 
 async function accessToken() {
@@ -39,7 +55,8 @@ export default async function handler(req, res) {
   let body = req.body;
   if (typeof body === "string") { try { body = JSON.parse(body); } catch { body = null; } }
   const itemId = String(body?.itemId ?? ""), token = String(body?.purchaseToken ?? "");
-  if (!ITEM.test(itemId) || !/^[\w.:-]{10,500}$/.test(token)) return res.status(400).json({ ok: false, error: "bad request" });
+  if (!ITEM.test(itemId) || !TOKEN.test(token)) return res.status(400).json({ ok: false, error: "bad request" });
+  if (tooMany(req)) return res.status(429).json({ ok: false, error: "slow down" });
   if (!process.env.GOOGLE_SERVICE_ACCOUNT) return res.status(503).json({ ok: false, error: "not configured" });
 
   try {
@@ -49,6 +66,8 @@ export default async function handler(req, res) {
     if (r.status === 400 || r.status === 404 || r.status === 410) return res.status(200).json({ ok: false, state: "invalid" });
     if (!r.ok) throw new Error("get " + r.status);
     const p = await r.json();
+    // A real token for a different (cheaper) product doesn't count for this one.
+    if (p.productId && p.productId !== itemId) return res.status(200).json({ ok: false, state: "invalid" });
     // purchaseState: 0 purchased, 1 cancelled, 2 pending (e.g. paying cash at a shop).
     if (p.purchaseState === 2) return res.status(200).json({ ok: false, state: "pending" });
     if (p.purchaseState !== 0) return res.status(200).json({ ok: false, state: "cancelled" });

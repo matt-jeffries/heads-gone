@@ -22,3 +22,11 @@ After each purchase, and on every launch, the app sends the purchase token to `a
 Google Play Developer API and acknowledges it (Play refunds anything not acknowledged within three days).
 That function needs the Vercel env var `GOOGLE_SERVICE_ACCOUNT` (the service account's JSON key). The PWABuilder Android
 package must be built with Google Play Billing switched on.
+Purchases are remembered per device (`whoareya:purchases`) so a refunded purchase locks again on a later launch.
+The discount code works on the website only; in the Android app, packs open only through Play purchases.
+
+## Tests
+`node --test --test-concurrency=1 tests/*.test.mjs` (needs `npm i --no-save playwright` and Chromium). `tests/verify.test.mjs`
+covers the server check with Google faked; `tests/billing.test.mjs` drives the game in Chromium with a fake Google Play
+(`tests/fake-play.js`): buying, cancelling, pending, refunds, restores, network failures and the website/app split.
+They run on every pull request (`.github/workflows/tests.yml`).

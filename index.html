@@ -494,8 +494,15 @@ h2 { font: 400 32px/1 var(--display); text-transform: uppercase; margin: 0; lett
       blurb: `Heroes of ${club.place}`, players: list });
   }
   // Mixed Bag and the packs marked free are open to everyone; the rest are Pro packs.
-  // ?unlock in the URL opens everything, for testing.
-  const UNLOCKED = new URLSearchParams(location.search).has("unlock");
+  // ?unlock in the URL opens everything, for testing. Not on the live site.
+  const UNLOCKED = location.hostname !== "headsgone.app" && new URLSearchParams(location.search).has("unlock");
+  // Inside the Android app (launched by Play with an android-app:// referrer). Remembered for the
+  // tab, because the referrer is gone after a reload. Packs there are sold through Google Play only.
+  const IN_APP = (() => {
+    let v = document.referrer.startsWith("android-app://app.headsgone");
+    try { if (v) sessionStorage.setItem("whoareya:inapp", "1"); else v = sessionStorage.getItem("whoareya:inapp") === "1"; } catch {}
+    return v;
+  })();
   const FREE = CATS.filter((c) => c.free), PRO = CATS.filter((c) => !c.free);
   const MIX = { id: "mix", free: true, name: "Mixed Bag", blurb: "Anyone from the free packs",
     players: [...new Set(FREE.flatMap((c) => c.players))] };
@@ -545,7 +552,9 @@ h2 { font: 400 32px/1 var(--display); text-transform: uppercase; margin: 0; lett
   const skuFor = (c) => "pack_" + c.id;
   const priceOf = (sku, fallback) => window.Billing?.prices[sku] || fallback;
   const CODES = ["whoareya"];
-  const isOpen = (c) => c.free || UNLOCKED || c.id === myClub || owned.has("all") || owned.has(c.id) || (c.shelf === "clubs" && owned.has("allclubs"));
+  // The discount code is a website thing: it doesn't open packs in the Android app, where Google
+  // Play's rules say paid content must go through Play billing (the app and Chrome share storage).
+  const isOpen = (c) => c.free || UNLOCKED || c.id === myClub || (coded && !IN_APP) || owned.has(c.id) || (c.shelf === "clubs" && owned.has("allclubs"));
   const CLUB_PACKS = CATS.filter((c) => c.shelf === "clubs");
   const ALL_CLUBS = window.CLUBS || [];
   const clubById = (id) => ALL_CLUBS.find((c) => c.id === id);
@@ -564,7 +573,10 @@ h2 { font: 400 32px/1 var(--display); text-transform: uppercase; margin: 0; lett
   const best = store.get("best", {});              // pack id -> most correct in one turn
   const buzzPhone = (pattern) => { if (prefs.vibrate) try { navigator.vibrate?.(pattern); } catch {} };
   let myClub = store.get("myclub", null);           // pack id, or "none" if skipped
-  const owned = new Set(store.get("owned", []));     // pack ids, "allclubs" or "all"
+  const owned = new Set(store.get("owned", []));     // bought: pack ids, or "allclubs"
+  // Discount code used (website only). Older versions kept it in owned as "all".
+  let coded = store.get("coded", false) || owned.has("all");
+  if (owned.delete("all")) { store.set("coded", true); store.set("owned", [...owned]); }
   // One-off rounds are now the default: move people off the old two-player default once.
   if (!store.get("oneoff", false)) {
     if (settings.names.join() === "Player 1,Player 2") settings.names = ["Player 1"];
@@ -576,7 +588,7 @@ h2 { font: 400 32px/1 var(--display); text-transform: uppercase; margin: 0; lett
     if (location.hostname !== "headsgone.app") return;
     try { navigator.sendBeacon("/api/e", JSON.stringify({ e, p: p || "" })); } catch {}
   }
-  track("open", document.referrer.startsWith("android-app://") ? "android" : "web");
+  track("open", IN_APP ? "android" : "web");
   // Game errors: the message and where it happened, nothing else, counted like the events above.
   let errs = 0;
   const errKey = (m, f, l) => (String(m || "error").slice(0, 120) + " @" + String(f || "").split("/").pop() + ":" + (l || 0)).replace(/\s+/g, " ");
@@ -724,7 +736,7 @@ h2 { font: 400 32px/1 var(--display); text-transform: uppercase; margin: 0; lett
   // ---------- buy ----------
   // In the Android app packs are bought through Google Play. On the website payments aren't
   // available: the buttons explain that, and a discount code unlocks everything.
-  let buying = null;
+  let buying = null, paying = false, billingReady = false;
   function renderBuy(c) {
     buying = c;
     paintKit($("buy-kit"), c.kit);
@@ -736,41 +748,62 @@ h2 { font: 400 32px/1 var(--display); text-transform: uppercase; margin: 0; lett
     $("buy-all").textContent = `All ${CLUB_PACKS.length} club packs · ${priceOf(SKU_ALL_CLUBS, PRICE_CLUBS)}`;
     // Inside the Play app, packs are sold through Google Play only: no code box, but a restore button.
     const play = window.Billing?.available;
-    $("buy-code").hidden = !!play;
+    $("buy-code").hidden = IN_APP || !!play;
     $("buy-restore").hidden = !play;
     // A pack not yet set up as a product in the Play Console can't be bought there.
     const onSale = (sku) => !play || Boolean(window.Billing.prices[sku]);
-    $("buy-one").disabled = !onSale(skuFor(c));
+    $("buy-one").disabled = paying || !onSale(skuFor(c));
     if (!onSale(skuFor(c))) $("buy-one").textContent = "This pack isn't on sale yet";
-    $("buy-all").disabled = !onSale(SKU_ALL_CLUBS);
+    $("buy-all").disabled = paying || !onSale(SKU_ALL_CLUBS);
+    // In the app before Google Play has answered (or if it can't be reached): nothing to tap yet.
+    if (IN_APP && !play) {
+      $("buy-one").disabled = $("buy-all").disabled = true;
+      $("buy-one").textContent = billingReady ? "Google Play isn't available right now" : "Connecting to Google Play…";
+    }
+    if (!$("buy").hidden) return;   // just a refresh (prices arrived, payment finished)
     $("code-input").value = "";
     track("buy_view", c.id);
     show("buy");
   }
-  const notLive = () => toast("Payments aren't switched on yet. Got a discount code? Pop it in below.");
+  const refreshBuy = () => { if (buying && !$("buy").hidden) renderBuy(buying); };
+  const notLive = () => toast(IN_APP
+    ? (billingReady ? "Google Play isn't available. Check you're signed in to the Play Store, then try again."
+                    : "Still connecting to Google Play. Try again in a moment.")
+    : "Payments aren't switched on yet. Got a discount code? Pop it in below.");
   const saveOwned = () => store.set("owned", [...owned]);
-  async function purchase(sku, unlockId) {
+  const unlockFor = (sku) => sku === SKU_ALL_CLUBS ? "allclubs" : sku.startsWith("pack_") ? sku.slice(5) : null;
+  const opened = () => buying && isOpen(buying) ? pickCategory(buying) : renderHome();
+  async function purchase(sku) {
     if (!window.Billing?.available) return notLive();
-    const result = await window.Billing.buy(sku);
-    if (result === "pending") { toast("Payment pending. The pack unlocks once Google confirms it."); return; }
-    if (result) {
-      owned.add(unlockId); saveOwned();
+    if (paying) return;
+    paying = true; refreshBuy();
+    let result;
+    try { result = await window.Billing.buy(sku); } finally { paying = false; refreshBuy(); }
+    if (result === "ok") {
+      owned.add(unlockFor(sku)); saveOwned();
       track("purchase", sku);
       toast("Unlocked. Enjoy.");
-      buying && isOpen(buying) ? pickCategory(buying) : renderHome();
+      return opened();
+    }
+    if (result === "pending") return toast("Payment pending. The pack unlocks once Google confirms it.");
+    if (result === "failed") {
+      // Most often "you already own this" (bought on another phone, or a restore that didn't run).
+      await syncPurchases();
+      if (owned.has(unlockFor(sku))) { toast("You already own this. Unlocked."); return opened(); }
+      toast("Google Play couldn't finish the purchase. Please try again.");
     }
   }
-  $("buy-one").onclick = () => buying && purchase(skuFor(buying), buying.id);
-  $("buy-all").onclick = () => purchase(SKU_ALL_CLUBS, "allclubs");
-  // Owned items on this Google account unlock their packs (also restores after a reinstall).
+  $("buy-one").onclick = () => buying && purchase(skuFor(buying));
+  $("buy-all").onclick = () => purchase(SKU_ALL_CLUBS);
+  // Brings unlocks in line with the Google account: owned items unlock (also restores after a
+  // reinstall), and items Google has refunded lock again. Returns how many new unlocks.
   async function syncPurchases() {
-    if (!window.Billing?.available) return 0;
+    const r = await window.Billing?.sync();
+    if (!r) return 0;
     let n = 0;
-    for (const id of await window.Billing.owned()) {
-      const unlock = id === SKU_ALL_CLUBS ? "allclubs" : id.startsWith("pack_") ? id.slice(5) : null;
-      if (unlock && !owned.has(unlock)) { owned.add(unlock); n++; }
-    }
-    if (n) saveOwned();
+    for (const id of r.owned) { const u = unlockFor(id); if (u && !owned.has(u)) { owned.add(u); n++; } }
+    for (const id of r.revoked) { if (!r.owned.includes(id)) owned.delete(unlockFor(id)); }
+    saveOwned();
     return n;
   }
   $("buy-restore").onclick = async () => {
@@ -781,9 +814,10 @@ h2 { font: 400 32px/1 var(--display); text-transform: uppercase; margin: 0; lett
   $("buy-back").onclick = () => renderHome();
   $("buy-code").onsubmit = (e) => {
     e.preventDefault();
+    if (IN_APP) return;
     const code = $("code-input").value.trim().toLowerCase();
     if (!CODES.includes(code)) { toast("That code doesn't work."); return; }
-    owned.add("all"); store.set("owned", [...owned]);
+    coded = true; store.set("coded", true);
     track("code", "");
     toast("Code applied. Every pack is unlocked.");
     pickCategory(buying);
@@ -1284,11 +1318,14 @@ h2 { font: 400 32px/1 var(--display); text-transform: uppercase; margin: 0; lett
   if (window.Billing) {
     const skus = [...CATS.filter((c) => !c.free).map(skuFor), SKU_ALL_CLUBS];
     window.Billing.init(skus).then(async (ok) => {
+      billingReady = true;
+      refreshBuy();
       if (!ok) return;
       await syncPurchases();
       if (!$("home").hidden) renderHome();
+      if (buying && !$("buy").hidden && isOpen(buying)) pickCategory(buying);
     });
-  }
+  } else billingReady = true;
   route();
 })();
 </script>
