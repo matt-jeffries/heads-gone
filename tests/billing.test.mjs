@@ -297,3 +297,14 @@ test("security headers don't break the full-time animation", async () => {
   assert.equal(await screen(st), "demo");
   await done(st);
 });
+
+test("clubs that share a nickname are told apart in the game", async () => {
+  const st = await launch({ app: false, storage: { owned: ["magpies", "nottscounty"] } });
+  const stickers = await st.page.locator("#home button.sticker", { hasText: "The Magpies" }).allTextContents();
+  assert.ok(stickers.some((t) => /Newcastle/i.test(t)) && stickers.some((t) => /Nottingham/i.test(t)), stickers.join(" / "));
+  await st.page.locator("#home button.sticker", { hasText: "Nottingham" }).first().click(); await settle(st, 200);
+  assert.equal(await st.page.textContent("#pack-no"), "Nottingham");
+  await st.page.click("#pack-play"); await settle(st, 300);
+  assert.equal(await st.page.textContent("#ready-meta"), "The Magpies (Nottingham)");
+  await done(st);
+});

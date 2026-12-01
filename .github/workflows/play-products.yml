@@ -7,7 +7,7 @@ on:
         type: boolean
         default: true
       update_prices:
-        description: "Update prices on existing packs to match the template (instead of creating)"
+        description: "Update existing packs: prices from the template, names from the CSV (instead of creating)"
         type: boolean
         default: false
 permissions:

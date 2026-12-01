@@ -13,8 +13,9 @@ import { createSign } from "node:crypto";
 const PACKAGE = "app.headsgone";
 const TEMPLATE = process.env.TEMPLATE || "pack_magpies";
 const DRY = process.env.DRY_RUN === "1" || process.env.DRY_RUN === "true";
-// UPDATE_PRICES=1: don't create anything; copy the template's prices onto every existing pack
-// (e.g. after fixing the UK price on the template by hand). Names and descriptions are untouched.
+// UPDATE_PRICES=1: don't create anything. Every existing pack gets the template's prices (e.g. after
+// fixing the UK price on the template by hand) and its name and description from the CSV. The
+// template itself only gets its name and description, so its prices stay exactly as set by hand.
 const UPDATE = process.env.UPDATE_PRICES === "1" || process.env.UPDATE_PRICES === "true";
 const BASE = `https://androidpublisher.googleapis.com/androidpublisher/v3/applications/${PACKAGE}`;
 
@@ -79,21 +80,34 @@ do {
   pageToken = page.nextPageToken || "";
 } while (pageToken);
 const todo = wanted.filter((p) => UPDATE ? existing.has(p["Product ID"]) : !existing.has(p["Product ID"]));
-console.log(`${existing.size} already in Play Console; ${todo.length} ${UPDATE ? "to give the template's prices" : "new to create"}.`);
-if (DRY) { console.log(`Dry run, nothing changed. Would ${UPDATE ? "reprice" : "create"}:`, todo.map((p) => p["Product ID"]).join(", ")); process.exit(0); }
+console.log(`${existing.size} already in Play Console; ${todo.length} ${UPDATE ? "to update (prices, names, descriptions)" : "new to create"}.`);
+const tplRow = products.find((p) => p["Product ID"] === TEMPLATE);
+const listing = (p) => [{ languageCode: tpl.listings?.[0]?.languageCode || "en-GB", title: p["Name"], description: p["Description"] }];
+if (DRY) {
+  console.log(`Dry run, nothing changed. Would ${UPDATE ? "update" : "create"}:`, todo.map((p) => p["Product ID"]).join(", "));
+  if (UPDATE) for (const p of [tplRow, ...todo].filter(Boolean)) console.log(`  ${p["Product ID"]}: "${p["Name"]}"`);
+  process.exit(0);
+}
 
 const { state, ...optCopy } = opt; // state is set by Google
 if (UPDATE) {
   for (let i = 0; i < todo.length; i += 50) {
     const chunk = todo.slice(i, i + 50);
     await api("POST", `/oneTimeProducts:batchUpdate`, { requests: chunk.map((p) => ({
-      updateMask: "purchaseOptions", regionsVersion,
+      updateMask: "listings,purchaseOptions", regionsVersion,
       latencyTolerance: "PRODUCT_UPDATE_LATENCY_TOLERANCE_LATENCY_TOLERANT",
-      oneTimeProduct: { packageName: PACKAGE, productId: p["Product ID"], purchaseOptions: [optCopy] },
+      oneTimeProduct: { packageName: PACKAGE, productId: p["Product ID"], listings: listing(p), purchaseOptions: [optCopy] },
     })) });
-    console.log(`Repriced ${Math.min(i + 50, todo.length)} of ${todo.length}.`);
+    console.log(`Updated ${Math.min(i + 50, todo.length)} of ${todo.length}.`);
   }
-  console.log("Done. Check a pack or two in Play Console: the UK price should match the template.");
+  if (tplRow) {
+    await api("POST", `/oneTimeProducts:batchUpdate`, { requests: [{
+      updateMask: "listings", regionsVersion, latencyTolerance: "PRODUCT_UPDATE_LATENCY_TOLERANCE_LATENCY_TOLERANT",
+      oneTimeProduct: { packageName: PACKAGE, productId: TEMPLATE, listings: listing(tplRow) },
+    }] });
+    console.log(`Renamed the template ${TEMPLATE} to "${tplRow["Name"]}" (its prices are untouched).`);
+  }
+  console.log("Done. Check a pack or two in Play Console: the UK price should match the template, and names should be as in the CSV.");
   process.exit(0);
 }
 for (let i = 0; i < todo.length; i += 50) {
