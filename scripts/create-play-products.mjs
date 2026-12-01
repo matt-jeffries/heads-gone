@@ -71,6 +71,16 @@ console.log(`Template: ${opt.regionalPricingAndAvailabilityConfigs?.length || 0}
 const money = (m) => m ? `${m.currencyCode} ${Number(m.units || 0) + (m.nanos || 0) / 1e9}` : "none";
 const priceIn = (code) => money(opt.regionalPricingAndAvailabilityConfigs?.find((r) => r.regionCode === code)?.price);
 console.log(`Template prices: UK ${priceIn("GB")}, US ${priceIn("US")}, Germany ${priceIn("DE")}, Ireland ${priceIn("IE")}.`);
+// Read-only check of what Play holds for a few products (UK price, options, legacy flag).
+if (DRY) for (const id of ["all_clubs", TEMPLATE, "pack_liverpool", "pack_manutd"]) {
+  try {
+    const p = await api("GET", `/oneTimeProducts/${id}`);
+    for (const o of p.purchaseOptions || []) {
+      const gb = o.regionalPricingAndAvailabilityConfigs?.find((r) => r.regionCode === "GB");
+      console.log(`  ${id} "${p.listings?.[0]?.title}": option ${o.purchaseOptionId} state ${o.state} legacy ${o.buyOption?.legacyCompatible} UK ${money(gb?.price)} ${gb?.availability}`);
+    }
+  } catch (e) { console.log(`  ${id}: ${e.message.slice(0, 200)}`); }
+}
 
 const existing = new Set();
 let pageToken = "";
