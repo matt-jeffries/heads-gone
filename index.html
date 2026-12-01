@@ -11,6 +11,11 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Head's Gone">
+<meta property="og:title" content="Head's Gone! The football forehead game">
+<meta property="og:description" content="Stick the phone on your forehead. Your mates describe the footballer. Free to play in your browser or on Android.">
+<meta property="og:image" content="https://headsgone.app/icons/icon-512.png">
+<meta property="og:url" content="https://headsgone.app/">
+<meta property="og:type" content="website">
 </head><body>
 <title>Head's Gone!</title>
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -274,8 +279,195 @@ h2 { font: 400 32px/1 var(--display); text-transform: uppercase; margin: 0; lett
 .toast { position: fixed; left: 50%; bottom: calc(16px + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%);
   background: var(--chalk); color: var(--navy-deep); padding: 10px 16px; border-radius: 10px; font-size: 15px; max-width: calc(100% - 32px); z-index: 5; }
 
+/* Website homepage: shown over the game to people who open headsgone.app in a browser.
+   Never in the Android app or an installed copy (see the script after #landing). */
+html.landing .screen, html.landing .sheet { visibility: hidden; }
+#landing { position: fixed; inset: 0; z-index: 10; overflow-y: auto; overflow-x: hidden; -webkit-overflow-scrolling: touch; background: var(--navy-deep);
+  background-image: repeating-linear-gradient(90deg, rgba(255,255,255,.025) 0 64px, transparent 64px 128px); }
+.lp { max-width: 1120px; margin: 0 auto; display: flex; flex-direction: column; gap: 56px;
+  padding: calc(24px + env(safe-area-inset-top, 0px)) max(16px, env(safe-area-inset-right, 0px)) calc(28px + env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px)); }
+.lp h2 { font-size: clamp(34px, 9vw, 52px); margin-bottom: 20px; }
+.lp-cta { display: flex; flex-wrap: wrap; gap: 12px; }
+.lp-cta .btn { text-decoration: none; min-height: 56px; }
+.lp-note { margin: 12px 0 0; font-size: 15px; color: var(--chalk-dim); }
+/* Hero: title, sub-title, buttons; the phone on the right (below on a phone). */
+.lp-hero { display: grid; gap: 30px; align-items: center; min-height: min(86svh, 760px); align-content: center; }
+.lp-mark { margin: 0 0 18px; font: 400 clamp(88px, 27vw, 200px)/0.86 var(--display); text-transform: uppercase; letter-spacing: 0; color: var(--chalk); overflow-wrap: anywhere; }  /* anywhere: only bites if Anton fails to load and a wider fallback font is used */
+.lp-mark span { display: block; color: var(--gold); }
+.lp-sub { margin: 0 0 24px; font-size: clamp(20px, 5.4vw, 26px); line-height: 1.25; color: var(--chalk); max-width: 22em; }
+.lp-stripes { display: flex; gap: 6px; }
+.lp-stripes i { height: 8px; flex: 1; border-radius: 2px; background: var(--gold); }
+.lp-stripes i:nth-child(2) { background: var(--chalk); } .lp-stripes i:nth-child(3) { background: var(--correct); } .lp-stripes i:nth-child(4) { background: var(--pass); }
+/* The phone runs through a few cards: tilts DOWN and goes green for "got it", tilts UP and goes orange for "pass". */
+.lp-phone-wrap { perspective: 900px; display: grid; place-items: center; padding: 16px 0; }
+.lp-phone { width: min(100%, 440px); aspect-ratio: 2 / 1; border-radius: 26px; padding: 10px; background: #050c22;
+  box-shadow: inset 0 0 0 2px var(--navy-line), 0 24px 50px rgba(0,0,0,.45); transform: rotate(-4deg); transition: transform .45s ease; }
+.lp-phone.got { transform: rotate(-4deg) rotateX(-34deg) translateY(10px); }
+.lp-phone.pass { transform: rotate(-4deg) rotateX(34deg) translateY(-10px); }
+.lp-screen { height: 100%; border-radius: 17px; background: var(--navy); display: flex; flex-direction: column; overflow: hidden; transition: background .25s; }
+.lp-phone.got .lp-screen { background: var(--correct); }
+.lp-phone.got .lp-taps, .lp-phone.pass .lp-taps { visibility: hidden; }
+.lp-phone.pass .lp-screen { background: var(--pass); }
+.lp-screen .lp-hud { display: flex; justify-content: space-between; padding: 10px 16px 0; font: 400 20px/1 var(--display); font-variant-numeric: tabular-nums; }
+.lp-screen .lp-hud span:first-child { color: var(--gold); }
+.lp-phone.got .lp-hud span:first-child, .lp-phone.pass .lp-hud span:first-child { color: var(--chalk); }
+.lp-screen .lp-name { flex: 1; display: grid; place-items: center; text-align: center; padding: 0 16px; font: 400 clamp(30px, 9vw, 46px)/0.95 var(--display); text-transform: uppercase; }
+.lp-screen .lp-taps { display: flex; gap: 6px; padding: 0 10px 10px; }
+.lp-screen .lp-taps span { flex: 1; border-radius: 7px; padding: 7px 0; text-align: center; font: 400 14px/1 var(--display); text-transform: uppercase; }
+/* How to play: three steps with pictures. */
+.lp-steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+.lp-steps li { display: grid; grid-template-columns: 76px 1fr; gap: 16px; align-items: center; }
+.lp-steps svg { width: 76px; height: 76px; border-radius: 50%; background: var(--navy); box-shadow: inset 0 0 0 2px var(--navy-line); }
+.lp-steps .n { font: 400 15px/1 var(--display); color: var(--gold); letter-spacing: .08em; }
+.lp-steps b { display: block; font: 400 24px/1.05 var(--display); text-transform: uppercase; letter-spacing: .01em; margin: 3px 0 4px; }
+.lp-steps span:last-child { color: var(--chalk-dim); }
+/* What's in it: a chalk panel, so it reads differently from the navy above. */
+.lp-in { background: var(--chalk); color: var(--navy-deep); border-radius: 18px; padding: 26px 20px 22px; position: relative; overflow: hidden; }
+.lp-in::before { content: ""; position: absolute; inset: 0 0 auto; height: 10px;
+  background: linear-gradient(90deg, var(--gold) 0 25%, var(--navy) 25% 50%, var(--correct) 50% 75%, var(--pass) 75%); }
+.lp-in h2 { color: var(--navy-deep); }
+.lp-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 16px 20px; margin-bottom: 22px; }
+.lp-stats div { border-left: 4px solid var(--gold); padding-left: 12px; }
+.lp-stats div:nth-child(2) { border-left-color: var(--correct); } .lp-stats div:nth-child(3) { border-left-color: var(--pass); }
+.lp-stats strong { display: block; font: 400 clamp(52px, 14vw, 72px)/0.9 var(--display); }
+.lp-stats span { font-weight: 700; color: #3a4668; }
+.lp-tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 16px; padding: 0; list-style: none; }
+.lp-tags li { background: var(--navy-deep); color: var(--chalk); border-radius: 999px; padding: 6px 12px; font-size: 15px; font-weight: 700; }
+.lp-tags li:first-child { background: var(--gold); color: var(--navy-deep); }
+.lp-in p { margin: 0; color: #3a4668; font-weight: 600; }
+.lp-end { display: flex; flex-direction: column; gap: 16px; align-items: flex-start; }
+.lp-end h2 { margin: 0; }
+.lp-foot { display: flex; flex-wrap: wrap; gap: 8px 20px; padding-top: 18px; border-top: 2px solid var(--navy-line); font-size: 15px; color: var(--chalk-dim); }
+.lp-foot a { color: var(--chalk); }
+@media (min-width: 860px) {
+  .lp { gap: 72px; }
+  .lp-hero { grid-template-columns: 1.15fr 1fr; column-gap: 40px; }
+  .lp-hero .lp-stripes { grid-column: 1 / -1; }
+  .lp-steps { grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .lp-steps li { grid-template-columns: 1fr; align-items: start; gap: 12px; }
+  .lp-in { padding: 40px 40px 34px; }
+}
+
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
 </style>
+
+<!-- Website homepage. Hidden until the script below decides this is a browser visit (not the Android app). -->
+<div id="landing" hidden>
+  <main class="lp">
+    <section class="lp-hero">
+      <div>
+        <h1 class="lp-mark">Head's <span>Gone!</span></h1>
+        <p class="lp-sub">The football forehead game. Phone on your head, your mates describe the player, you name them before the whistle.</p>
+        <div class="lp-cta">
+          <button class="btn lp-play" id="landing-play">Play in browser</button>
+          <a class="btn ghost" id="landing-store" href="https://play.google.com/store/apps/details?id=app.headsgone" target="_blank" rel="noopener">Get it on Google Play</a>
+        </div>
+        <p class="lp-note">Free to play. Best on a phone: you tilt it to answer.</p>
+      </div>
+      <div class="lp-phone-wrap" aria-hidden="true">
+        <div class="lp-phone" id="lp-phone">
+          <div class="lp-screen">
+            <div class="lp-hud"><span id="lp-clock">0:42</span><span id="lp-score">7</span></div>
+            <div class="lp-name" id="lp-name">Lamine Yamal</div>
+            <div class="lp-taps"><span style="background:var(--pass)">Pass</span><span style="background:var(--correct)">Got it</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="lp-stripes" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+    </section>
+
+    <section class="lp-how">
+      <h2>How to play</h2>
+      <ol class="lp-steps">
+        <li>
+          <svg viewBox="0 0 76 76" aria-hidden="true"><path d="M16 70c2-11 11-17 22-17s20 6 22 17" fill="#2a4185" stroke="#f3efe4" stroke-width="3" stroke-linecap="round"/><circle cx="38" cy="36" r="15" fill="#2a4185" stroke="#f3efe4" stroke-width="3"/><circle cx="33" cy="41" r="2" fill="#f3efe4"/><circle cx="43" cy="41" r="2" fill="#f3efe4"/><rect x="21" y="16" width="34" height="17" rx="3" fill="#f5c244" stroke="#0c1a42" stroke-width="2"/><text x="38" y="29.5" text-anchor="middle" font-family="Anton, Impact, sans-serif" font-size="12" fill="#0c1a42">?</text></svg>
+          <div><span class="n">01</span><b>Phone on your head</b><span>Pick a pack and hold the screen out to face your mates.</span></div>
+        </li>
+        <li>
+          <svg viewBox="0 0 76 76" aria-hidden="true"><path d="M14 20h30a5 5 0 0 1 5 5v12a5 5 0 0 1-5 5H27l-8 7v-7h-5a5 5 0 0 1-5-5V25a5 5 0 0 1 5-5z" fill="#f5c244"/><path d="M36 38h26a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5h-3v6l-7-6H36a5 5 0 0 1-5-5V43a5 5 0 0 1 5-5z" fill="#f3efe4"/><circle cx="20" cy="31" r="2.5" fill="#0c1a42"/><circle cx="29" cy="31" r="2.5" fill="#0c1a42"/><circle cx="38" cy="31" r="2.5" fill="#0c1a42"/></svg>
+          <div><span class="n">02</span><b>Mates describe the player</b><span>Clubs, goals, haircuts, that one miss. Anything but the name.</span></div>
+        </li>
+        <li>
+          <svg viewBox="0 0 76 76" aria-hidden="true"><rect x="27" y="24" width="22" height="28" rx="4" fill="none" stroke="#f3efe4" stroke-width="3"/><path d="M38 6v12M32 12l6-6 6 6" fill="none" stroke="#ee7b2a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M38 58v12M32 64l6 6 6-6" fill="none" stroke="#23a85f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <div><span class="n">03</span><b>Tilt to answer</b><span>Tilt down when you get it, up to pass. Most right at the final whistle wins.</span></div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="lp-in">
+      <h2>What's in it</h2>
+      <div class="lp-stats">
+        <div><strong>16</strong><span>free packs to start</span></div>
+        <div><strong>180</strong><span>club packs</span></div>
+        <div><strong>Yours</strong><span>your own club's pack, free</span></div>
+      </div>
+      <ul class="lp-tags">
+        <li>Mixed Bag</li><li>Nineties Legends</li><li>Cult Heroes</li><li>The Gaffers</li><li>Brick Walls</li><li>Goal Machines</li><li>Perms, Mullets &amp; Barnets</li>
+      </ul>
+      <p>More packs to unlock in the Android app. No ads, no sign-up.</p>
+    </section>
+
+    <section class="lp-end">
+      <h2>Ready? Kick off.</h2>
+      <div class="lp-cta">
+        <button class="btn lp-play">Play in browser</button>
+        <a class="btn ghost" href="https://play.google.com/store/apps/details?id=app.headsgone" target="_blank" rel="noopener">Get it on Google Play</a>
+      </div>
+    </section>
+
+    <footer class="lp-foot">
+      <span>&copy; Head's Gone!</span>
+      <a href="privacy.html">Privacy policy</a>
+      <a href="mailto:matt@headsgone.app">Contact</a>
+    </footer>
+  </main>
+</div>
+<script>
+// Show the homepage only to browser visitors. Skipped in the Android app (Play's android-app://
+// referrer, remembered for the tab the same way as IN_APP below), in an installed copy, for
+// /?play and deep links like /#fulltime, and once "Play in browser" was pressed in this tab.
+(() => {
+  const ss = (k, v) => { try { return v === undefined ? sessionStorage.getItem(k) : sessionStorage.setItem(k, v); } catch { return null; } };
+  const inApp = document.referrer.startsWith("android-app://app.headsgone") || ss("whoareya:inapp") === "1";
+  const installed = navigator.standalone === true ||
+    matchMedia("(display-mode: standalone), (display-mode: fullscreen), (display-mode: minimal-ui)").matches;
+  const skip = new URLSearchParams(location.search).has("play") || location.hash !== "" || ss("headsgone:played") === "1";
+  if (inApp || installed || skip) return;
+  const el = document.getElementById("landing");
+  el.hidden = false;
+  document.documentElement.classList.add("landing");
+  const play = () => {
+    ss("headsgone:played", "1");
+    el.hidden = true;
+    document.documentElement.classList.remove("landing");
+    document.getElementById("open-settings")?.focus({ preventScroll: true });
+  };
+  for (const b of el.querySelectorAll(".lp-play")) b.onclick = play;
+  // The example phone: a few cards, each one tilted down (got it) or up (pass), like the real game.
+  // Stays on the first card for people who ask for less motion.
+  const CARDS = [["Lamine Yamal", "got"], ["Alan Shearer", "got"], ["Pascal Groß", "pass"]];
+  const phone = document.getElementById("lp-phone"), name = document.getElementById("lp-name");
+  const clock = document.getElementById("lp-clock"), score = document.getElementById("lp-score");
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  let i = 0, n = 7, secs = 42;
+  const tick = setInterval(() => {
+    if (el.hidden) return clearInterval(tick);
+    secs = secs > 1 ? secs - 1 : 60; clock.textContent = "0:" + String(secs).padStart(2, "0");
+  }, 1000);
+  const card = () => {
+    if (el.hidden) return;
+    const [who, how] = CARDS[i % CARDS.length];
+    phone.className = "lp-phone"; name.textContent = who;
+    setTimeout(() => {
+      if (el.hidden) return;
+      phone.className = "lp-phone " + how;
+      if (how === "got") score.textContent = String(++n);
+      setTimeout(() => { i++; if (i % CARDS.length === 0) n = 7, score.textContent = "7"; card(); }, 1100);
+    }, 1700);
+  };
+  card();
+})();
+</script>
 
 <!-- Home: pick a category -->
 <section class="screen" id="home">
