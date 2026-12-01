@@ -137,7 +137,7 @@ test("a real failure says so and unlocks nothing", async () => {
   await openPack(st, "The Magpies");
   await st.page.click("#buy-one"); await settle(st);
   assert.deepEqual(await owned(st), []);
-  assert.match(await toast(st), /couldn't finish/);
+  assert.match(await toast(st), /couldn't finish.*OperationError/, "the reason is shown, so a tester can report it");
   await done(st);
 });
 

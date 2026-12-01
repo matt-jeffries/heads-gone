@@ -790,7 +790,9 @@ h2 { font: 400 32px/1 var(--display); text-transform: uppercase; margin: 0; lett
       // Most often "you already own this" (bought on another phone, or a restore that didn't run).
       await syncPurchases();
       if (owned.has(unlockFor(sku))) { toast("You already own this. Unlocked."); return opened(); }
-      toast("Google Play couldn't finish the purchase. Please try again.");
+      const why = window.Billing.lastError;
+      toast("Google Play couldn't finish the purchase. Please try again." + (why ? ` (${why})` : ""));
+      if (why) sendErr("buy " + why);
     }
   }
   $("buy-one").onclick = () => buying && purchase(skuFor(buying));
