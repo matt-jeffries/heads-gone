@@ -137,7 +137,7 @@ test("a real failure says so and unlocks nothing", async () => {
   await openPack(st, "The Magpies");
   await st.page.click("#buy-one"); await settle(st);
   assert.deepEqual(await owned(st), []);
-  assert.match(await toast(st), /couldn't finish/);
+  assert.match(await toast(st), /couldn't finish.*OperationError/, "the reason is shown, so a tester can report it");
   await done(st);
 });
 
@@ -295,5 +295,16 @@ test("security headers don't break the full-time animation", async () => {
   const st = await launch({ app: false, url: "/#fulltime" });
   await settle(st, 2500);
   assert.equal(await screen(st), "demo");
+  await done(st);
+});
+
+test("clubs that share a nickname are told apart in the game", async () => {
+  const st = await launch({ app: false, storage: { owned: ["magpies", "nottscounty"] } });
+  const stickers = await st.page.locator("#home button.sticker", { hasText: "The Magpies" }).allTextContents();
+  assert.ok(stickers.some((t) => /Newcastle/i.test(t)) && stickers.some((t) => /Nottingham/i.test(t)), stickers.join(" / "));
+  await st.page.locator("#home button.sticker", { hasText: "Nottingham" }).first().click(); await settle(st, 200);
+  assert.equal(await st.page.textContent("#pack-no"), "Nottingham");
+  await st.page.click("#pack-play"); await settle(st, 300);
+  assert.equal(await st.page.textContent("#ready-meta"), "The Magpies (Nottingham)");
   await done(st);
 });

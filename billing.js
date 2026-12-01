@@ -82,7 +82,7 @@ window.Billing = (() => {
   // Opens Google's payment sheet. Resolves "ok" when paid, "pending" when Google is waiting
   // on the money (e.g. cash at a shop), "cancelled" when the player closed the sheet, or
   // "failed" (which includes "you already own this", so the caller should sync()).
-  let open = false;
+  let open = false, lastError = "";
   async function buy(itemId) {
     if (!service || !window.PaymentRequest) return "failed";
     if (open) return "busy";
@@ -95,6 +95,7 @@ window.Billing = (() => {
       try { res = await req.show(); } catch (e) {
         if (e && e.name === "AbortError") return "cancelled";
         console.warn("Purchase failed", e);
+        lastError = `${e?.name || "Error"}: ${String(e?.message || "").slice(0, 120)}`;
         return "failed";
       }
       const token = res.details && res.details.purchaseToken;
@@ -104,5 +105,5 @@ window.Billing = (() => {
       return v === "ok" || v === "offline" ? "ok" : v === "pending" ? "pending" : "failed";
     } finally { open = false; }
   }
-  return { init, sync, buy, prices, get available() { return Boolean(service); } };
+  return { init, sync, buy, prices, get lastError() { return lastError; }, get available() { return Boolean(service); } };
 })();

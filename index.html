@@ -493,6 +493,13 @@ h2 { font: 400 32px/1 var(--display); text-transform: uppercase; margin: 0; lett
     CATS.push({ id: club.id, shelf: "clubs", kit: club.kit, name: (NO_THE.test(club.nick) ? "" : "The ") + club.nick,
       blurb: `Heroes of ${club.place}`, players: list });
   }
+  // Some clubs share a nickname (two Magpies, three Robins...). Stickers, the buy screen and the
+  // pack screen show the place above the name; everywhere else uses c.full, which adds the place
+  // when the name alone is ambiguous: "The Magpies (Newcastle)". Play's product titles match.
+  const nameCount = {};
+  for (const c of CATS) nameCount[c.name] = (nameCount[c.name] || 0) + 1;
+  const placeOf = Object.fromEntries((window.CLUBS || []).map((club) => [club.id, club.place]));
+  for (const c of CATS) c.full = nameCount[c.name] > 1 && placeOf[c.id] ? `${c.name} (${placeOf[c.id]})` : c.name;
   // Mixed Bag and the packs marked free are open to everyone; the rest are Pro packs.
   // ?unlock in the URL opens everything, for testing. Not on the live site.
   const UNLOCKED = location.hostname !== "headsgone.app" && new URLSearchParams(location.search).has("unlock");
@@ -504,7 +511,7 @@ h2 { font: 400 32px/1 var(--display); text-transform: uppercase; margin: 0; lett
     return v;
   })();
   const FREE = CATS.filter((c) => c.free), PRO = CATS.filter((c) => !c.free);
-  const MIX = { id: "mix", free: true, name: "Mixed Bag", blurb: "Anyone from the free packs",
+  const MIX = { id: "mix", free: true, name: "Mixed Bag", full: "Mixed Bag", blurb: "Anyone from the free packs",
     players: [...new Set(FREE.flatMap((c) => c.players))] };
   MIX.kit = ["mosaic", "worldcup", "90s", "second", "cult", "gaffers", "hair"];
   // Position packs: a little pitch diagram, with a dot for where the player lives.
@@ -790,7 +797,9 @@ h2 { font: 400 32px/1 var(--display); text-transform: uppercase; margin: 0; lett
       // Most often "you already own this" (bought on another phone, or a restore that didn't run).
       await syncPurchases();
       if (owned.has(unlockFor(sku))) { toast("You already own this. Unlocked."); return opened(); }
-      toast("Google Play couldn't finish the purchase. Please try again.");
+      const why = window.Billing.lastError;
+      toast("Google Play couldn't finish the purchase. Please try again." + (why ? ` (${why})` : ""));
+      if (why) sendErr("buy " + why);
     }
   }
   $("buy-one").onclick = () => buying && purchase(skuFor(buying));
@@ -896,7 +905,7 @@ h2 { font: 400 32px/1 var(--display); text-transform: uppercase; margin: 0; lett
   function renderReady() {
     const round = Math.floor(game.turn / game.players.length) + 1;
     const rounds = game.totalTurns / game.players.length;
-    $("ready-meta").textContent = `${game.category.name}${rounds > 1 ? ` · Round ${round} of ${rounds}` : ""}`;
+    $("ready-meta").textContent = `${game.category.full}${rounds > 1 ? ` · Round ${round} of ${rounds}` : ""}`;
     $("ready-who").textContent = solo() ? "On your head" : `${current().name}'s turn`;
     show("ready");
     tilt.enable(); wake();
@@ -1111,7 +1120,7 @@ h2 { font: 400 32px/1 var(--display); text-transform: uppercase; margin: 0; lett
     const finished = game.turn >= game.totalTurns;
     if (finished) track("finish", game.category.id);
 
-    $("res-meta").textContent = solo() ? game.category.name : `${p.name} · ${game.category.name}`;
+    $("res-meta").textContent = solo() ? game.category.full : `${p.name} · ${game.category.full}`;
     $("res-table").hidden = $("res-table-label").hidden = solo();
     const got = log.filter((l) => l.ok).length, id = game.category.id, prev = best[id] || 0;
     if (got > prev) { best[id] = got; store.set("best", best); }
@@ -1119,7 +1128,7 @@ h2 { font: 400 32px/1 var(--display); text-transform: uppercase; margin: 0; lett
     $("res-title").textContent = got ? "Correct" : "Nil. Unlucky.";
     if (got > prev && prev > 0) { const t = document.createElement("span"); t.className = "new-best"; t.textContent = "New best"; $("res-title").append(t); }
     $("res-best").hidden = !prev || got > prev;
-    $("res-best").textContent = `Your best for ${game.category.name}: ${prev}`;
+    $("res-best").textContent = `Your best for ${game.category.full}: ${prev}`;
     const ul = $("res-log"); ul.textContent = "";
     for (const l of log) { const li = document.createElement("li"); li.className = l.ok ? "ok" : "no"; li.textContent = l.name; ul.append(li); }
 
