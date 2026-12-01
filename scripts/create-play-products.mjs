@@ -13,6 +13,9 @@ import { createSign } from "node:crypto";
 const PACKAGE = "app.headsgone";
 const TEMPLATE = process.env.TEMPLATE || "pack_magpies";
 const DRY = process.env.DRY_RUN === "1" || process.env.DRY_RUN === "true";
+// UPDATE_PRICES=1: don't create anything; copy the template's prices onto every existing pack
+// (e.g. after fixing the UK price on the template by hand). Names and descriptions are untouched.
+const UPDATE = process.env.UPDATE_PRICES === "1" || process.env.UPDATE_PRICES === "true";
 const BASE = `https://androidpublisher.googleapis.com/androidpublisher/v3/applications/${PACKAGE}`;
 
 const b64url = (s) => Buffer.from(s).toString("base64url");
@@ -64,6 +67,9 @@ const opt = tpl.purchaseOptions?.[0];
 if (!opt) throw new Error(`Template ${TEMPLATE} has no purchase option. Create it in Play Console with a price first.`);
 const regionsVersion = { version: tpl.regionsVersion?.version || "2022/02" };
 console.log(`Template: ${opt.regionalPricingAndAvailabilityConfigs?.length || 0} regions, purchase option "${opt.purchaseOptionId}", regions version ${regionsVersion.version}.`);
+const money = (m) => m ? `${m.currencyCode} ${Number(m.units || 0) + (m.nanos || 0) / 1e9}` : "none";
+const priceIn = (code) => money(opt.regionalPricingAndAvailabilityConfigs?.find((r) => r.regionCode === code)?.price);
+console.log(`Template prices: UK ${priceIn("GB")}, US ${priceIn("US")}, Germany ${priceIn("DE")}, Ireland ${priceIn("IE")}.`);
 
 const existing = new Set();
 let pageToken = "";
@@ -72,11 +78,24 @@ do {
   for (const p of page.oneTimeProducts || []) existing.add(p.productId);
   pageToken = page.nextPageToken || "";
 } while (pageToken);
-const todo = wanted.filter((p) => !existing.has(p["Product ID"]));
-console.log(`${existing.size} already in Play Console; ${todo.length} new to create.`);
-if (DRY) { console.log("Dry run, nothing created. Would create:", todo.map((p) => p["Product ID"]).join(", ")); process.exit(0); }
+const todo = wanted.filter((p) => UPDATE ? existing.has(p["Product ID"]) : !existing.has(p["Product ID"]));
+console.log(`${existing.size} already in Play Console; ${todo.length} ${UPDATE ? "to give the template's prices" : "new to create"}.`);
+if (DRY) { console.log(`Dry run, nothing changed. Would ${UPDATE ? "reprice" : "create"}:`, todo.map((p) => p["Product ID"]).join(", ")); process.exit(0); }
 
 const { state, ...optCopy } = opt; // state is set by Google
+if (UPDATE) {
+  for (let i = 0; i < todo.length; i += 50) {
+    const chunk = todo.slice(i, i + 50);
+    await api("POST", `/oneTimeProducts:batchUpdate`, { requests: chunk.map((p) => ({
+      updateMask: "purchaseOptions", regionsVersion,
+      latencyTolerance: "PRODUCT_UPDATE_LATENCY_TOLERANCE_LATENCY_TOLERANT",
+      oneTimeProduct: { packageName: PACKAGE, productId: p["Product ID"], purchaseOptions: [optCopy] },
+    })) });
+    console.log(`Repriced ${Math.min(i + 50, todo.length)} of ${todo.length}.`);
+  }
+  console.log("Done. Check a pack or two in Play Console: the UK price should match the template.");
+  process.exit(0);
+}
 for (let i = 0; i < todo.length; i += 50) {
   const chunk = todo.slice(i, i + 50);
   await api("POST", `/oneTimeProducts:batchUpdate`, { requests: chunk.map((p) => ({
