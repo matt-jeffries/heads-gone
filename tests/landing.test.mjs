@@ -144,3 +144,53 @@ test("/?play and deep links like /#fulltime skip the homepage", async () => {
   assert.equal(await b.page.locator("#demo").isVisible(), true);
   await b.ctx.close();
 });
+
+test("the example phone tilts down for got it and up for pass, through three players", async () => {
+  const ctx = await browser.newContext({ serviceWorkers: "block" });
+  await ctx.route("**/*", async (route) => {
+    const u = new URL(route.request().url());
+    if (u.origin !== LIVE) return route.abort();
+    if (u.pathname.startsWith("/api/")) return route.fulfill({ status: 204 });
+    const file = path.join(ROOT, u.pathname === "/" ? "index.html" : u.pathname);
+    try { route.fulfill({ status: 200, headers: SITE_HEADERS, contentType: TYPES[path.extname(file)] || "application/octet-stream", body: await readFile(file) }); }
+    catch { route.fulfill({ status: 404 }); }
+  });
+  const page = await ctx.newPage();
+  await page.clock.install();
+  await page.goto(LIVE + "/");
+  const seen = [];
+  const look = () => page.evaluate(() => [document.getElementById("lp-name").textContent, document.getElementById("lp-phone").className.replace("lp-phone", "").trim()]);
+  for (let t = 0; t < 9000; t += 200) {
+    const [who, how] = await look();
+    if (how && !seen.some(([w]) => w === who)) seen.push([who, how]);
+    await page.clock.runFor(200);
+  }
+  assert.deepEqual(seen, [["Lamine Yamal", "got"], ["Alan Shearer", "got"], ["Pascal Groß", "pass"]]);
+  // got = tilt down: the top edge comes towards you (negative rotateX); pass = tilt up.
+  const css = await readFile(path.join(ROOT, "index.html"), "utf8");
+  assert.match(css, /\.lp-phone\.got \{[^}]*rotateX\(-\d+deg\)/);
+  assert.match(css, /\.lp-phone\.pass \{[^}]*rotateX\(\d+deg\)/);
+  // Pressing Play stops it.
+  await page.click("#landing-play");
+  const before = await look();
+  await page.clock.runFor(6000);
+  assert.deepEqual(await look(), before);
+  await ctx.close();
+});
+
+test("the example phone keeps still for people who ask for less motion", async () => {
+  const ctx = await browser.newContext({ serviceWorkers: "block", reducedMotion: "reduce" });
+  await ctx.route("**/*", async (route) => {
+    const u = new URL(route.request().url());
+    if (u.origin !== LIVE) return route.abort();
+    const file = path.join(ROOT, u.pathname === "/" ? "index.html" : u.pathname);
+    try { route.fulfill({ status: 200, headers: SITE_HEADERS, contentType: TYPES[path.extname(file)] || "application/octet-stream", body: await readFile(file) }); }
+    catch { route.fulfill({ status: 404 }); }
+  });
+  const page = await ctx.newPage();
+  await page.clock.install();
+  await page.goto(LIVE + "/");
+  await page.clock.runFor(8000);
+  assert.deepEqual(await page.evaluate(() => [document.getElementById("lp-name").textContent, document.getElementById("lp-phone").className]), ["Lamine Yamal", "lp-phone"]);
+  await ctx.close();
+});
