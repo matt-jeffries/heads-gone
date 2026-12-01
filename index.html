@@ -561,8 +561,7 @@ h2 { font: 400 32px/1 var(--display); text-transform: uppercase; margin: 0; lett
   const CODES = ["whoareya"];
   // The discount code is a website thing: it doesn't open packs in the Android app, where Google
   // Play's rules say paid content must go through Play billing (the app and Chrome share storage).
-  const isOpen = (c) => c.free || UNLOCKED || c.id === myClub || (coded && !IN_APP) || owned.has(c.id) || (c.shelf === "clubs" && owned.has("allclubs"));
-  const CLUB_PACKS = CATS.filter((c) => c.shelf === "clubs");
+  const isOpen = (c) => c.free || UNLOCKED || c.id === myClub || (coded && !IN_APP) || owned.has(c.id) || owned.has("allclubs");   // the "all_clubs" product, sold as "All packs", opens every pack
   const ALL_CLUBS = window.CLUBS || [];
   const clubById = (id) => ALL_CLUBS.find((c) => c.id === id);
   const TIMES = [30, 60, 90];
@@ -751,8 +750,7 @@ h2 { font: 400 32px/1 var(--display); text-transform: uppercase; margin: 0; lett
     $("buy-place").textContent = clubById(c.id)?.place || "Locked pack";
     $("buy-blurb").textContent = `${c.blurb} · ${c.players.length} players`;
     $("buy-one").textContent = `Buy this pack · ${priceOf(skuFor(c), PRICE_ONE)}`;
-    $("buy-all").hidden = c.shelf !== "clubs";
-    $("buy-all").textContent = `All ${CLUB_PACKS.length} club packs · ${priceOf(SKU_ALL_CLUBS, PRICE_CLUBS)}`;
+    $("buy-all").textContent = `All packs · ${priceOf(SKU_ALL_CLUBS, PRICE_CLUBS)}`;
     // Inside the Play app, packs are sold through Google Play only: no code box, but a restore button.
     const play = window.Billing?.available;
     $("buy-code").hidden = IN_APP || !!play;

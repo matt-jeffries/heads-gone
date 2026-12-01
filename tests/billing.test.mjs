@@ -209,11 +209,16 @@ test("Restore purchases button with nothing to restore", async () => {
   await done(st);
 });
 
-test("all club packs bundle", async () => {
+test("All packs bundle: one purchase opens every paid pack, club or not", async () => {
   const st = await launch();
   await openPack(st, "The Magpies");
+  assert.match(await st.page.textContent("#buy-all"), /^All packs · £4\.99$/);
   await st.page.click("#buy-all"); await settle(st);
   assert.deepEqual(await owned(st), ["allclubs"]);
+  await relaunch(st);
+  const locked = await st.page.locator("#home button.sticker.locked").allTextContents();
+  assert.ok(await st.page.locator("#home button.sticker").count() > 15, "home shows packs");
+  assert.deepEqual(locked, [], "nothing left locked");
   await done(st);
 });
 
