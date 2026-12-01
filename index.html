@@ -282,41 +282,68 @@ h2 { font: 400 32px/1 var(--display); text-transform: uppercase; margin: 0; lett
 /* Website homepage: shown over the game to people who open headsgone.app in a browser.
    Never in the Android app or an installed copy (see the script after #landing). */
 html.landing .screen, html.landing .sheet { visibility: hidden; }
-#landing { position: fixed; inset: 0; z-index: 10; overflow-y: auto; -webkit-overflow-scrolling: touch; background: var(--navy-deep);
+#landing { position: fixed; inset: 0; z-index: 10; overflow-y: auto; overflow-x: hidden; -webkit-overflow-scrolling: touch; background: var(--navy-deep);
   background-image: repeating-linear-gradient(90deg, rgba(255,255,255,.025) 0 64px, transparent 64px 128px); }
-.lp { max-width: 1040px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px;
-  padding: calc(28px + env(safe-area-inset-top, 0px)) max(16px, env(safe-area-inset-right, 0px)) calc(28px + env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px)); }
-.lp-hero { display: grid; gap: 28px; align-items: center; }
-.lp-hero .wordmark { font-size: clamp(64px, 19vw, 132px); margin: 6px 0 14px; }
-.lp-hero .lede { font-size: 20px; color: var(--chalk); max-width: 26em; }
-.lp-cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
+.lp { max-width: 1120px; margin: 0 auto; display: flex; flex-direction: column; gap: 56px;
+  padding: calc(24px + env(safe-area-inset-top, 0px)) max(16px, env(safe-area-inset-right, 0px)) calc(28px + env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px)); }
+.lp h2 { font-size: clamp(34px, 9vw, 52px); margin-bottom: 20px; }
+.lp-cta { display: flex; flex-wrap: wrap; gap: 12px; }
 .lp-cta .btn { text-decoration: none; min-height: 56px; }
 .lp-note { margin: 12px 0 0; font-size: 15px; color: var(--chalk-dim); }
-.lp-phone { justify-self: center; width: min(100%, 440px); aspect-ratio: 2 / 1; border-radius: 26px; padding: 10px;
-  background: #050c22; box-shadow: inset 0 0 0 2px var(--navy-line), 0 24px 50px rgba(0,0,0,.45); transform: rotate(-4deg); }
-.lp-screen { height: 100%; border-radius: 17px; background: var(--navy); display: flex; flex-direction: column; overflow: hidden; }
+/* Hero: the name first and biggest, then what it is, then the buttons. */
+.lp-hero { display: grid; gap: 22px; min-height: min(88svh, 760px); align-content: center; }
+.lp-mark { margin: 0; font: 400 clamp(96px, 31vw, 260px)/0.86 var(--display); text-transform: uppercase; letter-spacing: 0; color: var(--chalk); overflow-wrap: anywhere; }  /* anywhere: only bites if Anton fails to load and a wider fallback font is used */
+.lp-mark span { display: block; color: var(--gold); }
+.lp-what { display: flex; flex-direction: column; gap: 20px; }
+.lp-what .lede { font-size: clamp(20px, 5.4vw, 26px); line-height: 1.25; color: var(--chalk); max-width: 22em; }
+.lp-stripes { display: flex; gap: 6px; }
+.lp-stripes i { height: 8px; flex: 1; border-radius: 2px; background: var(--gold); }
+.lp-stripes i:nth-child(2) { background: var(--chalk); } .lp-stripes i:nth-child(3) { background: var(--correct); } .lp-stripes i:nth-child(4) { background: var(--pass); }
+/* How it works: a phone that tilts, and three steps with pictures. */
+.lp-how { display: grid; gap: 28px; align-items: center; }
+.lp-phone-wrap { perspective: 900px; display: grid; place-items: center; padding: 10px 0; }
+.lp-phone { width: min(100%, 420px); aspect-ratio: 2 / 1; border-radius: 26px; padding: 10px; background: #050c22;
+  box-shadow: inset 0 0 0 2px var(--navy-line), 0 24px 50px rgba(0,0,0,.45); animation: lp-tilt 4.8s ease-in-out infinite; transform-origin: 50% 50%; }
+.lp-screen { height: 100%; border-radius: 17px; background: var(--navy); display: flex; flex-direction: column; overflow: hidden; animation: lp-flash 4.8s ease-in-out infinite; }
 .lp-screen .lp-hud { display: flex; justify-content: space-between; padding: 10px 16px 0; font: 400 20px/1 var(--display); }
 .lp-screen .lp-hud span:first-child { color: var(--gold); }
-.lp-screen .lp-name { flex: 1; display: grid; place-items: center; text-align: center; padding: 0 16px;
-  font: 400 clamp(30px, 9vw, 46px)/0.95 var(--display); text-transform: uppercase; }
+.lp-screen .lp-name { flex: 1; display: grid; place-items: center; text-align: center; padding: 0 16px; font: 400 clamp(30px, 9vw, 46px)/0.95 var(--display); text-transform: uppercase; }
 .lp-screen .lp-taps { display: flex; gap: 6px; padding: 0 10px 10px; }
 .lp-screen .lp-taps span { flex: 1; border-radius: 7px; padding: 7px 0; text-align: center; font: 400 14px/1 var(--display); text-transform: uppercase; }
-.lp h2 { font-size: 30px; margin-bottom: 14px; }
-.lp-steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; counter-reset: step; }
-.lp-steps li { counter-increment: step; display: flex; gap: 14px; align-items: flex-start; background: var(--navy); border: 2px solid var(--navy-line); border-radius: 12px; padding: 14px; }
-.lp-steps li::before { content: counter(step, decimal-leading-zero); font: 400 30px/1 var(--display); color: var(--gold); flex: none; }
-.lp-steps b, .lp-packs b { display: block; font: 400 21px/1.1 var(--display); text-transform: uppercase; letter-spacing: .01em; margin-bottom: 3px; color: var(--chalk); }
-.lp-steps span, .lp-packs span { color: var(--chalk-dim); }
-.lp-packs { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
-.lp-packs div { --stripe: var(--gold); border-radius: 12px; background: var(--navy); border: 2px solid var(--navy-line); padding: 20px 14px 14px; box-shadow: inset 0 6px 0 var(--stripe); }
-.lp-packs div:nth-child(2) { --stripe: var(--correct); }
-.lp-packs div:nth-child(3) { --stripe: var(--pass); }
+@keyframes lp-tilt { 0%, 30%, 100% { transform: rotate(-4deg) rotateX(0); } 42%, 58% { transform: rotate(-4deg) rotateX(32deg) translateY(10px); } 70% { transform: rotate(-4deg) rotateX(0); } }
+@keyframes lp-flash { 0%, 36%, 66%, 100% { background: var(--navy); } 44%, 58% { background: var(--correct); } }
+.lp-steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; }
+.lp-steps li { display: grid; grid-template-columns: 76px 1fr; gap: 16px; align-items: center; }
+.lp-steps svg { width: 76px; height: 76px; border-radius: 50%; background: var(--navy); box-shadow: inset 0 0 0 2px var(--navy-line); }
+.lp-steps .n { font: 400 15px/1 var(--display); color: var(--gold); letter-spacing: .08em; }
+.lp-steps b { display: block; font: 400 24px/1.05 var(--display); text-transform: uppercase; letter-spacing: .01em; margin: 3px 0 4px; }
+.lp-steps span:last-child { color: var(--chalk-dim); }
+/* What's in it: a chalk panel, so it reads differently from the navy above. */
+.lp-in { background: var(--chalk); color: var(--navy-deep); border-radius: 18px; padding: 26px 20px 22px; position: relative; overflow: hidden; }
+.lp-in::before { content: ""; position: absolute; inset: 0 0 auto; height: 10px;
+  background: linear-gradient(90deg, var(--gold) 0 25%, var(--navy) 25% 50%, var(--correct) 50% 75%, var(--pass) 75%); }
+.lp-in h2 { color: var(--navy-deep); }
+.lp-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 16px 20px; margin-bottom: 22px; }
+.lp-stats div { border-left: 4px solid var(--gold); padding-left: 12px; }
+.lp-stats div:nth-child(2) { border-left-color: var(--correct); } .lp-stats div:nth-child(3) { border-left-color: var(--pass); }
+.lp-stats strong { display: block; font: 400 clamp(52px, 14vw, 72px)/0.9 var(--display); }
+.lp-stats span { font-weight: 700; color: #3a4668; }
+.lp-tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 16px; padding: 0; list-style: none; }
+.lp-tags li { background: var(--navy-deep); color: var(--chalk); border-radius: 999px; padding: 6px 12px; font-size: 15px; font-weight: 700; }
+.lp-tags li:first-child { background: var(--gold); color: var(--navy-deep); }
+.lp-in p { margin: 0; color: #3a4668; font-weight: 600; }
+.lp-end { display: flex; flex-direction: column; gap: 16px; align-items: flex-start; }
+.lp-end h2 { margin: 0; }
 .lp-foot { display: flex; flex-wrap: wrap; gap: 8px 20px; padding-top: 18px; border-top: 2px solid var(--navy-line); font-size: 15px; color: var(--chalk-dim); }
 .lp-foot a { color: var(--chalk); }
 @media (min-width: 860px) {
-  .lp { gap: 56px; padding-top: calc(56px + env(safe-area-inset-top, 0px)); }
-  .lp-hero { grid-template-columns: 1.1fr 1fr; }
-  .lp-steps { grid-template-columns: repeat(3, 1fr); }
+  .lp { gap: 72px; }
+  .lp-hero { grid-template-columns: auto 1fr; column-gap: 56px; align-items: end; min-height: min(82svh, 680px); }
+  .lp-hero .lp-stripes { grid-column: 1 / -1; }
+  .lp-what { padding-bottom: 14px; }
+  .lp-how { grid-template-columns: 1fr 1fr; gap: 56px; }
+  .lp-how h2 { grid-column: 1 / -1; margin: 0; }
+  .lp-in { padding: 40px 40px 34px; }
 }
 
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
@@ -326,40 +353,69 @@ html.landing .screen, html.landing .sheet { visibility: hidden; }
 <div id="landing" hidden>
   <main class="lp">
     <section class="lp-hero">
-      <div>
+      <h1 class="lp-mark">Head's <span>Gone!</span></h1>
+      <div class="lp-what">
         <div class="eyebrow">The football forehead game</div>
-        <h1 class="wordmark">Head's <span>Gone!</span></h1>
         <p class="lede">Stick the phone on your forehead. Your mates describe the footballer. Name them before the clock runs out.</p>
-        <div class="lp-cta">
-          <button class="btn" id="landing-play">Play in browser</button>
-          <a class="btn ghost" id="landing-store" href="https://play.google.com/store/apps/details?id=app.headsgone" target="_blank" rel="noopener">Get it on Google Play</a>
-        </div>
-        <p class="lp-note">Free to play. Best on a phone: you tilt it to answer.</p>
-      </div>
-      <div class="lp-phone" aria-hidden="true">
-        <div class="lp-screen">
-          <div class="lp-hud"><span>0:42</span><span>7</span></div>
-          <div class="lp-name">Lamine Yamal</div>
-          <div class="lp-taps"><span style="background:var(--pass)">Pass</span><span style="background:var(--correct)">Got it</span></div>
+        <div>
+          <div class="lp-cta">
+            <button class="btn lp-play" id="landing-play">Play in browser</button>
+            <a class="btn ghost" id="landing-store" href="https://play.google.com/store/apps/details?id=app.headsgone" target="_blank" rel="noopener">Get it on Google Play</a>
+          </div>
+          <p class="lp-note">Free to play. Best on a phone: you tilt it to answer.</p>
         </div>
       </div>
+      <div class="lp-stripes" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
     </section>
-    <section>
-      <h2>How it works</h2>
+
+    <section class="lp-how">
+      <h2>How to play</h2>
+      <div class="lp-phone-wrap" aria-hidden="true">
+        <div class="lp-phone">
+          <div class="lp-screen">
+            <div class="lp-hud"><span>0:42</span><span>7</span></div>
+            <div class="lp-name">Lamine Yamal</div>
+            <div class="lp-taps"><span style="background:var(--pass)">Pass</span><span style="background:var(--correct)">Got it</span></div>
+          </div>
+        </div>
+      </div>
       <ol class="lp-steps">
-        <li><div><b>Phone on your head</b><span>Pick a pack and hold the screen facing your mates.</span></div></li>
-        <li><div><b>They describe the player</b><span>Clubs, goals, haircuts, that one miss. Anything but the name.</span></div></li>
-        <li><div><b>Tilt to answer</b><span>Tilt down when you get it, up to pass. Most right when the whistle goes wins.</span></div></li>
+        <li>
+          <svg viewBox="0 0 76 76" aria-hidden="true"><circle cx="38" cy="46" r="15" fill="none" stroke="#f3efe4" stroke-width="3"/><path d="M30 61c2 4 14 4 16 0" fill="none" stroke="#f3efe4" stroke-width="3" stroke-linecap="round"/><rect x="23" y="13" width="30" height="20" rx="4" fill="#f5c244"/><path d="M33 23h10" stroke="#0c1a42" stroke-width="3" stroke-linecap="round"/></svg>
+          <div><span class="n">01</span><b>Phone on your head</b><span>Pick a pack and hold the screen out to face your mates.</span></div>
+        </li>
+        <li>
+          <svg viewBox="0 0 76 76" aria-hidden="true"><path d="M14 20h30a5 5 0 0 1 5 5v12a5 5 0 0 1-5 5H27l-8 7v-7h-5a5 5 0 0 1-5-5V25a5 5 0 0 1 5-5z" fill="#f5c244"/><path d="M36 38h26a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5h-3v6l-7-6H36a5 5 0 0 1-5-5V43a5 5 0 0 1 5-5z" fill="#f3efe4"/><circle cx="20" cy="31" r="2.5" fill="#0c1a42"/><circle cx="29" cy="31" r="2.5" fill="#0c1a42"/><circle cx="38" cy="31" r="2.5" fill="#0c1a42"/></svg>
+          <div><span class="n">02</span><b>Mates describe the player</b><span>Clubs, goals, haircuts, that one miss. Anything but the name.</span></div>
+        </li>
+        <li>
+          <svg viewBox="0 0 76 76" aria-hidden="true"><rect x="27" y="24" width="22" height="28" rx="4" fill="none" stroke="#f3efe4" stroke-width="3"/><path d="M38 6v12M32 12l6-6 6 6" fill="none" stroke="#ee7b2a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M38 58v12M32 64l6 6 6-6" fill="none" stroke="#23a85f" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <div><span class="n">03</span><b>Tilt to answer</b><span>Tilt down when you get it, up to pass. Most right at the final whistle wins.</span></div>
+        </li>
       </ol>
     </section>
-    <section>
+
+    <section class="lp-in">
       <h2>What's in it</h2>
-      <div class="lp-packs">
-        <div><b>Free packs</b><span>Nineties legends, cult heroes, gaffers, great barnets and more, free for everyone.</span></div>
-        <div><b>180 clubs</b><span>A pack of heroes for every club. Pick yours and its pack is free.</span></div>
-        <div><b>More to unlock</b><span>Extra packs in the Android app, with no ads and no sign-up.</span></div>
+      <div class="lp-stats">
+        <div><strong>16</strong><span>free packs to start</span></div>
+        <div><strong>180</strong><span>club packs</span></div>
+        <div><strong>Yours</strong><span>your own club's pack, free</span></div>
+      </div>
+      <ul class="lp-tags">
+        <li>Mixed Bag</li><li>Nineties Legends</li><li>Cult Heroes</li><li>The Gaffers</li><li>Brick Walls</li><li>Goal Machines</li><li>Perms, Mullets &amp; Barnets</li>
+      </ul>
+      <p>More packs to unlock in the Android app. No ads, no sign-up.</p>
+    </section>
+
+    <section class="lp-end">
+      <h2>Ready? Kick off.</h2>
+      <div class="lp-cta">
+        <button class="btn lp-play">Play in browser</button>
+        <a class="btn ghost" href="https://play.google.com/store/apps/details?id=app.headsgone" target="_blank" rel="noopener">Get it on Google Play</a>
       </div>
     </section>
+
     <footer class="lp-foot">
       <span>&copy; Head's Gone!</span>
       <a href="privacy.html">Privacy policy</a>
@@ -381,12 +437,13 @@ html.landing .screen, html.landing .sheet { visibility: hidden; }
   const el = document.getElementById("landing");
   el.hidden = false;
   document.documentElement.classList.add("landing");
-  document.getElementById("landing-play").onclick = () => {
+  const play = () => {
     ss("headsgone:played", "1");
     el.hidden = true;
     document.documentElement.classList.remove("landing");
     document.getElementById("open-settings")?.focus({ preventScroll: true });
   };
+  for (const b of el.querySelectorAll(".lp-play")) b.onclick = play;
 })();
 </script>
 
