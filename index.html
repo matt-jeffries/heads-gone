@@ -11,6 +11,11 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Head's Gone">
+<meta property="og:title" content="Head's Gone! The football forehead game">
+<meta property="og:description" content="Stick the phone on your forehead. Your mates describe the footballer. Free to play in your browser or on Android.">
+<meta property="og:image" content="https://headsgone.app/icons/icon-512.png">
+<meta property="og:url" content="https://headsgone.app/">
+<meta property="og:type" content="website">
 </head><body>
 <title>Head's Gone!</title>
 <meta name="claude:viewport-fit-sides" content="cover">
@@ -274,8 +279,116 @@ h2 { font: 400 32px/1 var(--display); text-transform: uppercase; margin: 0; lett
 .toast { position: fixed; left: 50%; bottom: calc(16px + env(safe-area-inset-bottom, 0px)); transform: translateX(-50%);
   background: var(--chalk); color: var(--navy-deep); padding: 10px 16px; border-radius: 10px; font-size: 15px; max-width: calc(100% - 32px); z-index: 5; }
 
+/* Website homepage: shown over the game to people who open headsgone.app in a browser.
+   Never in the Android app or an installed copy (see the script after #landing). */
+html.landing .screen, html.landing .sheet { visibility: hidden; }
+#landing { position: fixed; inset: 0; z-index: 10; overflow-y: auto; -webkit-overflow-scrolling: touch; background: var(--navy-deep);
+  background-image: repeating-linear-gradient(90deg, rgba(255,255,255,.025) 0 64px, transparent 64px 128px); }
+.lp { max-width: 1040px; margin: 0 auto; display: flex; flex-direction: column; gap: 40px;
+  padding: calc(28px + env(safe-area-inset-top, 0px)) max(16px, env(safe-area-inset-right, 0px)) calc(28px + env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px)); }
+.lp-hero { display: grid; gap: 28px; align-items: center; }
+.lp-hero .wordmark { font-size: clamp(64px, 19vw, 132px); margin: 6px 0 14px; }
+.lp-hero .lede { font-size: 20px; color: var(--chalk); max-width: 26em; }
+.lp-cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
+.lp-cta .btn { text-decoration: none; min-height: 56px; }
+.lp-note { margin: 12px 0 0; font-size: 15px; color: var(--chalk-dim); }
+.lp-phone { justify-self: center; width: min(100%, 440px); aspect-ratio: 2 / 1; border-radius: 26px; padding: 10px;
+  background: #050c22; box-shadow: inset 0 0 0 2px var(--navy-line), 0 24px 50px rgba(0,0,0,.45); transform: rotate(-4deg); }
+.lp-screen { height: 100%; border-radius: 17px; background: var(--navy); display: flex; flex-direction: column; overflow: hidden; }
+.lp-screen .lp-hud { display: flex; justify-content: space-between; padding: 10px 16px 0; font: 400 20px/1 var(--display); }
+.lp-screen .lp-hud span:first-child { color: var(--gold); }
+.lp-screen .lp-name { flex: 1; display: grid; place-items: center; text-align: center; padding: 0 16px;
+  font: 400 clamp(30px, 9vw, 46px)/0.95 var(--display); text-transform: uppercase; }
+.lp-screen .lp-taps { display: flex; gap: 6px; padding: 0 10px 10px; }
+.lp-screen .lp-taps span { flex: 1; border-radius: 7px; padding: 7px 0; text-align: center; font: 400 14px/1 var(--display); text-transform: uppercase; }
+.lp h2 { font-size: 30px; margin-bottom: 14px; }
+.lp-steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; counter-reset: step; }
+.lp-steps li { counter-increment: step; display: flex; gap: 14px; align-items: flex-start; background: var(--navy); border: 2px solid var(--navy-line); border-radius: 12px; padding: 14px; }
+.lp-steps li::before { content: counter(step, decimal-leading-zero); font: 400 30px/1 var(--display); color: var(--gold); flex: none; }
+.lp-steps b, .lp-packs b { display: block; font: 400 21px/1.1 var(--display); text-transform: uppercase; letter-spacing: .01em; margin-bottom: 3px; color: var(--chalk); }
+.lp-steps span, .lp-packs span { color: var(--chalk-dim); }
+.lp-packs { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+.lp-packs div { --stripe: var(--gold); border-radius: 12px; background: var(--navy); border: 2px solid var(--navy-line); padding: 20px 14px 14px; box-shadow: inset 0 6px 0 var(--stripe); }
+.lp-packs div:nth-child(2) { --stripe: var(--correct); }
+.lp-packs div:nth-child(3) { --stripe: var(--pass); }
+.lp-foot { display: flex; flex-wrap: wrap; gap: 8px 20px; padding-top: 18px; border-top: 2px solid var(--navy-line); font-size: 15px; color: var(--chalk-dim); }
+.lp-foot a { color: var(--chalk); }
+@media (min-width: 860px) {
+  .lp { gap: 56px; padding-top: calc(56px + env(safe-area-inset-top, 0px)); }
+  .lp-hero { grid-template-columns: 1.1fr 1fr; }
+  .lp-steps { grid-template-columns: repeat(3, 1fr); }
+}
+
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }
 </style>
+
+<!-- Website homepage. Hidden until the script below decides this is a browser visit (not the Android app). -->
+<div id="landing" hidden>
+  <main class="lp">
+    <section class="lp-hero">
+      <div>
+        <div class="eyebrow">The football forehead game</div>
+        <h1 class="wordmark">Head's <span>Gone!</span></h1>
+        <p class="lede">Stick the phone on your forehead. Your mates describe the footballer. Name them before the clock runs out.</p>
+        <div class="lp-cta">
+          <button class="btn" id="landing-play">Play in browser</button>
+          <a class="btn ghost" id="landing-store" href="https://play.google.com/store/apps/details?id=app.headsgone" target="_blank" rel="noopener">Get it on Google Play</a>
+        </div>
+        <p class="lp-note">Free to play. Best on a phone: you tilt it to answer.</p>
+      </div>
+      <div class="lp-phone" aria-hidden="true">
+        <div class="lp-screen">
+          <div class="lp-hud"><span>0:42</span><span>7</span></div>
+          <div class="lp-name">Matt Le Tissier</div>
+          <div class="lp-taps"><span style="background:var(--pass)">Pass</span><span style="background:var(--correct)">Got it</span></div>
+        </div>
+      </div>
+    </section>
+    <section>
+      <h2>How it works</h2>
+      <ol class="lp-steps">
+        <li><div><b>Phone on your head</b><span>Pick a pack and hold the screen facing your mates.</span></div></li>
+        <li><div><b>They describe the player</b><span>Clubs, goals, haircuts, that one miss. Anything but the name.</span></div></li>
+        <li><div><b>Tilt to answer</b><span>Tilt down when you get it, up to pass. Most right when the whistle goes wins.</span></div></li>
+      </ol>
+    </section>
+    <section>
+      <h2>What's in it</h2>
+      <div class="lp-packs">
+        <div><b>Free packs</b><span>Nineties legends, cult heroes, gaffers, great barnets and more, free for everyone.</span></div>
+        <div><b>180 clubs</b><span>A pack of heroes for every club. Pick yours and its pack is free.</span></div>
+        <div><b>More to unlock</b><span>Extra packs in the Android app, with no ads and no sign-up.</span></div>
+      </div>
+    </section>
+    <footer class="lp-foot">
+      <span>&copy; Head's Gone!</span>
+      <a href="privacy.html">Privacy policy</a>
+      <a href="mailto:matt@headsgone.app">Contact</a>
+    </footer>
+  </main>
+</div>
+<script>
+// Show the homepage only to browser visitors. Skipped in the Android app (Play's android-app://
+// referrer, remembered for the tab the same way as IN_APP below), in an installed copy, for
+// /?play and deep links like /#fulltime, and once "Play in browser" was pressed in this tab.
+(() => {
+  const ss = (k, v) => { try { return v === undefined ? sessionStorage.getItem(k) : sessionStorage.setItem(k, v); } catch { return null; } };
+  const inApp = document.referrer.startsWith("android-app://app.headsgone") || ss("whoareya:inapp") === "1";
+  const installed = navigator.standalone === true ||
+    matchMedia("(display-mode: standalone), (display-mode: fullscreen), (display-mode: minimal-ui)").matches;
+  const skip = new URLSearchParams(location.search).has("play") || location.hash !== "" || ss("headsgone:played") === "1";
+  if (inApp || installed || skip) return;
+  const el = document.getElementById("landing");
+  el.hidden = false;
+  document.documentElement.classList.add("landing");
+  document.getElementById("landing-play").onclick = () => {
+    ss("headsgone:played", "1");
+    el.hidden = true;
+    document.documentElement.classList.remove("landing");
+    document.getElementById("open-settings")?.focus({ preventScroll: true });
+  };
+})();
+</script>
 
 <!-- Home: pick a category -->
 <section class="screen" id="home">

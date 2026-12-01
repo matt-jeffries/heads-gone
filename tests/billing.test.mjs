@@ -60,6 +60,7 @@ async function addPage(st, { app, play = {}, storage, noPlay }) {
   await page.addInitScript(([s, p, catalog]) => {
     if (!sessionStorage.getItem("seeded")) {
       sessionStorage.setItem("seeded", "1");
+      sessionStorage.setItem("headsgone:played", "1");   // past the website homepage (tests/landing.test.mjs covers it)
       localStorage.setItem("whoareya:myclub", JSON.stringify("none"));
       for (const [k, v] of Object.entries(s)) localStorage.setItem("whoareya:" + k, JSON.stringify(v));
     }

@@ -10,6 +10,10 @@ forehead, and your mates describe the player. Tilt down = got it, tilt up = pass
 - `wikidata-categories.js` - extra categories generated from Wikidata (empty until the script runs).
 - `scripts/fetch-wikidata.mjs` - `node scripts/fetch-wikidata.mjs` queries Wikidata SPARQL and rewrites `wikidata-categories.js`.
 
+Website homepage: people who open headsgone.app in a browser see a short homepage (`#landing` in `index.html`) with
+"Play in browser" and "Get it on Google Play". The Android app, installed copies, `/?play` and deep links like
+`/#fulltime` go straight to the game, as does a reload after "Play in browser" in the same tab.
+
 Controls: tilt (DeviceOrientation; iOS asks permission on Start), the Pass / Got it buttons, or Up / Down arrow keys.
 Pause (or Escape, or leaving the app) freezes the turn; Resume carries on with the same card, clock and score.
 Settings (gear on the home screen): sound, vibration, share, rate, privacy policy, version. Bump `APP_VERSION` in `index.html` with each Play build.
