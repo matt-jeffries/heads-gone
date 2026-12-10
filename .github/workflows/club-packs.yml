@@ -1,6 +1,11 @@
 name: Build club packs
 on:
   workflow_dispatch:
+    inputs:
+      only:
+        description: "Comma-separated club ids to rebuild (blank = all)"
+        required: false
+        default: ""
   push:
     branches: [main]
     paths: [scripts/fetch-club-packs.mjs, scripts/club-wiki.json]
@@ -12,11 +17,16 @@ jobs:
     steps:
       - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
       - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
-        with: { node-version: 20 }
+        with: { node-version: 22 }
       - run: node scripts/fetch-club-packs.mjs
+        env:
+          ONLY: ${{ inputs.only }}
+      - run: node --test tests/club-packs.test.mjs tests/blocklist.test.mjs
+        # On main a failing check stops bad data being committed; on a branch, commit it so it can be reviewed.
+        continue-on-error: ${{ github.ref_name != 'main' }}
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add club-packs.js scripts/club-packs-log.txt
-          git diff --cached --quiet || git commit -m "Update club packs from Wikidata"
-          git pull --rebase origin main && git push
+          git add club-packs.js scripts/club-packs-log.txt scripts/club-packs-evidence.json scripts/club-packs-audit.json
+          git diff --cached --quiet || git commit -m "Update club packs from Wikidata and Wikipedia"
+          git pull --rebase origin "$GITHUB_REF_NAME" && git push origin "HEAD:$GITHUB_REF_NAME"
