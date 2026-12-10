@@ -76,7 +76,8 @@ test("club packs stay full and well known", () => {
   for (const club of CLUBS) {
     if (handMade.has(club.id)) continue;
     const players = CLUB_PACK_PLAYERS[club.id] || [];
-    assert.ok(players.length >= 45, `${club.id} has ${players.length} players`);
+    // Salford only reached the Football League in 2019, so few of their players have 10+ league games there.
+    assert.ok(players.length >= (club.id === "salford" ? 30 : 45), `${club.id} has ${players.length} players`);
     const thin = players.filter((p) => EVIDENCE[club.id]?.[p]?.apps < 10).length;
     assert.ok(thin <= 5, `${club.id} has ${thin} players with under 10 league apps`);
   }
