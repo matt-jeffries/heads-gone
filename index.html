@@ -663,6 +663,7 @@ html.landing .screen, html.landing .sheet { visibility: hidden; }
 
 <div class="toast" id="toast" hidden></div>
 
+<script src="blocklist.js"></script>
 <script src="categories.js"></script>
 <script src="clubs.js"></script>
 <script src="club-packs.js"></script>
@@ -685,6 +686,10 @@ html.landing .screen, html.landing .sheet { visibility: hidden; }
     CATS.push({ id: club.id, shelf: "clubs", kit: club.kit, name: (NO_THE.test(club.nick) ? "" : "The ") + club.nick,
       blurb: `Heroes of ${club.place}`, players: list });
   }
+  // Never show anyone on the blocklist (blocklist.js), whichever pack or data file they come from.
+  const nameKey = (n) => n.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase().trim();
+  const BLOCKED = new Set((window.BLOCKED_PLAYERS || []).map(nameKey));
+  for (const c of CATS) c.players = c.players.filter((p) => !BLOCKED.has(nameKey(p)));
   // Some clubs share a nickname (two Magpies, three Robins...). Stickers, the buy screen and the
   // pack screen show the place above the name; everywhere else uses c.full, which adds the place
   // when the name alone is ambiguous: "The Magpies (Newcastle)". Play's product titles match.

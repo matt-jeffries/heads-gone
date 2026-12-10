@@ -3,7 +3,13 @@
 //
 // Fame is approximated by Wikipedia sitelink count: a player with articles in
 // many languages is someone a pub crowd is likely to know.
-import { writeFile } from "node:fs/promises";
+import { readFile, writeFile } from "node:fs/promises";
+
+// Never include anyone on the blocklist (blocklist.js).
+const blockWindow = {};
+new Function("window", await readFile(new URL("../blocklist.js", import.meta.url), "utf8"))(blockWindow);
+const nameKey = (n) => n.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase().trim();
+const BLOCKED = new Set(blockWindow.BLOCKED_PLAYERS.map(nameKey));
 
 const ENDPOINT = "https://query.wikidata.org/sparql";
 const UA = "HeadsGone/0.1 (football party game; category builder)";
@@ -58,7 +64,8 @@ async function run(sparql) {
   const json = await res.json();
   return json.results.bindings
     .map((b) => b.pLabel.value)
-    .filter((name) => !/^Q\d+$/.test(name)); // drop players with no English label
+    .filter((name) => !/^Q\d+$/.test(name)) // drop players with no English label
+    .filter((name) => !BLOCKED.has(nameKey(name)));
 }
 
 const out = [];

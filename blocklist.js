@@ -1,0 +1,28 @@
+// Players we never show in Head's Gone, whatever pack or data source they come from.
+// The bar: convicted of, charged with, or publicly admitted serious offences against people,
+// such as sexual offences, offences involving children, and domestic violence. Not driving
+// offences, on-pitch incidents or cases that ended in an acquittal.
+// Used three ways: the game filters every pack with it at start-up, the Wikidata scripts drop these
+// names when they rebuild club-packs.js and wikidata-categories.js, and tests/blocklist.test.mjs
+// fails if any of them is back in the data. Matching ignores case and accents.
+window.BLOCKED_PLAYERS = [
+  "Adam Johnson",       // convicted 2016 of sexual activity with a 15-year-old girl, jailed six years
+  "Mason Greenwood",    // charged 2022 with attempted rape, assault and coercive control; dropped 2023 when witnesses withdrew
+  "Ryan Giggs",         // charged with assaulting and coercively controlling his ex-partner; jury hung 2022, retrial dropped 2023
+  "Robinho",            // convicted in Italy of gang rape (final 2022), serving nine years in Brazil
+  "Thomas Partey",      // charged in the UK with rape and sexual assault (2025-26), awaiting trial
+  "Achraf Hakimi",      // ordered to stand trial for rape in France (2026)
+  "Wissam Ben Yedder",  // convicted in France of sexual assault (2025), two-year suspended sentence
+  "Jérôme Boateng",     // convicted in Germany of assaulting his ex-partner (2021, retrial 2024)
+  "Joey Barton",        // convicted 2025 of assaulting his wife (kicking her in the head)
+  "Marlon King",        // convicted 2009 of sexual assault and assault occasioning actual bodily harm, jailed 18 months
+  "Graham Rix",         // convicted 1999 of unlawful sex with a 15-year-old girl
+  "Danny Simpson",      // convicted 2014 of assaulting his ex-partner
+  "Jorge Valdivia",     // charged in Chile with rape (2024), prosecutors seeking prison
+  "Claudio Caniggia",   // formally indicted in Argentina for aggravated sexual abuse of his ex-wife (2023)
+  "Lucas Hernandez",    // convicted in Spain 2017 after a domestic violence incident with his partner
+  "Lucas Hernández",
+  "Stan Collymore",     // publicly admitted assaulting his then-partner, 1998
+  "Paul Gascoigne",     // publicly admitted assaulting his then-wife, 1996
+  "Julio Iglesias",     // former Real Madrid youth keeper; accused 2026 of sexual assault by former employees, prosecutors investigating
+];
