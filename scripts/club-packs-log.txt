@@ -1,1 +1,7 @@
-
+arsenal: Q9617 160 candidates, 157 played for the club, 50/50 chosen; dropped {"noInfobox":0,"notAtClub":2,"fewApps":0,"blocked":1,"badName":0}
+villa: Q18711 160 candidates, 158 played for the club, 50/50 chosen; dropped {"noInfobox":0,"notAtClub":2,"fewApps":0,"blocked":0,"badName":0}
+manutd: Q18656 160 candidates, 157 played for the club, 49/49 chosen; dropped {"noInfobox":1,"notAtClub":0,"fewApps":0,"blocked":2,"badName":0}; Wikidata label differs: Q165772 -> Harry Maguire
+luton: Q18520 160 candidates, 156 played for the club, 50/50 chosen; dropped {"noInfobox":0,"notAtClub":4,"fewApps":0,"blocked":0,"badName":0}; Wikidata label differs: John Aston, Jr. -> John Aston Jr.
+betis: Q8723 160 candidates, 143 played for the club, 49/49 chosen; dropped {"noInfobox":0,"notAtClub":17,"fewApps":0,"blocked":0,"badName":0}; Wikidata label differs: Q576614 -> Luis Aragonés; Antony dos Santos -> Antony; Sergio Canales Madrazo -> Sergio Canales; elpisha -> Joaquín; Jesé Rodríguez -> Jesé; Denílson de Oliveira -> Denílson; Sergio García de la Fuente -> Sergio García
+oviedo: Q271574 160 candidates, 154 played for the club, 48/48 chosen; dropped {"noInfobox":1,"notAtClub":4,"fewApps":0,"blocked":1,"badName":0}; Wikidata label differs: Q576614 -> Luis Aragonés; Adrián López Álvarez -> Adrián López; Miguel Pérez Cuesta -> Michu; Q58303188 -> Haissem Hassan; Esteban Andrés Suárez -> Esteban; Francisco García Gómez -> Paquito García; Ignacio Vidal Miralles -> Nacho Vidal; Miguel Alfonso Herrero -> Míchel
+stuttgart: Q4512 160 candidates, 149 played for the club, 50/50 chosen; dropped {"noInfobox":0,"notAtClub":11,"fewApps":0,"blocked":0,"badName":0}; Wikidata label differs: Aliaksandr Hleb -> Alexander Hleb; Nicolás González -> Nico González

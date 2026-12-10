@@ -1,0 +1,1746 @@
+{
+ "arsenal": {
+  "Mesut Özil": {
+   "qid": "Q83488",
+   "article": "Mesut Özil",
+   "apps": 184
+  },
+  "Thierry Henry": {
+   "qid": "Q45901",
+   "article": "Thierry Henry",
+   "apps": 258
+  },
+  "Robin van Persie": {
+   "qid": "Q2339",
+   "article": "Robin van Persie",
+   "apps": 194
+  },
+  "Lukas Podolski": {
+   "qid": "Q134976",
+   "article": "Lukas Podolski",
+   "apps": 60
+  },
+  "Olivier Giroud": {
+   "qid": "Q1911",
+   "article": "Olivier Giroud",
+   "apps": 180
+  },
+  "Cesc Fàbregas": {
+   "qid": "Q17499",
+   "article": "Cesc Fàbregas",
+   "apps": 212
+  },
+  "Dennis Bergkamp": {
+   "qid": "Q185389",
+   "article": "Dennis Bergkamp",
+   "apps": 315
+  },
+  "Raheem Sterling": {
+   "qid": "Q312157",
+   "article": "Raheem Sterling",
+   "apps": 17
+  },
+  "Petr Čech": {
+   "qid": "Q483137",
+   "article": "Petr Čech",
+   "apps": 110
+  },
+  "Alexis Sánchez": {
+   "qid": "Q180553",
+   "article": "Alexis Sánchez",
+   "apps": 122
+  },
+  "Henrikh Mkhitaryan": {
+   "qid": "Q196219",
+   "article": "Henrikh Mkhitaryan",
+   "apps": 39
+  },
+  "Pierre-Emerick Aubameyang": {
+   "qid": "Q44977",
+   "article": "Pierre-Emerick Aubameyang",
+   "apps": 128
+  },
+  "Patrick Vieira": {
+   "qid": "Q46347",
+   "article": "Patrick Vieira",
+   "apps": 279
+  },
+  "David Luiz": {
+   "qid": "Q193706",
+   "article": "David Luiz",
+   "apps": 53
+  },
+  "Ashley Cole": {
+   "qid": "Q133556",
+   "article": "Ashley Cole",
+   "apps": 156
+  },
+  "Aaron Ramsey": {
+   "qid": "Q213427",
+   "article": "Aaron Ramsey",
+   "apps": 262
+  },
+  "Wojciech Szczęsny": {
+   "qid": "Q188997",
+   "article": "Wojciech Szczęsny",
+   "apps": 132
+  },
+  "Bukayo Saka": {
+   "qid": "Q59306386",
+   "article": "Bukayo Saka",
+   "apps": 233
+  },
+  "Emmanuel Adebayor": {
+   "qid": "Q386876",
+   "article": "Emmanuel Adebayor",
+   "apps": 104
+  },
+  "Andrey Arshavin": {
+   "qid": "Q47230",
+   "article": "Andrey Arshavin",
+   "apps": 105
+  },
+  "Nicolas Anelka": {
+   "qid": "Q1939",
+   "article": "Nicolas Anelka",
+   "apps": 65
+  },
+  "Mikel Arteta": {
+   "qid": "Q185572",
+   "article": "Mikel Arteta",
+   "apps": 110
+  },
+  "Theo Walcott": {
+   "qid": "Q29516",
+   "article": "Theo Walcott",
+   "apps": 270
+  },
+  "Kai Havertz": {
+   "qid": "Q27310755",
+   "article": "Kai Havertz",
+   "apps": 86
+  },
+  "Jens Lehmann": {
+   "qid": "Q57114",
+   "article": "Jens Lehmann",
+   "apps": 148
+  },
+  "Per Mertesacker": {
+   "qid": "Q70550",
+   "article": "Per Mertesacker",
+   "apps": 156
+  },
+  "Samir Nasri": {
+   "qid": "Q1920",
+   "article": "Samir Nasri",
+   "apps": 86
+  },
+  "Freddie Ljungberg": {
+   "qid": "Q10560",
+   "article": "Freddie Ljungberg",
+   "apps": 216
+  },
+  "Davor Šuker": {
+   "qid": "Q189217",
+   "article": "Davor Šuker",
+   "apps": 22
+  },
+  "Declan Rice": {
+   "qid": "Q30007142",
+   "article": "Declan Rice",
+   "apps": 122
+  },
+  "Shkodran Mustafi": {
+   "qid": "Q694014",
+   "article": "Shkodran Mustafi",
+   "apps": 102
+  },
+  "Bacary Sagna": {
+   "qid": "Q1938",
+   "article": "Bacary Sagna",
+   "apps": 213
+  },
+  "Thomas Vermaelen": {
+   "qid": "Q184177",
+   "article": "Thomas Vermaelen",
+   "apps": 110
+  },
+  "Santi Cazorla": {
+   "qid": "Q185225",
+   "article": "Santi Cazorla",
+   "apps": 129
+  },
+  "Danny Welbeck": {
+   "qid": "Q188457",
+   "article": "Danny Welbeck",
+   "apps": 88
+  },
+  "Martin Ødegaard": {
+   "qid": "Q16902219",
+   "article": "Martin Ødegaard",
+   "apps": 190
+  },
+  "Willian": {
+   "qid": "Q73480",
+   "article": "Willian (footballer, born 1988)",
+   "apps": 25
+  },
+  "Nicklas Bendtner": {
+   "qid": "Q167240",
+   "article": "Nicklas Bendtner",
+   "apps": 108
+  },
+  "Emiliano Martínez": {
+   "qid": "Q3275904",
+   "article": "Emiliano Martínez",
+   "apps": 15
+  },
+  "Tomáš Rosický": {
+   "qid": "Q29162",
+   "article": "Tomáš Rosický",
+   "apps": 170
+  },
+  "Jack Wilshere": {
+   "qid": "Q15199",
+   "article": "Jack Wilshere",
+   "apps": 125
+  },
+  "Granit Xhaka": {
+   "qid": "Q514427",
+   "article": "Granit Xhaka",
+   "apps": 225
+  },
+  "Gabriel Jesus": {
+   "qid": "Q19708656",
+   "article": "Gabriel Jesus",
+   "apps": 84
+  },
+  "Kolo Touré": {
+   "qid": "Q147589",
+   "article": "Kolo Touré",
+   "apps": 225
+  },
+  "Giovanni van Bronckhorst": {
+   "qid": "Q173360",
+   "article": "Giovanni van Bronckhorst",
+   "apps": 41
+  },
+  "Robert Pires": {
+   "qid": "Q113156",
+   "article": "Robert Pires",
+   "apps": 189
+  },
+  "Carlos Vela": {
+   "qid": "Q47950",
+   "article": "Carlos Vela",
+   "apps": 29
+  },
+  "William Gallas": {
+   "qid": "Q1937",
+   "article": "William Gallas",
+   "apps": 101
+  },
+  "Serge Gnabry": {
+   "qid": "Q59490",
+   "article": "Serge Gnabry",
+   "apps": 10
+  },
+  "Viktor Gyökeres": {
+   "qid": "Q47075606",
+   "article": "Viktor Gyökeres",
+   "apps": 47
+  }
+ },
+ "villa": {
+  "Marcus Rashford": {
+   "qid": "Q22951255",
+   "article": "Marcus Rashford",
+   "apps": 10
+  },
+  "John Terry": {
+   "qid": "Q83456",
+   "article": "John Terry",
+   "apps": 32
+  },
+  "Philippe Coutinho": {
+   "qid": "Q311872",
+   "article": "Philippe Coutinho",
+   "apps": 41
+  },
+  "Pepe Reina": {
+   "qid": "Q163666",
+   "article": "Pepe Reina",
+   "apps": 12
+  },
+  "Ashley Young": {
+   "qid": "Q10602",
+   "article": "Ashley Young",
+   "apps": 210
+  },
+  "Peter Schmeichel": {
+   "qid": "Q182314",
+   "article": "Peter Schmeichel",
+   "apps": 29
+  },
+  "James Milner": {
+   "qid": "Q191136",
+   "article": "James Milner",
+   "apps": 100
+  },
+  "Emiliano Martínez": {
+   "qid": "Q3275904",
+   "article": "Emiliano Martínez",
+   "apps": 213
+  },
+  "Kyle Walker": {
+   "qid": "Q59108",
+   "article": "Kyle Walker",
+   "apps": 15
+  },
+  "Jadon Sancho": {
+   "qid": "Q30148558",
+   "article": "Jadon Sancho",
+   "apps": 23
+  },
+  "Gary Cahill": {
+   "qid": "Q223827",
+   "article": "Gary Cahill",
+   "apps": 28
+  },
+  "Marco Asensio": {
+   "qid": "Q16148978",
+   "article": "Marco Asensio",
+   "apps": 13
+  },
+  "Milan Baroš": {
+   "qid": "Q180581",
+   "article": "Milan Baroš",
+   "apps": 42
+  },
+  "Jack Grealish": {
+   "qid": "Q16056053",
+   "article": "Jack Grealish",
+   "apps": 185
+  },
+  "Gareth Barry": {
+   "qid": "Q191855",
+   "article": "Gareth Barry",
+   "apps": 365
+  },
+  "Peter Crouch": {
+   "qid": "Q180939",
+   "article": "Peter Crouch",
+   "apps": 37
+  },
+  "Lucas Digne": {
+   "qid": "Q72648",
+   "article": "Lucas Digne",
+   "apps": 140
+  },
+  "Gareth Southgate": {
+   "qid": "Q316681",
+   "article": "Gareth Southgate",
+   "apps": 191
+  },
+  "Youri Tielemans": {
+   "qid": "Q14327453",
+   "article": "Youri Tielemans",
+   "apps": 93
+  },
+  "Ross Barkley": {
+   "qid": "Q326240",
+   "article": "Ross Barkley",
+   "apps": 78
+  },
+  "Joe Cole": {
+   "qid": "Q184946",
+   "article": "Joe Cole",
+   "apps": 12
+  },
+  "Emile Heskey": {
+   "qid": "Q191162",
+   "article": "Emile Heskey",
+   "apps": 92
+  },
+  "Jordan Ayew": {
+   "qid": "Q367861",
+   "article": "Jordan Ayew",
+   "apps": 51
+  },
+  "Tom Cleverley": {
+   "qid": "Q10577",
+   "article": "Tom Cleverley",
+   "apps": 31
+  },
+  "Alpay Özalan": {
+   "qid": "Q435749",
+   "article": "Alpay Özalan",
+   "apps": 58
+  },
+  "Idrissa Gueye": {
+   "qid": "Q46679",
+   "article": "Idrissa Gueye",
+   "apps": 35
+  },
+  "Ollie Watkins": {
+   "qid": "Q16911979",
+   "article": "Ollie Watkins",
+   "apps": 221
+  },
+  "Victor Lindelöf": {
+   "qid": "Q4125587",
+   "article": "Victor Lindelöf",
+   "apps": 30
+  },
+  "Mile Jedinak": {
+   "qid": "Q321330",
+   "article": "Mile Jedinak",
+   "apps": 70
+  },
+  "Dwight Yorke": {
+   "qid": "Q192175",
+   "article": "Dwight Yorke",
+   "apps": 231
+  },
+  "Thomas Hitzlsperger": {
+   "qid": "Q57152",
+   "article": "Thomas Hitzlsperger",
+   "apps": 99
+  },
+  "Shay Given": {
+   "qid": "Q215812",
+   "article": "Shay Given",
+   "apps": 37
+  },
+  "Stewart Downing": {
+   "qid": "Q202312",
+   "article": "Stewart Downing",
+   "apps": 63
+  },
+  "Fabian Delph": {
+   "qid": "Q166285",
+   "article": "Fabian Delph",
+   "apps": 112
+  },
+  "Adama Traoré": {
+   "qid": "Q15221199",
+   "article": "Adama Traoré (footballer, born 1996)",
+   "apps": 11
+  },
+  "Savo Milošević": {
+   "qid": "Q240456",
+   "article": "Savo Milošević",
+   "apps": 90
+  },
+  "Christian Benteke": {
+   "qid": "Q60326",
+   "article": "Christian Benteke",
+   "apps": 89
+  },
+  "David James": {
+   "qid": "Q10598",
+   "article": "David James (footballer, born 1970)",
+   "apps": 67
+  },
+  "Olof Mellberg": {
+   "qid": "Q192491",
+   "article": "Olof Mellberg",
+   "apps": 232
+  },
+  "Clément Lenglet": {
+   "qid": "Q16236859",
+   "article": "Clément Lenglet",
+   "apps": 14
+  },
+  "John Carew": {
+   "qid": "Q192986",
+   "article": "John Carew",
+   "apps": 113
+  },
+  "Darren Bent": {
+   "qid": "Q213459",
+   "article": "Darren Bent",
+   "apps": 61
+  },
+  "Donyell Malen": {
+   "qid": "Q24084301",
+   "article": "Donyell Malen",
+   "apps": 35
+  },
+  "Birkir Bjarnason": {
+   "qid": "Q865680",
+   "article": "Birkir Bjarnason",
+   "apps": 48
+  },
+  "Tom Heaton": {
+   "qid": "Q357912",
+   "article": "Tom Heaton",
+   "apps": 20
+  },
+  "Stiliyan Petrov": {
+   "qid": "Q166263",
+   "article": "Stiliyan Petrov",
+   "apps": 185
+  },
+  "Marc Albrighton": {
+   "qid": "Q311377",
+   "article": "Marc Albrighton",
+   "apps": 86
+  },
+  "Nicolas Jackson": {
+   "qid": "Q100144350",
+   "article": "Nicolas Jackson",
+   "apps": 13
+  },
+  "Gabriel Agbonlahor": {
+   "qid": "Q135314",
+   "article": "Gabriel Agbonlahor",
+   "apps": 341
+  },
+  "Steven Davis": {
+   "qid": "Q355807",
+   "article": "Steven Davis",
+   "apps": 91
+  }
+ },
+ "manutd": {
+  "Cristiano Ronaldo": {
+   "qid": "Q11571",
+   "article": "Cristiano Ronaldo",
+   "apps": 236
+  },
+  "David Beckham": {
+   "qid": "Q10520",
+   "article": "David Beckham",
+   "apps": 265
+  },
+  "Zlatan Ibrahimović": {
+   "qid": "Q46896",
+   "article": "Zlatan Ibrahimović",
+   "apps": 33
+  },
+  "Wayne Rooney": {
+   "qid": "Q266613",
+   "article": "Wayne Rooney",
+   "apps": 393
+  },
+  "Robin van Persie": {
+   "qid": "Q2339",
+   "article": "Robin van Persie",
+   "apps": 86
+  },
+  "Paul Pogba": {
+   "qid": "Q129027",
+   "article": "Paul Pogba",
+   "apps": 157
+  },
+  "Gerard Piqué": {
+   "qid": "Q17507",
+   "article": "Gerard Piqué",
+   "apps": 12
+  },
+  "Romelu Lukaku": {
+   "qid": "Q313316",
+   "article": "Romelu Lukaku",
+   "apps": 66
+  },
+  "George Best": {
+   "qid": "Q164521",
+   "article": "George Best",
+   "apps": 361
+  },
+  "Marcus Rashford": {
+   "qid": "Q22951255",
+   "article": "Marcus Rashford",
+   "apps": 293
+  },
+  "Diego Forlán": {
+   "qid": "Q261534",
+   "article": "Diego Forlán",
+   "apps": 63
+  },
+  "Ángel Di María": {
+   "qid": "Q251683",
+   "article": "Ángel Di María",
+   "apps": 27
+  },
+  "Edinson Cavani": {
+   "qid": "Q167790",
+   "article": "Edinson Cavani",
+   "apps": 41
+  },
+  "Bobby Charlton": {
+   "qid": "Q171583",
+   "article": "Bobby Charlton",
+   "apps": 606
+  },
+  "David de Gea": {
+   "qid": "Q150268",
+   "article": "David de Gea",
+   "apps": 415
+  },
+  "Eric Cantona": {
+   "qid": "Q170328",
+   "article": "Eric Cantona",
+   "apps": 143
+  },
+  "Michael Owen": {
+   "qid": "Q128829",
+   "article": "Michael Owen",
+   "apps": 31
+  },
+  "Casemiro": {
+   "qid": "Q616664",
+   "article": "Casemiro",
+   "apps": 111
+  },
+  "Nemanja Vidić": {
+   "qid": "Q163564",
+   "article": "Nemanja Vidić",
+   "apps": 211
+  },
+  "Edwin van der Sar": {
+   "qid": "Q482955",
+   "article": "Edwin van der Sar",
+   "apps": 186
+  },
+  "Raphaël Varane": {
+   "qid": "Q489039",
+   "article": "Raphaël Varane",
+   "apps": 68
+  },
+  "Bastian Schweinsteiger": {
+   "qid": "Q44298",
+   "article": "Bastian Schweinsteiger",
+   "apps": 18
+  },
+  "Ruud van Nistelrooy": {
+   "qid": "Q45626",
+   "article": "Ruud van Nistelrooy",
+   "apps": 150
+  },
+  "Carlos Tevez": {
+   "qid": "Q50600",
+   "article": "Carlos Tevez",
+   "apps": 63
+  },
+  "Rio Ferdinand": {
+   "qid": "Q483417",
+   "article": "Rio Ferdinand",
+   "apps": 312
+  },
+  "Alexis Sánchez": {
+   "qid": "Q180553",
+   "article": "Alexis Sánchez",
+   "apps": 32
+  },
+  "Henrikh Mkhitaryan": {
+   "qid": "Q196219",
+   "article": "Henrikh Mkhitaryan",
+   "apps": 39
+  },
+  "Juan Mata": {
+   "qid": "Q168740",
+   "article": "Juan Mata",
+   "apps": 196
+  },
+  "Nani": {
+   "qid": "Q482947",
+   "article": "Nani (footballer)",
+   "apps": 147
+  },
+  "Harry Maguire": {
+   "qid": "Q165772",
+   "article": "Harry Maguire",
+   "apps": 203
+  },
+  "Paul Scholes": {
+   "qid": "Q45613",
+   "article": "Paul Scholes",
+   "apps": 499
+  },
+  "Bruno Fernandes": {
+   "qid": "Q4979316",
+   "article": "Bruno Fernandes",
+   "apps": 243
+  },
+  "Michael Carrick": {
+   "qid": "Q29566",
+   "article": "Michael Carrick",
+   "apps": 316
+  },
+  "Ashley Young": {
+   "qid": "Q10602",
+   "article": "Ashley Young",
+   "apps": 192
+  },
+  "Memphis Depay": {
+   "qid": "Q1894",
+   "article": "Memphis Depay",
+   "apps": 33
+  },
+  "Patrice Evra": {
+   "qid": "Q1916",
+   "article": "Patrice Evra",
+   "apps": 273
+  },
+  "Shinji Kagawa": {
+   "qid": "Q154708",
+   "article": "Shinji Kagawa",
+   "apps": 38
+  },
+  "Javier Hernández": {
+   "qid": "Q165125",
+   "article": "Javier Hernández",
+   "apps": 103
+  },
+  "Christian Eriksen": {
+   "qid": "Q294951",
+   "article": "Christian Eriksen",
+   "apps": 73
+  },
+  "Park Ji-sung": {
+   "qid": "Q50603",
+   "article": "Park Ji-sung",
+   "apps": 134
+  },
+  "Radamel Falcao": {
+   "qid": "Q138172",
+   "article": "Radamel Falcao",
+   "apps": 26
+  },
+  "Ole Gunnar Solskjær": {
+   "qid": "Q18976",
+   "article": "Ole Gunnar Solskjær",
+   "apps": 235
+  },
+  "Luke Shaw": {
+   "qid": "Q93563",
+   "article": "Luke Shaw",
+   "apps": 244
+  },
+  "Peter Schmeichel": {
+   "qid": "Q182314",
+   "article": "Peter Schmeichel",
+   "apps": 292
+  },
+  "Antonio Valencia": {
+   "qid": "Q174486",
+   "article": "Antonio Valencia",
+   "apps": 241
+  },
+  "Gary Neville": {
+   "qid": "Q348857",
+   "article": "Gary Neville",
+   "apps": 400
+  },
+  "Danny Welbeck": {
+   "qid": "Q188457",
+   "article": "Danny Welbeck",
+   "apps": 92
+  },
+  "Sergio Romero": {
+   "qid": "Q215463",
+   "article": "Sergio Romero",
+   "apps": 61
+  },
+  "Roy Keane": {
+   "qid": "Q188632",
+   "article": "Roy Keane",
+   "apps": 326
+  }
+ },
+ "luton": {
+  "Ross Barkley": {
+   "qid": "Q326240",
+   "article": "Ross Barkley",
+   "apps": 32
+  },
+  "Victor Moses": {
+   "qid": "Q295637",
+   "article": "Victor Moses",
+   "apps": 18
+  },
+  "Daiki Hashioka": {
+   "qid": "Q39117170",
+   "article": "Daiki Hashioka",
+   "apps": 27
+  },
+  "Radomir Antić": {
+   "qid": "Q349585",
+   "article": "Radomir Antić",
+   "apps": 100
+  },
+  "Andros Townsend": {
+   "qid": "Q59064",
+   "article": "Andros Townsend",
+   "apps": 28
+  },
+  "Sean Dyche": {
+   "qid": "Q10599",
+   "article": "Sean Dyche",
+   "apps": 14
+  },
+  "Tahith Chong": {
+   "qid": "Q24961840",
+   "article": "Tahith Chong",
+   "apps": 63
+  },
+  "Curtis Davies": {
+   "qid": "Q312039",
+   "article": "Curtis Davies",
+   "apps": 56
+  },
+  "Kim Grant": {
+   "qid": "Q4283861",
+   "article": "Kim Grant (footballer)",
+   "apps": 34
+  },
+  "Tom Lockyer": {
+   "qid": "Q7816609",
+   "article": "Tom Lockyer",
+   "apps": 102
+  },
+  "Matthew Taylor": {
+   "qid": "Q158945",
+   "article": "Matthew Taylor (footballer, born 1981)",
+   "apps": 129
+  },
+  "Thomas Kaminski": {
+   "qid": "Q956961",
+   "article": "Thomas Kaminski",
+   "apps": 83
+  },
+  "Cameron Jerome": {
+   "qid": "Q356445",
+   "article": "Cameron Jerome",
+   "apps": 52
+  },
+  "James Justin": {
+   "qid": "Q26251403",
+   "article": "James Justin",
+   "apps": 90
+  },
+  "David Edwards": {
+   "qid": "Q934766",
+   "article": "David Edwards (footballer, born 1986)",
+   "apps": 19
+  },
+  "Albert Sambi Lokonga": {
+   "qid": "Q46694474",
+   "article": "Albert Sambi Lokonga",
+   "apps": 17
+  },
+  "John Hartson": {
+   "qid": "Q356392",
+   "article": "John Hartson",
+   "apps": 54
+  },
+  "Kiernan Dewsbury-Hall": {
+   "qid": "Q83632882",
+   "article": "Kiernan Dewsbury-Hall",
+   "apps": 39
+  },
+  "Simon Sluga": {
+   "qid": "Q16606329",
+   "article": "Simon Sluga",
+   "apps": 91
+  },
+  "Vidar Riseth": {
+   "qid": "Q527539",
+   "article": "Vidar Riseth",
+   "apps": 11
+  },
+  "Andre Gray": {
+   "qid": "Q4754788",
+   "article": "Andre Gray",
+   "apps": 97
+  },
+  "Emmerson Boyce": {
+   "qid": "Q561991",
+   "article": "Emmerson Boyce",
+   "apps": 186
+  },
+  "Bruce Rioch": {
+   "qid": "Q373052",
+   "article": "Bruce Rioch",
+   "apps": 149
+  },
+  "Markus Heikkinen": {
+   "qid": "Q460798",
+   "article": "Markus Heikkinen",
+   "apps": 77
+  },
+  "Graham Alexander": {
+   "qid": "Q553382",
+   "article": "Graham Alexander",
+   "apps": 150
+  },
+  "Billy Bingham": {
+   "qid": "Q863023",
+   "article": "Billy Bingham",
+   "apps": 87
+  },
+  "Derek Kevan": {
+   "qid": "Q1200057",
+   "article": "Derek Kevan",
+   "apps": 11
+  },
+  "Dean Kiely": {
+   "qid": "Q733766",
+   "article": "Dean Kiely",
+   "apps": 11
+  },
+  "Stephen O'Donnell": {
+   "qid": "Q7610116",
+   "article": "Stephen O'Donnell (footballer, born 1992)",
+   "apps": 60
+  },
+  "Carlos Edwards": {
+   "qid": "Q707180",
+   "article": "Carlos Edwards",
+   "apps": 68
+  },
+  "Mal Donaghy": {
+   "qid": "Q648928",
+   "article": "Mal Donaghy",
+   "apps": 413
+  },
+  "Malcolm Macdonald": {
+   "qid": "Q1144432",
+   "article": "Malcolm Macdonald",
+   "apps": 88
+  },
+  "Steve Foster": {
+   "qid": "Q923700",
+   "article": "Steve Foster",
+   "apps": 163
+  },
+  "Paul Dickov": {
+   "qid": "Q372272",
+   "article": "Paul Dickov",
+   "apps": 15
+  },
+  "John Aston Jr.": {
+   "qid": "Q2661402",
+   "article": "John Aston Jr.",
+   "apps": 174
+  },
+  "Chris Martin": {
+   "qid": "Q519982",
+   "article": "Chris Martin (footballer, born 1988)",
+   "apps": 40
+  },
+  "Kerry Dixon": {
+   "qid": "Q703734",
+   "article": "Kerry Dixon",
+   "apps": 75
+  },
+  "Kevin Foley": {
+   "qid": "Q458262",
+   "article": "Kevin Foley (footballer, born 1984)",
+   "apps": 151
+  },
+  "Kelvin Davis": {
+   "qid": "Q576520",
+   "article": "Kelvin Davis (footballer)",
+   "apps": 91
+  },
+  "Callum McManaman": {
+   "qid": "Q113561",
+   "article": "Callum McManaman",
+   "apps": 23
+  },
+  "Chris Nicholl": {
+   "qid": "Q2557667",
+   "article": "Chris Nicholl",
+   "apps": 97
+  },
+  "Adrian Alston": {
+   "qid": "Q372332",
+   "article": "Adrian Alston",
+   "apps": 29
+  },
+  "Kazenga LuaLua": {
+   "qid": "Q513859",
+   "article": "Kazenga LuaLua",
+   "apps": 74
+  },
+  "Jacob Butterfield": {
+   "qid": "Q2069412",
+   "article": "Jacob Butterfield",
+   "apps": 15
+  },
+  "Lars Elstrup": {
+   "qid": "Q724004",
+   "article": "Lars Elstrup",
+   "apps": 60
+  },
+  "Dan Potts": {
+   "qid": "Q4203218",
+   "article": "Dan Potts (footballer)",
+   "apps": 195
+  },
+  "Juergen Sommer": {
+   "qid": "Q1316071",
+   "article": "Juergen Sommer",
+   "apps": 82
+  },
+  "Roy Wegerle": {
+   "qid": "Q1363420",
+   "article": "Roy Wegerle",
+   "apps": 45
+  },
+  "Ryan Tunnicliffe": {
+   "qid": "Q852315",
+   "article": "Ryan Tunnicliffe",
+   "apps": 64
+  },
+  "Gary McSheffrey": {
+   "qid": "Q606902",
+   "article": "Gary McSheffrey",
+   "apps": 23
+  }
+ },
+ "betis": {
+  "Isco": {
+   "qid": "Q80892",
+   "article": "Isco",
+   "apps": 73
+  },
+  "Claudio Bravo": {
+   "qid": "Q313161",
+   "article": "Claudio Bravo",
+   "apps": 56
+  },
+  "Luis Aragonés": {
+   "qid": "Q576614",
+   "article": "Luis Aragonés",
+   "apps": 82
+  },
+  "Héctor Bellerín": {
+   "qid": "Q14947422",
+   "article": "Héctor Bellerín",
+   "apps": 96
+  },
+  "Sokratis Papastathopoulos": {
+   "qid": "Q192923",
+   "article": "Sokratis Papastathopoulos",
+   "apps": 15
+  },
+  "Fabián Ruiz": {
+   "qid": "Q18637930",
+   "article": "Fabián Ruiz",
+   "apps": 56
+  },
+  "Ricardo Rodriguez": {
+   "qid": "Q666506",
+   "article": "Ricardo Rodriguez (footballer)",
+   "apps": 41
+  },
+  "Dani Ceballos": {
+   "qid": "Q16972254",
+   "article": "Dani Ceballos",
+   "apps": 107
+  },
+  "Marc Bartra": {
+   "qid": "Q310625",
+   "article": "Marc Bartra",
+   "apps": 182
+  },
+  "Andrés Guardado": {
+   "qid": "Q19364",
+   "article": "Andrés Guardado",
+   "apps": 178
+  },
+  "Nabil Fekir": {
+   "qid": "Q14778629",
+   "article": "Nabil Fekir",
+   "apps": 135
+  },
+  "Roque Santa Cruz": {
+   "qid": "Q152492",
+   "article": "Roque Santa Cruz",
+   "apps": 33
+  },
+  "Sofyan Amrabat": {
+   "qid": "Q18428483",
+   "article": "Sofyan Amrabat",
+   "apps": 17
+  },
+  "Antony": {
+   "qid": "Q59205608",
+   "article": "Antony (footballer, born 2000)",
+   "apps": 63
+  },
+  "Sergio Canales": {
+   "qid": "Q19422",
+   "article": "Sergio Canales",
+   "apps": 164
+  },
+  "Joaquín": {
+   "qid": "Q294204",
+   "article": "Joaquín (footballer, born 1981)",
+   "apps": 445
+  },
+  "Giovani Lo Celso": {
+   "qid": "Q20743436",
+   "article": "Giovani Lo Celso",
+   "apps": 84
+  },
+  "Branko Ilić": {
+   "qid": "Q361024",
+   "article": "Branko Ilić",
+   "apps": 34
+  },
+  "Jesé": {
+   "qid": "Q513911",
+   "article": "Jesé",
+   "apps": 14
+  },
+  "William Carvalho": {
+   "qid": "Q304416",
+   "article": "William Carvalho",
+   "apps": 172
+  },
+  "Joel Campbell": {
+   "qid": "Q356797",
+   "article": "Joel Campbell",
+   "apps": 36
+  },
+  "Antonio Adán": {
+   "qid": "Q489111",
+   "article": "Antonio Adán",
+   "apps": 160
+  },
+  "Martín Montoya": {
+   "qid": "Q252596",
+   "article": "Martín Montoya",
+   "apps": 30
+  },
+  "Ayoze Pérez": {
+   "qid": "Q15427728",
+   "article": "Ayoze Pérez",
+   "apps": 50
+  },
+  "Javi García": {
+   "qid": "Q310330",
+   "article": "Javi García",
+   "apps": 53
+  },
+  "Borja Iglesias": {
+   "qid": "Q18719485",
+   "article": "Borja Iglesias",
+   "apps": 142
+  },
+  "Ricardo": {
+   "qid": "Q492484",
+   "article": "Ricardo (footballer, born 1976)",
+   "apps": 48
+  },
+  "Heiko Westermann": {
+   "qid": "Q115341",
+   "article": "Heiko Westermann",
+   "apps": 20
+  },
+  "Martín Palermo": {
+   "qid": "Q208436",
+   "article": "Martín Palermo",
+   "apps": 11
+  },
+  "Achille Emaná": {
+   "qid": "Q311657",
+   "article": "Achille Emaná",
+   "apps": 91
+  },
+  "Denílson": {
+   "qid": "Q311641",
+   "article": "Denílson (footballer, born 1977)",
+   "apps": 185
+  },
+  "Diego Llorente": {
+   "qid": "Q13382434",
+   "article": "Diego Llorente",
+   "apps": 53
+  },
+  "Cristian Tello": {
+   "qid": "Q54055",
+   "article": "Cristian Tello",
+   "apps": 140
+  },
+  "David Odonkor": {
+   "qid": "Q160795",
+   "article": "David Odonkor",
+   "apps": 51
+  },
+  "Germán Pezzella": {
+   "qid": "Q3761173",
+   "article": "Germán Pezzella",
+   "apps": 147
+  },
+  "Carles Aleñá": {
+   "qid": "Q21546191",
+   "article": "Carles Aleñá",
+   "apps": 19
+  },
+  "Guido Rodríguez": {
+   "qid": "Q18224850",
+   "article": "Guido Rodríguez",
+   "apps": 139
+  },
+  "Cédric Bakambu": {
+   "qid": "Q932982",
+   "article": "Cédric Bakambu",
+   "apps": 47
+  },
+  "Adrián": {
+   "qid": "Q3557182",
+   "article": "Adrián (footballer)",
+   "apps": 52
+  },
+  "Sergio García": {
+   "qid": "Q313201",
+   "article": "Sergio García (footballer, born 1983)",
+   "apps": 62
+  },
+  "Aïssa Mandi": {
+   "qid": "Q2876432",
+   "article": "Aïssa Mandi",
+   "apps": 152
+  },
+  "Mark González": {
+   "qid": "Q213124",
+   "article": "Mark González",
+   "apps": 44
+  },
+  "Juanito": {
+   "qid": "Q216282",
+   "article": "Juanito (footballer, born 1976)",
+   "apps": 255
+  },
+  "Robert Jarni": {
+   "qid": "Q311898",
+   "article": "Robert Jarni",
+   "apps": 98
+  },
+  "Joel Robles": {
+   "qid": "Q547296",
+   "article": "Joel Robles",
+   "apps": 56
+  },
+  "Antonio Barragán": {
+   "qid": "Q313104",
+   "article": "Antonio Barragán",
+   "apps": 55
+  },
+  "Abde Ezzalzouli": {
+   "qid": "Q109327842",
+   "article": "Abde Ezzalzouli",
+   "apps": 99
+  },
+  "Vitor Roque": {
+   "qid": "Q111016177",
+   "article": "Vitor Roque",
+   "apps": 22
+  },
+  "Youssouf Sabaly": {
+   "qid": "Q13882431",
+   "article": "Youssouf Sabaly",
+   "apps": 67
+  }
+ },
+ "oviedo": {
+  "Santi Cazorla": {
+   "qid": "Q185225",
+   "article": "Santi Cazorla",
+   "apps": 84
+  },
+  "Luis Aragonés": {
+   "qid": "Q576614",
+   "article": "Luis Aragonés",
+   "apps": 13
+  },
+  "Salomón Rondón": {
+   "qid": "Q357613",
+   "article": "Salomón Rondón",
+   "apps": 16
+  },
+  "Robert Prosinečki": {
+   "qid": "Q298190",
+   "article": "Robert Prosinečki",
+   "apps": 30
+  },
+  "Andriy Lunin": {
+   "qid": "Q27342447",
+   "article": "Andriy Lunin",
+   "apps": 20
+  },
+  "Eric Bailly": {
+   "qid": "Q18637352",
+   "article": "Eric Bailly",
+   "apps": 15
+  },
+  "Leander Dendoncker": {
+   "qid": "Q14852383",
+   "article": "Leander Dendoncker",
+   "apps": 19
+  },
+  "Adrián López": {
+   "qid": "Q314113",
+   "article": "Adrián López",
+   "apps": 30
+  },
+  "Paulo Bento": {
+   "qid": "Q316733",
+   "article": "Paulo Bento",
+   "apps": 136
+  },
+  "Michu": {
+   "qid": "Q350982",
+   "article": "Michu",
+   "apps": 122
+  },
+  "Viktor Onopko": {
+   "qid": "Q310544",
+   "article": "Viktor Onopko",
+   "apps": 216
+  },
+  "Slaviša Jokanović": {
+   "qid": "Q944426",
+   "article": "Slaviša Jokanović",
+   "apps": 62
+  },
+  "Josip Brekalo": {
+   "qid": "Q22342392",
+   "article": "Josip Brekalo",
+   "apps": 14
+  },
+  "Abel Xavier": {
+   "qid": "Q5024",
+   "article": "Abel Xavier",
+   "apps": 59
+  },
+  "Marius Lăcătuș": {
+   "qid": "Q539125",
+   "article": "Marius Lăcătuș",
+   "apps": 51
+  },
+  "McDonald Mariga": {
+   "qid": "Q313893",
+   "article": "McDonald Mariga",
+   "apps": 15
+  },
+  "Isidro Lángara": {
+   "qid": "Q470448",
+   "article": "Isidro Lángara",
+   "apps": 144
+  },
+  "Thomas Christiansen": {
+   "qid": "Q505800",
+   "article": "Thomas Christiansen",
+   "apps": 50
+  },
+  "Haissem Hassan": {
+   "qid": "Q58303188",
+   "article": "Haissem Hassan",
+   "apps": 76
+  },
+  "Yoel Bárcenas": {
+   "qid": "Q21072120",
+   "article": "Yoel Bárcenas",
+   "apps": 70
+  },
+  "Albert Nađ": {
+   "qid": "Q386269",
+   "article": "Albert Nađ",
+   "apps": 70
+  },
+  "César Martín": {
+   "qid": "Q454257",
+   "article": "César Martín",
+   "apps": 101
+  },
+  "Ratomir Dujković": {
+   "qid": "Q464115",
+   "article": "Ratomir Dujković",
+   "apps": 100
+  },
+  "Lluís Carreras": {
+   "qid": "Q1876388",
+   "article": "Lluís Carreras",
+   "apps": 30
+  },
+  "Federico Viñas": {
+   "qid": "Q62594816",
+   "article": "Federico Viñas",
+   "apps": 62
+  },
+  "Víctor Camarasa": {
+   "qid": "Q16208283",
+   "article": "Víctor Camarasa",
+   "apps": 21
+  },
+  "Carlos Martínez": {
+   "qid": "Q2528896",
+   "article": "Carlos Martínez (footballer, born April 1986)",
+   "apps": 14
+  },
+  "Rubén Miño": {
+   "qid": "Q367835",
+   "article": "Rubén Miño",
+   "apps": 13
+  },
+  "Peter Dubovský": {
+   "qid": "Q379767",
+   "article": "Peter Dubovský (footballer)",
+   "apps": 120
+  },
+  "Alejandro Arribas": {
+   "qid": "Q2699666",
+   "article": "Alejandro Arribas",
+   "apps": 65
+  },
+  "Oswaldo Alanís": {
+   "qid": "Q4114996",
+   "article": "Oswaldo Alanís",
+   "apps": 24
+  },
+  "Aarón Ñíguez": {
+   "qid": "Q303328",
+   "article": "Aarón Ñíguez",
+   "apps": 44
+  },
+  "Sergi Enrich": {
+   "qid": "Q2070654",
+   "article": "Sergi Enrich",
+   "apps": 34
+  },
+  "Pablo Maqueda": {
+   "qid": "Q794798",
+   "article": "Pablo Maqueda",
+   "apps": 71
+  },
+  "Borja Bastón": {
+   "qid": "Q2701593",
+   "article": "Borja Bastón",
+   "apps": 111
+  },
+  "Mariano García Remón": {
+   "qid": "Q144698",
+   "article": "Mariano García Remón",
+   "apps": 24
+  },
+  "Peter Møller": {
+   "qid": "Q2287918",
+   "article": "Peter Møller",
+   "apps": 38
+  },
+  "Veljko Paunović": {
+   "qid": "Q612930",
+   "article": "Veljko Paunović",
+   "apps": 22
+  },
+  "Arsenio Iglesias": {
+   "qid": "Q704688",
+   "article": "Arsenio Iglesias",
+   "apps": 37
+  },
+  "David Costas": {
+   "qid": "Q14742658",
+   "article": "David Costas",
+   "apps": 156
+  },
+  "Esteban": {
+   "qid": "Q921882",
+   "article": "Esteban (footballer)",
+   "apps": 250
+  },
+  "Javier Paredes": {
+   "qid": "Q27688",
+   "article": "Javier Paredes",
+   "apps": 40
+  },
+  "Vicente Engonga": {
+   "qid": "Q2442188",
+   "article": "Vicente Engonga",
+   "apps": 11
+  },
+  "Julio Dely Valdés": {
+   "qid": "Q553353",
+   "article": "Julio Dely Valdés",
+   "apps": 103
+  },
+  "Kwasi Sibo": {
+   "qid": "Q66370589",
+   "article": "Kwasi Sibo",
+   "apps": 64
+  },
+  "Paquito García": {
+   "qid": "Q3821012",
+   "article": "Paquito García",
+   "apps": 115
+  },
+  "Nacho Vidal": {
+   "qid": "Q37186853",
+   "article": "Nacho Vidal (footballer)",
+   "apps": 47
+  },
+  "Míchel": {
+   "qid": "Q2075500",
+   "article": "Míchel (footballer, born 1988)",
+   "apps": 18
+  }
+ },
+ "stuttgart": {
+  "Philipp Lahm": {
+   "qid": "Q43682",
+   "article": "Philipp Lahm",
+   "apps": 53
+  },
+  "Jürgen Klinsmann": {
+   "qid": "Q57079",
+   "article": "Jürgen Klinsmann",
+   "apps": 156
+  },
+  "Sami Khedira": {
+   "qid": "Q54094",
+   "article": "Sami Khedira",
+   "apps": 98
+  },
+  "Mario Gómez": {
+   "qid": "Q45766",
+   "article": "Mario Gómez",
+   "apps": 191
+  },
+  "Dunga": {
+   "qid": "Q215890",
+   "article": "Dunga",
+   "apps": 54
+  },
+  "Shinji Okazaki": {
+   "qid": "Q310612",
+   "article": "Shinji Okazaki",
+   "apps": 63
+  },
+  "Jens Lehmann": {
+   "qid": "Q57114",
+   "article": "Jens Lehmann",
+   "apps": 65
+  },
+  "Wataru Endo": {
+   "qid": "Q10526787",
+   "article": "Wataru Endo",
+   "apps": 120
+  },
+  "Antonio Rüdiger": {
+   "qid": "Q96755",
+   "article": "Antonio Rüdiger",
+   "apps": 66
+  },
+  "Timo Werner": {
+   "qid": "Q3529022",
+   "article": "Timo Werner",
+   "apps": 95
+  },
+  "Benjamin Pavard": {
+   "qid": "Q19599124",
+   "article": "Benjamin Pavard",
+   "apps": 84
+  },
+  "Cacau": {
+   "qid": "Q57148",
+   "article": "Cacau",
+   "apps": 263
+  },
+  "Gōtoku Sakai": {
+   "qid": "Q558820",
+   "article": "Gōtoku Sakai",
+   "apps": 71
+  },
+  "Takuma Asano": {
+   "qid": "Q11557367",
+   "article": "Takuma Asano",
+   "apps": 41
+  },
+  "Genki Haraguchi": {
+   "qid": "Q982163",
+   "article": "Genki Haraguchi",
+   "apps": 13
+  },
+  "Holger Badstuber": {
+   "qid": "Q151278",
+   "article": "Holger Badstuber",
+   "apps": 56
+  },
+  "Hajime Hosogai": {
+   "qid": "Q287841",
+   "article": "Hajime Hosogai",
+   "apps": 10
+  },
+  "Guido Buchwald": {
+   "qid": "Q77305",
+   "article": "Guido Buchwald",
+   "apps": 325
+  },
+  "Matthias Sammer": {
+   "qid": "Q57183",
+   "article": "Matthias Sammer",
+   "apps": 63
+  },
+  "Alexander Hleb": {
+   "qid": "Q188542",
+   "article": "Alexander Hleb",
+   "apps": 164
+  },
+  "Khalid Boulahrouz": {
+   "qid": "Q191848",
+   "article": "Khalid Boulahrouz",
+   "apps": 64
+  },
+  "Vedad Ibišević": {
+   "qid": "Q155604",
+   "article": "Vedad Ibišević",
+   "apps": 86
+  },
+  "Ottmar Hitzfeld": {
+   "qid": "Q44478",
+   "article": "Ottmar Hitzfeld",
+   "apps": 80
+  },
+  "Kevin Kurányi": {
+   "qid": "Q152968",
+   "article": "Kevin Kurányi",
+   "apps": 99
+  },
+  "Thomas Hitzlsperger": {
+   "qid": "Q57152",
+   "article": "Thomas Hitzlsperger",
+   "apps": 125
+  },
+  "Kevin Großkreutz": {
+   "qid": "Q158367",
+   "article": "Kevin Großkreutz",
+   "apps": 26
+  },
+  "Deniz Undav": {
+   "qid": "Q55955918",
+   "article": "Deniz Undav",
+   "apps": 91
+  },
+  "Jon Dahl Tomasson": {
+   "qid": "Q203657",
+   "article": "Jon Dahl Tomasson",
+   "apps": 30
+  },
+  "Ron-Robert Zieler": {
+   "qid": "Q155049",
+   "article": "Ron-Robert Zieler",
+   "apps": 68
+  },
+  "Omar Marmoush": {
+   "qid": "Q28065104",
+   "article": "Omar Marmoush",
+   "apps": 21
+  },
+  "Pavel Pogrebnyak": {
+   "qid": "Q205778",
+   "article": "Pavel Pogrebnyak",
+   "apps": 68
+  },
+  "Filip Kostić": {
+   "qid": "Q249198",
+   "article": "Filip Kostić",
+   "apps": 59
+  },
+  "Oriol Romeu": {
+   "qid": "Q274523",
+   "article": "Oriol Romeu",
+   "apps": 27
+  },
+  "Sebastian Rudy": {
+   "qid": "Q60315",
+   "article": "Sebastian Rudy",
+   "apps": 15
+  },
+  "Sven Ulreich": {
+   "qid": "Q60340",
+   "article": "Sven Ulreich",
+   "apps": 176
+  },
+  "Martin Harnik": {
+   "qid": "Q60360",
+   "article": "Martin Harnik",
+   "apps": 173
+  },
+  "Nico González": {
+   "qid": "Q43381082",
+   "article": "Nico González (footballer, born 1998)",
+   "apps": 72
+  },
+  "Steven Zuber": {
+   "qid": "Q673702",
+   "article": "Steven Zuber",
+   "apps": 14
+  },
+  "Federico Macheda": {
+   "qid": "Q208673",
+   "article": "Federico Macheda",
+   "apps": 14
+  },
+  "Mitchell Langerak": {
+   "qid": "Q691911",
+   "article": "Mitchell Langerak",
+   "apps": 36
+  },
+  "Gonzalo Castro": {
+   "qid": "Q28239",
+   "article": "Gonzalo Castro",
+   "apps": 79
+  },
+  "Dennis Aogo": {
+   "qid": "Q154311",
+   "article": "Dennis Aogo",
+   "apps": 44
+  },
+  "Gregor Kobel": {
+   "qid": "Q36184031",
+   "article": "Gregor Kobel",
+   "apps": 64
+  },
+  "Hiroki Itō": {
+   "qid": "Q30933054",
+   "article": "Hiroki Itō (footballer, born 1999)",
+   "apps": 85
+  },
+  "William Kvist": {
+   "qid": "Q298480",
+   "article": "William Kvist",
+   "apps": 68
+  },
+  "Markus Babbel": {
+   "qid": "Q61225",
+   "article": "Markus Babbel",
+   "apps": 46
+  },
+  "Slobodan Dubajić": {
+   "qid": "Q514012",
+   "article": "Slobodan Dubajić",
+   "apps": 116
+  },
+  "Horst Köppel": {
+   "qid": "Q62089",
+   "article": "Horst Köppel",
+   "apps": 124
+  },
+  "Serhou Guirassy": {
+   "qid": "Q18637429",
+   "article": "Serhou Guirassy",
+   "apps": 50
+  },
+  "Thomas Berthold": {
+   "qid": "Q57433",
+   "article": "Thomas Berthold",
+   "apps": 191
+  }
+ }
+}
