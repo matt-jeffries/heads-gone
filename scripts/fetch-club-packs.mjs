@@ -13,7 +13,12 @@ const existing = {};
 if (!process.env.FULL) {
   try { new Function("window", await readFile(new URL("club-packs.js", root), "utf8"))(existing); } catch {}
 }
-const done = existing.CLUB_PACK_PLAYERS || {};
+// Never include anyone on the blocklist (blocklist.js), in new lists or ones already built.
+new Function("window", await readFile(new URL("blocklist.js", root), "utf8"))(window);
+const nameKey = (n) => n.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase().trim();
+const BLOCKED = new Set(window.BLOCKED_PLAYERS.map(nameKey));
+const allowed = (list) => list.filter((n) => !BLOCKED.has(nameKey(n)));
+const done = Object.fromEntries(Object.entries(existing.CLUB_PACK_PLAYERS || {}).map(([id, l]) => [id, allowed(l)]));
 const SKIP = new Set([...(process.env.SKIP?.split(",") || []), ...Object.keys(done)]);
 const wait = (ms) => new Promise((r) => setTimeout(r, ms));
 
@@ -60,7 +65,7 @@ for (const club of window.CLUBS) {
   try {
     const q = await qid(titles[club.id]);
     if (!q) { log.push(`${club.id}: no Wikidata item for "${titles[club.id]}"`); continue; }
-    const list = await players(q);
+    const list = allowed(await players(q));
     log.push(`${club.id}: ${q} ${list.length} players`);
     if (list.length >= 20) out.push({ id: club.id, players: list });
   } catch (e) { log.push(`${club.id}: ${e.message}`); }
