@@ -79,7 +79,7 @@ test("club packs stay full and well known", () => {
     // Salford only reached the Football League in 2019, so few of their players have 10+ league games there.
     assert.ok(players.length >= (club.id === "salford" ? 30 : 45), `${club.id} has ${players.length} players`);
     const thin = players.filter((p) => EVIDENCE[club.id]?.[p]?.apps < 10).length;
-    assert.ok(thin <= 5, `${club.id} has ${thin} players with under 10 league apps`);
+    assert.ok(thin <= (club.id === "salford" ? 12 : 5), `${club.id} has ${thin} players with under 10 league apps`);
   }
 });
 
