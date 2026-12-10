@@ -1,344 +1,10888 @@
 {
  "arsenal": {
-  "removed": [
-   [
-    "Kepa Arrizabalaga",
-    "only 2 league apps"
-   ],
-   [
-    "Takuma ano",
-    "not a footballer with a Wikidata spell at the club"
-   ]
-  ],
-  "added": [
-   "Serge Gnabry",
-   "Viktor Gyökeres"
-  ]
+  "removed": [],
+  "added": []
  },
  "villa": {
   "removed": [
    [
-    "Robbie Keane",
-    "only 6 league apps"
+    "Gabriel Agbonlahor",
+    "341 apps, but less famous than the 50 chosen"
    ],
    [
-    "Robert Pires",
-    "only 9 league apps"
-   ],
-   [
-    "Leon Goretzka",
-    "only 8 league apps"
-   ],
-   [
-    "Philippe Senderos",
-    "only 8 league apps"
-   ],
-   [
-    "Michael Bradley",
-    "only 3 league apps"
-   ],
-   [
-    "Alejandro Garnacho",
-    "only 4 league apps"
+    "Steven Davis",
+    "91 apps, but less famous than the 50 chosen"
    ]
   ],
   "added": [
-   "Tom Heaton",
-   "Stiliyan Petrov",
-   "Marc Albrighton",
-   "Nicolas Jackson",
-   "Gabriel Agbonlahor",
-   "Steven Davis"
+   "Brad Friedel",
+   "Ryan Bertrand"
   ]
  },
- "manutd": {
+ "bournemouth": {
   "removed": [
    [
-    "Jason Statham",
-    "no football infobox (not a footballer)"
+    "George Best",
+    "only 5 league apps"
+   ],
+   [
+    "Adam Lallana",
+    "only 3 league apps"
+   ],
+   [
+    "Ryan Bertrand",
+    "only 5 league apps"
+   ],
+   [
+    "Christian Atsu",
+    "only 0 league apps"
+   ],
+   [
+    "Fraser Forster",
+    "only 0 league apps"
+   ],
+   [
+    "Ørjan Nyland",
+    "only 1 league apps"
+   ],
+   [
+    "Jack Cork",
+    "only 7 league apps"
+   ],
+   [
+    "Robbie Brady",
+    "only 6 league apps"
+   ],
+   [
+    "Illya Zabarnyi",
+    "Wikidata label is wrong, real name Illia Zabarnyi"
+   ],
+   [
+    "Ryan Mason",
+    "no senior spell at the club"
+   ],
+   [
+    "Kenwyne Jones",
+    "only 6 league apps"
+   ],
+   [
+    "Darren Randolph",
+    "only 0 league apps"
+   ],
+   [
+    "Juan Manuel Iturbe",
+    "Wikidata label is wrong, real name Juan Iturbe"
+   ]
+  ],
+  "added": [
+   "Illia Zabarnyi",
+   "Kieffer Moore",
+   "Matías Viña",
+   "Adam Smith",
+   "Benik Afobe",
+   "Max Gradel",
+   "Lewis Cook",
+   "Dango Ouattara",
+   "David Brooks",
+   "Darren Anderton",
+   "Nat Phillips",
+   "Philip Billing",
+   "Joel Ward"
+  ]
+ },
+ "brentford": {
+  "removed": [
+   [
+    "Harry Redknapp",
+    "only 1 league apps"
+   ],
+   [
+    "Les Ferdinand",
+    "only 3 league apps"
+   ],
+   [
+    "Thomas Strakosha",
+    "only 2 league apps"
+   ],
+   [
+    "Chuba Akpom",
+    "only 4 league apps"
+   ],
+   [
+    "Jeffrey Schlupp",
+    "only 9 league apps"
+   ],
+   [
+    "Saido Berahino",
+    "only 8 league apps"
+   ],
+   [
+    "Tommy Smith",
+    "only 8 league apps"
+   ],
+   [
+    "El Hadji Malick Diouf",
+    "only 7 league apps"
+   ],
+   [
+    "Alex McCarthy",
+    "only 3 league apps"
+   ],
+   [
+    "Kenny Sansom",
+    "only 8 league apps"
+   ],
+   [
+    "Paul Merson",
+    "only 7 league apps"
+   ],
+   [
+    "Halil Dervişoğlu",
+    "only 5 league apps"
+   ]
+  ],
+  "added": [
+   "Pontus Jansson",
+   "Henrik Dalsgaard",
+   "Ben Mee",
+   "Vitaly Janelt",
+   "Nico Yennaris",
+   "Rico Henry",
+   "Sergi Canós",
+   "Ron Greenwood",
+   "Peter Broadbent",
+   "Alex Pritchard",
+   "Marcus Gayle",
+   "Deon Burton"
+  ]
+ },
+ "brighton": {
+  "removed": [
+   [
+    "Marc Hagit Cucurella",
+    "Wikidata label is wrong, real name Marc Cucurella"
+   ],
+   [
+    "Viktor Gyökeres",
+    "only 0 league apps"
+   ],
+   [
+    "Tim Krul",
+    "only 0 league apps"
+   ],
+   [
+    "Darren Bent",
+    "only 5 league apps"
+   ],
+   [
+    "Fikayo Tomori",
+    "only 9 league apps"
+   ],
+   [
+    "Mahmoud Dahoud",
+    "only 9 league apps"
+   ],
+   [
+    "Julio César Enciso",
+    "Wikidata label is wrong, real name Julio Enciso"
+   ],
+   [
+    "Ali Al-Habsi",
+    "only 1 league apps"
+   ],
+   [
+    "Leo Østigård",
+    "only 0 league apps"
+   ]
+  ],
+  "added": [
+   "Marc Cucurella",
+   "Julio Enciso",
+   "Aaron Mooy",
+   "Ferdi Kadıoğlu",
+   "Davy Pröpper",
+   "Diego Gómez",
+   "Jürgen Locadia",
+   "Liam Rosenior",
+   "Mats Wieffer"
+  ]
+ },
+ "burnley": {
+  "removed": [
+   [
+    "Peter Crouch",
+    "only 6 league apps"
+   ],
+   [
+    "Anders Lindegaard",
+    "only 0 league apps"
+   ],
+   [
+    "Wayne Hennessey",
+    "only 2 league apps"
+   ],
+   [
+    "Paul Robinson",
+    "only 3 league apps"
+   ],
+   [
+    "John Guidetti",
+    "only 5 league apps"
+   ],
+   [
+    "Besart Berisha",
+    "only 0 league apps"
+   ],
+   [
+    "Jonjo Shelvey",
+    "only 2 league apps"
+   ],
+   [
+    "Danny Drinkwater",
+    "only 1 league apps"
+   ],
+   [
+    "Chris Baird",
+    "only 7 league apps"
+   ],
+   [
+    "Jonathan Walters",
+    "only 3 league apps"
+   ],
+   [
+    "Shane Duffy",
+    "only 1 league apps"
+   ],
+   [
+    "Dwight McNeil",
+    "134 apps, but less famous than the 50 chosen"
+   ]
+  ],
+  "added": [
+   "Axel Tuanzebe",
+   "Matěj Vydra",
+   "Steven Fletcher",
+   "Nathan Delfouneso",
+   "Eric Djemba-Djemba",
+   "Maxwel Cornet",
+   "Lyle Foster",
+   "Zeki Amdouni",
+   "Nathan Redmond",
+   "Connor Roberts",
+   "Matthew Taylor",
+   "Dimitrios Papadopoulos"
+  ]
+ },
+ "chelsea": {
+  "removed": [
+   [
+    "Kevin De Bruyne",
+    "only 3 league apps"
+   ],
+   [
+    "Jordan Henderson",
+    "only 8 league apps"
    ],
    [
     "Juan Mata Pata",
     "not a footballer with a Wikidata spell at the club"
    ],
    [
-    "Víctor Valdés",
-    "only 2 league apps"
+    "Ricardo Quaresma",
+    "only 4 league apps"
    ]
   ],
   "added": [
    "Juan Mata",
-   "Harry Maguire",
-   "Sergio Romero"
+   "Oscar",
+   "Kepa Arrizabalaga",
+   "João Félix"
   ]
  },
- "luton": {
+ "eagles": {
   "removed": [
    [
-    "Tim Krul",
+    "Edgar Davids",
     "only 6 league apps"
+   ],
+   [
+    "Takehiro Tomiyasu",
+    "only 3 league apps"
+   ],
+   [
+    "Roy Hodgson",
+    "only 0 league apps"
+   ],
+   [
+    "Loïc Rémy",
+    "only 5 league apps"
+   ],
+   [
+    "Matthew Upson",
+    "only 7 league apps"
+   ],
+   [
+    "Rob Holding",
+    "only 0 league apps"
+   ],
+   [
+    "Aliou Cissé",
+    "no senior spell at the club"
+   ],
+   [
+    "Axel Disasi",
+    "only 8 league apps"
+   ],
+   [
+    "Cédric Carrasso",
+    "only 1 league apps"
+   ]
+  ],
+  "added": [
+   "Michael Olise",
+   "Ismaïla Sarr",
+   "Jack Butland",
+   "Chris Coleman",
+   "Patrick van Aanholt",
+   "Andros Townsend",
+   "Kevin Phillips",
+   "Joe Ledley",
+   "Lee Chung-yong"
+  ]
+ },
+ "everton": {
+  "removed": [
+   [
+    "Shkodran Mustafi",
+    "only 0 league apps"
+   ],
+   [
+    "Philippe Senderos",
+    "only 2 league apps"
+   ],
+   [
+    "Thomas Hitzlsperger",
+    "only 7 league apps"
+   ],
+   [
+    "Asmir Begović",
+    "only 4 league apps"
+   ],
+   [
+    "Neville Southall",
+    "not a footballer with a Wikidata spell at the club"
+   ]
+  ],
+  "added": [
+   "Fabian Delph",
+   "Séamus Coleman",
+   "Moise Kean",
+   "Phil Neville",
+   "Nikola Vlašić"
+  ]
+ },
+ "fulham": {
+  "removed": [
+   [
+    "Jari Litmanen",
+    "only 0 league apps"
+   ],
+   [
+    "Cédric Soares",
+    "only 6 league apps"
+   ],
+   [
+    "André-Frank Zambo Anguissa",
+    "Wikidata label is wrong, real name Frank Anguissa"
+   ],
+   [
+    "Gaël Kakuta",
+    "only 7 league apps"
+   ],
+   [
+    "Martin O'Neill",
+    "only 0 league apps"
+   ],
+   [
+    "Kostas Mitroglou",
+    "only 3 league apps"
+   ],
+   [
+    "Harvey Elliott",
+    "only 2 league apps"
+   ],
+   [
+    "Zdeněk Grygera",
+    "only 5 league apps"
+   ]
+  ],
+  "added": [
+   "Frank Anguissa",
+   "Urby Emanuelson",
+   "Dan Burn",
+   "Mario Lemina",
+   "Calum Chambers",
+   "Papa Bouba Diop",
+   "John Paintsil",
+   "Luciano Vietto"
+  ]
+ },
+ "leeds": {
+  "removed": [
+   [
+    "Ross Barkley",
+    "only 4 league apps"
+   ],
+   [
+    "Danny Rose",
+    "only 0 league apps"
+   ],
+   [
+    "David Seaman",
+    "no senior spell at the club"
+   ],
+   [
+    "Yōsuke Ideguchi",
+    "only 0 league apps"
+   ],
+   [
+    "Scott Carson",
+    "only 3 league apps"
+   ],
+   [
+    "Joel Griffiths",
+    "only 2 league apps"
+   ],
+   [
+    "Sam Vokes",
+    "only 8 league apps"
+   ],
+   [
+    "Nicky Byrne",
+    "no senior spell at the club"
+   ],
+   [
+    "Andros Townsend",
+    "only 6 league apps"
+   ]
+  ],
+  "added": [
+   "Jonathan Woodgate",
+   "Daniel James",
+   "Billy Bremner",
+   "Eddie Nketiah",
+   "Robin Koch",
+   "Vurnon Anita",
+   "Sol Bamba",
+   "Pablo Hernández",
+   "Tomas Brolin"
+  ]
+ },
+ "liverpool": {
+  "removed": [
+   [
+    "Nuri Şahin",
+    "only 7 league apps"
+   ],
+   [
+    "Ibrahima Konaté",
+    "118 apps, but less famous than the 50 chosen"
+   ]
+  ],
+  "added": [
+   "Simon Mignolet",
+   "Peter Crouch"
+  ]
+ },
+ "mancity": {
+  "removed": [
+   [
+    "George Weah",
+    "only 7 league apps"
+   ],
+   [
+    "Kasper Schmeichel",
+    "only 8 league apps"
+   ],
+   [
+    "Maicon",
+    "only 9 league apps"
+   ],
+   [
+    "Colin Bell",
+    "not a footballer with a Wikidata spell at the club"
+   ],
+   [
+    "Shaun Wright-Phillips",
+    "217 apps, but less famous than the 50 chosen"
+   ]
+  ],
+  "added": [
+   "Denis Law",
+   "Aleksandar Kolarov",
+   "Danilo",
+   "Pablo Zabaleta",
+   "Georgios Samaras"
+  ]
+ },
+ "manutd": {
+  "removed": [],
+  "added": []
+ },
+ "magpies": {
+  "removed": [
+   [
+    "Seydou Doumbia",
+    "only 3 league apps"
+   ],
+   [
+    "Sol Campbell",
+    "only 7 league apps"
+   ],
+   [
+    "Loris Karius",
+    "only 1 league apps"
+   ],
+   [
+    "Brad Friedel",
+    "no senior spell at the club"
+   ],
+   [
+    "Peter Beardsley",
+    "276 apps, but less famous than the 50 chosen"
+   ],
+   [
+    "Les Ferdinand",
+    "68 apps, but less famous than the 50 chosen"
+   ]
+  ],
+  "added": [
+   "Christian Atsu",
+   "Mirandinha",
+   "Ayoze Pérez",
+   "Martin Dúbravka",
+   "Ki Sung-yueng",
+   "Geremi"
+  ]
+ },
+ "forest": {
+  "removed": [
+   [
+    "John Terry",
+    "only 6 league apps"
+   ],
+   [
+    "Aaron Ramsey",
+    "only 5 league apps"
+   ],
+   [
+    "Oleksandr Zinchenko",
+    "only 5 league apps"
    ],
    [
     "Matthew Upson",
     "only 1 league apps"
    ],
    [
-    "Erik Pieters",
-    "only 0 league apps"
+    "Wayne Hennessey",
+    "only 4 league apps"
    ],
    [
-    "Daryl Murphy",
-    "only 0 league apps"
-   ],
-   [
-    "Mark Burke",
+    "Federico Macheda",
     "only 3 league apps"
    ],
    [
-    "David Forde",
-    "only 5 league apps"
+    "Giovanni Reyna",
+    "no football infobox (not a footballer)"
    ],
    [
-    "Marc Wilson",
-    "only 4 league apps"
-   ],
-   [
-    "Brendan Galloway",
-    "only 3 league apps"
-   ],
-   [
-    "Ben Alnwick",
-    "only 4 league apps"
-   ],
-   [
-    "Ronny Rosenthal",
-    "no senior spell at the club"
-   ],
-   [
-    "Besian Idrizaj",
-    "only 7 league apps"
-   ],
-   [
-    "Efe Sodje",
-    "only 9 league apps"
-   ],
-   [
-    "John Aston, Jr.",
-    "Wikidata label is wrong, real name John Aston Jr."
-   ],
-   [
-    "Marc Pugh",
-    "only 4 league apps"
-   ],
-   [
-    "Dave Sexton",
-    "only 9 league apps"
-   ],
-   [
-    "Colin Todd",
-    "only 2 league apps"
-   ]
-  ],
-  "added": [
-   "Andros Townsend",
-   "Tahith Chong",
-   "Tom Lockyer",
-   "John Aston Jr.",
-   "Kevin Foley",
-   "Kelvin Davis",
-   "Callum McManaman",
-   "Chris Nicholl",
-   "Adrian Alston",
-   "Jacob Butterfield",
-   "Lars Elstrup",
-   "Dan Potts",
-   "Juergen Sommer",
-   "Roy Wegerle",
-   "Ryan Tunnicliffe",
-   "Gary McSheffrey"
-  ]
- },
- "betis": {
-  "removed": [
-   [
-    "Rafael van der Vaart",
-    "only 7 league apps"
-   ],
-   [
-    "Takashi Inui",
+    "Douglas Luiz",
     "only 8 league apps"
    ],
    [
-    "Ernst Happel",
-    "no senior spell at the club"
+    "Jonjo Shelvey",
+    "only 8 league apps"
    ],
    [
-    "Antony dos Santos",
-    "Wikidata label is wrong, real name Antony"
-   ],
-   [
-    "José Manuel Pinto",
+    "Ashkan Dejagah",
     "only 1 league apps"
    ],
    [
-    "elpisha",
-    "Wikidata label is wrong, real name Joaquín"
+    "James Ward-Prowse",
+    "only 9 league apps"
    ],
    [
-    "Sergio Canales Madrazo",
-    "Wikidata label is wrong, real name Sergio Canales"
-   ],
-   [
-    "Jesé Rodríguez",
-    "Wikidata label is wrong, real name Jesé"
-   ],
-   [
-    "Javier Clemente",
-    "no senior spell at the club"
-   ],
-   [
-    "Denílson de Oliveira",
-    "Wikidata label is wrong, real name Denílson"
-   ],
-   [
-    "Juande Ramos",
-    "no senior spell at the club"
-   ],
-   [
-    "Leandro Damião",
-    "only 3 league apps"
-   ],
-   [
-    "Johnny Rep",
-    "no senior spell at the club"
-   ],
-   [
-    "Héctor Cúper",
-    "not a footballer with a Wikidata spell at the club"
-   ],
-   [
-    "Luis Fernandez",
-    "no senior spell at the club"
+    "Sean Dyche",
+    "only 0 league apps"
    ]
   ],
   "added": [
-   "Luis Aragonés",
-   "Antony",
-   "Sergio Canales",
-   "Joaquín",
-   "Jesé",
-   "Denílson",
-   "Sergio García",
-   "Mark González",
-   "Juanito",
-   "Robert Jarni",
-   "Joel Robles",
-   "Antonio Barragán",
-   "Abde Ezzalzouli",
-   "Vitor Roque",
-   "Youssouf Sabaly"
+   "Armand Traoré",
+   "Jermaine Jenas",
+   "Bojan Jokić",
+   "Hans van Breukelen",
+   "Michail Antonio",
+   "Stuart Pearce",
+   "Matty Cash",
+   "Brice Samba",
+   "Matt Turner",
+   "David Vaughan",
+   "Adlène Guedioura",
+   "Ryan Mendes"
   ]
  },
- "oviedo": {
+ "blackcats": {
   "removed": [
    [
-    "Adrián López Álvarez",
-    "Wikidata label is wrong, real name Adrián López"
+    "Sulley Muntari",
+    "only 9 league apps"
    ],
    [
-    "Miguel Pérez Cuesta",
-    "Wikidata label is wrong, real name Michu"
+    "Thomas Meunier",
+    "only 8 league apps"
    ],
    [
-    "Romario Ibarra",
+    "Andy Cole",
     "only 7 league apps"
    ],
    [
-    "Veljko Paunovićhshsjs",
-    "not a footballer with a Wikidata spell at the club"
+    "Patrick Mboma",
+    "only 9 league apps"
    ],
    [
-    "Juan Carlos Unzué",
+    "Wayne Bridge",
+    "only 8 league apps"
+   ],
+   [
+    "Marcos Alonso Mendoza",
+    "Wikidata label is wrong, real name Marcos Alonso"
+   ],
+   [
+    "Stewart Downing",
+    "only 7 league apps"
+   ],
+   [
+    "Emmanuel Eboué",
     "only 0 league apps"
    ],
    [
-    "Javi Venta",
+    "Joleon Lescott",
+    "only 2 league apps"
+   ],
+   [
+    "Antoine Semenyo",
+    "only 7 league apps"
+   ]
+  ],
+  "added": [
+   "Marcos Alonso",
+   "Vito Mannone",
+   "Ally McCoist",
+   "Ricky Álvarez",
+   "Bertrand Traoré",
+   "Ahmed Elmohamady",
+   "Thomas Sørensen",
+   "Tore André Flo",
+   "Patrick van Aanholt",
+   "Lutsharel Geertruida"
+  ]
+ },
+ "lilywhites": {
+  "removed": [
+   [
+    "Joe Hart",
+    "only 0 league apps"
+   ],
+   [
+    "Kazuyuki Toda",
+    "only 4 league apps"
+   ],
+   [
+    "Glenn Hoddle",
+    "377 apps, but less famous than the 50 chosen"
+   ]
+  ],
+  "added": [
+   "Nacer Chadli",
+   "Roberto Soldado",
+   "Steven Pienaar"
+  ]
+ },
+ "hammers": {
+  "removed": [
+   [
+    "Javier Mascherano",
+    "only 5 league apps"
+   ],
+   [
+    "Álvaro Arbeloa",
+    "only 3 league apps"
+   ],
+   [
+    "Patrice Evra",
+    "only 5 league apps"
+   ],
+   [
+    "Samir Nasri",
+    "only 5 league apps"
+   ],
+   [
+    "Robbie Keane",
+    "only 9 league apps"
+   ],
+   [
+    "Peter Shilton",
+    "only 0 league apps"
+   ],
+   [
+    "Paulo Futre",
+    "only 9 league apps"
+   ],
+   [
+    "Sol Campbell",
     "no senior spell at the club"
    ],
    [
-    "Francisco García Gómez",
-    "Wikidata label is wrong, real name Paquito García"
+    "Manuel Almunia",
+    "only 4 league apps"
    ],
    [
-    "Ignacio Vidal Miralles",
-    "Wikidata label is wrong, real name Nacho Vidal"
-   ],
-   [
-    "Juan Mata",
+    "Valentín morón",
     "not a footballer with a Wikidata spell at the club"
    ]
   ],
   "added": [
-   "Luis Aragonés",
-   "Adrián López",
-   "Michu",
-   "Haissem Hassan",
-   "Veljko Paunović",
-   "Esteban",
-   "Paquito García",
-   "Nacho Vidal",
-   "Míchel"
+   "Sofiane Feghouli",
+   "Valon Behrami",
+   "Harry Redknapp",
+   "Lucas Paquetá",
+   "David James",
+   "Yossi Benayoun",
+   "Nikola Vlašić",
+   "Sébastien Haller",
+   "Winston Reid",
+   "Matthew Upson"
   ]
  },
- "stuttgart": {
+ "wolves": {
   "removed": [
    [
-    "Joachim Löw",
+    "Jesús Vallejo",
+    "only 2 league apps"
+   ],
+   [
+    "Emmanuel Frimpong",
+    "only 5 league apps"
+   ],
+   [
+    "Sami Al-Jaber",
     "only 4 league apps"
    ],
    [
-    "Takuma ano",
-    "not a footballer with a Wikidata spell at the club"
+    "Sébastien Bassong",
+    "only 9 league apps"
+   ],
+   [
+    "Carlton Cole",
+    "only 7 league apps"
+   ]
+  ],
+  "added": [
+   "Sam Johnstone",
+   "Adlène Guedioura",
+   "Jonny Otto",
+   "Jørgen Strand Larsen",
+   "Morgan Gibbs-White"
+  ]
+ },
+ "birmingham": {
+  "removed": [
+   [
+    "Michael Carrick",
+    "only 2 league apps"
+   ],
+   [
+    "Obafemi Martins",
+    "only 4 league apps"
    ],
    [
     "Aliaksandr Hleb",
     "Wikidata label is wrong, real name Alexander Hleb"
    ],
    [
-    "Mauro Camoranesi",
+    "Andy Cole",
+    "only 5 league apps"
+   ],
+   [
+    "Piotr Świerczewski",
+    "only 1 league apps"
+   ],
+   [
+    "Papa Bouba Diop",
+    "only 2 league apps"
+   ],
+   [
+    "Wilson Palacios",
     "only 7 league apps"
    ],
    [
-    "Diego Benaglio",
-    "only 0 league apps"
+    "Kyle Lafferty",
+    "only 6 league apps"
    ],
    [
-    "Miloš Degenek",
+    "Johan Bellingham",
+    "not a footballer with a Wikidata spell at the club"
+   ],
+   [
+    "Richard Kingson",
+    "only 1 league apps"
+   ],
+   [
+    "Dariusz Dudka",
+    "only 2 league apps"
+   ]
+  ],
+  "added": [
+   "Alexander Hleb",
+   "Tomoki Iwata",
+   "Kyōgo Furuhashi",
+   "Jobe Bellingham",
+   "Tahith Chong",
+   "Alberto Tarantini",
+   "Emilio Nsue",
+   "Hannibal Mejbri",
+   "John Ruddy",
+   "Martin Jiránek",
+   "Scott Sinclair"
+  ]
+ },
+ "blackburn": {
+  "removed": [
+   [
+    "Hakan Şükür",
+    "only 9 league apps"
+   ],
+   [
+    "Youri Djorkaeff",
+    "only 3 league apps"
+   ],
+   [
+    "Osvaldo Ardiles",
+    "only 5 league apps"
+   ],
+   [
+    "Shay Given",
+    "only 2 league apps"
+   ],
+   [
+    "Richard Witschge",
+    "only 1 league apps"
+   ],
+   [
+    "Robbie Fowler",
+    "only 3 league apps"
+   ],
+   [
+    "Dino Baggio",
+    "only 9 league apps"
+   ],
+   [
+    "Tore Pedersen",
+    "only 5 league apps"
+   ],
+   [
+    "Danny Drinkwater",
     "no senior spell at the club"
    ],
    [
-    "Nicolás González",
-    "Wikidata label is wrong, real name Nico González"
+    "Jonathan Walters",
+    "only 0 league apps"
+   ]
+  ],
+  "added": [
+   "Lewis Holtby",
+   "Tosin Adarabioyo",
+   "Sam Morsy",
+   "Yasin Ayari",
+   "Pascal Chimbonda",
+   "David Bentley",
+   "Jermaine Jones",
+   "Franco Di Santo",
+   "Martin Dahlin",
+   "Shane Duffy"
+  ]
+ },
+ "bristolcity": {
+  "removed": [
+   [
+    "Ben Foster",
+    "only 0 league apps"
    ],
    [
-    "Hakan Yakın",
-    "Wikidata label is wrong, real name Hakan Yakin"
+    "Peter Odemwingie",
+    "only 7 league apps"
    ],
    [
-    "Ádám Szalai",
+    "Wayne Hennessey",
+    "only 0 league apps"
+   ],
+   [
+    "Sam Vokes",
+    "only 1 league apps"
+   ],
+   [
+    "Lewis Dunk",
+    "only 2 league apps"
+   ],
+   [
+    "John Ruddy",
+    "only 1 league apps"
+   ],
+   [
+    "Adam Federici",
+    "only 0 league apps"
+   ],
+   [
+    "Boaz Myhill",
+    "only 0 league apps"
+   ],
+   [
+    "Joe Morrell",
+    "only 1 league apps"
+   ],
+   [
+    "Jason Roberts",
+    "only 3 league apps"
+   ],
+   [
+    "Simon Cox",
+    "only 4 league apps"
+   ],
+   [
+    "Danny Wilson",
+    "only 1 league apps"
+   ],
+   [
+    "Roy Bentley",
+    "only 0 league apps"
+   ],
+   [
+    "Rolando Aarons",
+    "no senior spell at the club"
+   ],
+   [
+    "Matthew Briggs",
+    "only 4 league apps"
+   ]
+  ],
+  "added": [
+   "Ádám Nagy",
+   "Benik Afobe",
+   "Timm Klose",
+   "Gary O'Neil",
+   "Adam Webster",
+   "Leroy Lita",
+   "Terry Cooper",
+   "Adam Matthews",
+   "Bobby De Cordova-Reid",
+   "Josh Brownhill",
+   "Greg Cunningham",
+   "Milan Đurić",
+   "Frank Fielding",
+   "Jordan Spence",
+   "Ade Akinbiyi"
+  ]
+ },
+ "charlton": {
+  "removed": [
+   [
+    "Francis Coquelin",
+    "only 5 league apps"
+   ],
+   [
+    "Marko Dmitrović",
+    "only 5 league apps"
+   ],
+   [
+    "Oguchi Onyewu",
+    "only 3 league apps"
+   ],
+   [
+    "Carl Jenkinson",
+    "only 8 league apps"
+   ],
+   [
+    "Joe Ledley",
+    "only 1 league apps"
+   ],
+   [
+    "Emmanuel Frimpong",
+    "only 6 league apps"
+   ],
+   [
+    "Miloš Veljković",
+    "only 3 league apps"
+   ],
+   [
+    "Yaya Sanogo",
+    "only 8 league apps"
+   ],
+   [
+    "Scott Sinclair",
+    "only 3 league apps"
+   ],
+   [
+    "Jordon Ibe",
+    "no senior spell at the club"
+   ],
+   [
+    "Rúrik Gíslason",
+    "only 0 league apps"
+   ],
+   [
+    "Eniola Aluko",
+    "no senior spell at the club"
+   ],
+   [
+    "Danny Shittu",
+    "only 0 league apps"
+   ]
+  ],
+  "added": [
+   "Conor Coady",
+   "Tom Lockyer",
+   "Jorge Costa",
+   "Thomas Kaminski",
+   "Thomas Myhre",
+   "Rod Fanni",
+   "Paul Konchesky",
+   "Simon Francis",
+   "Ricardo Vaz Tê",
+   "Lee Bowyer",
+   "Souleymane Diawara",
+   "Alexey Smertin",
+   "Danny Mills"
+  ]
+ },
+ "coventry": {
+  "removed": [
+   [
+    "Kasper Schmeichel",
+    "only 9 league apps"
+   ],
+   [
+    "Peter Shilton",
+    "only 0 league apps"
+   ],
+   [
+    "Yakubu",
+    "only 3 league apps"
+   ],
+   [
+    "Stefano Sensi",
+    "no senior spell at the club"
+   ],
+   [
+    "Robert Jarni",
+    "only 0 league apps"
+   ],
+   [
+    "Chuba Akpom",
+    "only 6 league apps"
+   ],
+   [
+    "Stephen Hunt",
+    "only 5 league apps"
+   ],
+   [
+    "Michael O'Neill",
+    "only 5 league apps"
+   ],
+   [
+    "David Meyler",
+    "only 5 league apps"
+   ],
+   [
+    "Terry Butcher",
+    "only 6 league apps"
+   ],
+   [
+    "Kevin Kilbane",
+    "only 9 league apps"
+   ]
+  ],
+  "added": [
+   "Leo Østigård",
+   "Yasin Ayari",
+   "Michael Mifsud",
+   "Chris Kirkland",
+   "Roland Nilsson",
+   "Oliver Norwood",
+   "Márton Fülöp",
+   "Dion Dublin",
+   "Kenny Sansom",
+   "Richard Keogh",
+   "Ryan Kent"
+  ]
+ },
+ "derby": {
+  "removed": [
+   [
+    "Ashley Cole",
+    "only 9 league apps"
+   ],
+   [
+    "Jack Butland",
+    "only 6 league apps"
+   ],
+   [
+    "Michael Keane",
+    "only 7 league apps"
+   ],
+   [
+    "Andy King",
+    "only 4 league apps"
+   ],
+   [
+    "Brad Jones",
+    "only 7 league apps"
+   ],
+   [
+    "James Tomkins",
+    "only 7 league apps"
+   ],
+   [
+    "Aleksandar Prijović",
+    "only 0 league apps"
+   ],
+   [
+    "Erik Pieters",
+    "only 1 league apps"
+   ],
+   [
+    "James Chester",
+    "only 7 league apps"
+   ],
+   [
+    "Mounir El Hamdaoui",
+    "only 9 league apps"
+   ],
+   [
+    "Colin Kâzım-Richards",
+    "Wikidata label is wrong, real name Colin Kazim-Richards"
+   ],
+   [
+    "Gary Caldwell",
+    "only 9 league apps"
+   ],
+   [
+    "Adam Smith",
+    "only 8 league apps"
+   ],
+   [
+    "James Vaughan",
+    "only 2 league apps"
+   ]
+  ],
+  "added": [
+   "Taribo West",
+   "Harry Wilson",
+   "David Marshall",
+   "Patrick Roberts",
+   "Colin Kazim-Richards",
+   "Nacer Barazite",
+   "Lee Carsley",
+   "Nat Phillips",
+   "Danny Graham",
+   "Kenny Miller",
+   "Igor Štimac",
+   "Steve Bloomer",
+   "Danny Higginbotham",
+   "Frank Stapleton"
+  ]
+ },
+ "hull": {
+  "removed": [
+   [
+    "Hatem Ben Arfa",
+    "only 8 league apps"
+   ],
+   [
+    "Hidemasa Morita",
+    "only 2 league apps"
+   ],
+   [
+    "Mark Noble",
+    "only 5 league apps"
+   ],
+   [
+    "Stelios Giannakopoulos",
+    "only 2 league apps"
+   ],
+   [
+    "Emlyn Hughes",
+    "only 9 league apps"
+   ],
+   [
+    "Leonid Slutsky",
+    "no senior spell at the club"
+   ],
+   [
+    "Jean Seri",
+    "Wikidata label is wrong, real name Jean Michaël Seri"
+   ],
+   [
+    "Nick Powell",
+    "only 3 league apps"
+   ]
+  ],
+  "added": [
+   "Harry Maguire",
+   "Nordin Amrabat",
+   "Harry Wilson",
+   "Jean Michaël Seri",
+   "Lazar Marković",
+   "Liam Rosenior",
+   "David Marshall",
+   "Roy Carroll"
+  ]
+ },
+ "ipswich": {
+  "removed": [
+   [
+    "Charles Scott Sherrington",
+    "no football infobox (not a footballer)"
+   ],
+   [
+    "Giovani dos Santos",
+    "only 8 league apps"
+   ],
+   [
+    "Asmir Begović",
+    "only 6 league apps"
+   ],
+   [
+    "Exequiel Palacios",
+    "only 8 league apps"
+   ],
+   [
+    "Chris Wood",
+    "only 8 league apps"
+   ],
+   [
+    "Julio César Enciso",
+    "Wikidata label is wrong, real name Julio Enciso"
+   ],
+   [
+    "Sean St Ledger",
+    "only 0 league apps"
+   ],
+   [
+    "James Collins",
+    "only 6 league apps"
+   ],
+   [
+    "Jaroslav Drobný",
+    "only 0 league apps"
+   ],
+   [
+    "Matt Holland",
+    "259 apps, but less famous than the 50 chosen"
+   ]
+  ],
+  "added": [
+   "Issa Diop",
+   "Julio Enciso",
+   "Axel Tuanzebe",
+   "Chuba Akpom",
+   "Tom Carroll",
+   "Titus Bramble",
+   "Sone Aluko",
+   "Adam Webster",
+   "Danny Higginbotham",
+   "John Wark"
+  ]
+ },
+ "leicester": {
+  "removed": [
+   [
+    "Roberto Mancini",
+    "only 4 league apps"
+   ],
+   [
+    "Jesse Lingard",
+    "only 5 league apps"
+   ],
+   [
+    "Mark Schwarzer",
+    "only 6 league apps"
+   ],
+   [
+    "Ron-Robert Zieler",
+    "only 9 league apps"
+   ],
+   [
+    "Matthew Upson",
+    "only 5 league apps"
+   ],
+   [
+    "Ryan Bertrand",
+    "only 4 league apps"
+   ],
+   [
+    "Ricardo",
+    "only 8 league apps"
+   ],
+   [
+    "Gökhan İnler",
+    "only 5 league apps"
+   ]
+  ],
+  "added": [
+   "Harry Maguire",
+   "Danny Drinkwater",
+   "Patrick van Aanholt",
+   "Les Ferdinand",
+   "Wesley Fofana",
+   "Danny Ward",
+   "Sean St Ledger",
+   "Kevin Phillips"
+  ]
+ },
+ "boro": {
+  "removed": [
+   [
+    "Kieron Dyer",
+    "only 9 league apps"
+   ],
+   [
+    "Viv Anderson",
+    "only 2 league apps"
+   ],
+   [
+    "Branco",
+    "only 9 league apps"
+   ],
+   [
+    "Miloš Veljković",
+    "only 3 league apps"
+   ],
+   [
+    "Juninho",
+    "not a footballer with a Wikidata spell at the club"
+   ],
+   [
+    "Bernie Slaven",
+    "not a footballer with a Wikidata spell at the club"
+   ]
+  ],
+  "added": [
+   "Muhamed Bešić",
+   "Abel Xavier",
+   "Tuncay Şanlı",
+   "Antonio Barragán",
+   "Sol Bamba",
+   "Sam Morsy"
+  ]
+ },
+ "millwall": {
+  "removed": [
+   [
+    "Glen Johnson",
+    "only 8 league apps"
+   ],
+   [
+    "Sean St Ledger",
+    "only 6 league apps"
+   ],
+   [
+    "Adebayo Akinfenwa",
+    "only 7 league apps"
+   ],
+   [
+    "Ray Wilkins",
+    "only 3 league apps"
+   ],
+   [
+    "Massimo Luongo",
+    "only 9 league apps"
+   ],
+   [
+    "Ryan Mason",
+    "only 5 league apps"
+   ],
+   [
+    "Kevin Davies",
+    "only 9 league apps"
+   ],
+   [
+    "Nathan Baker",
+    "only 6 league apps"
+   ],
+   [
+    "Justin Hoyte",
+    "only 7 league apps"
+   ],
+   [
+    "Dion Dublin",
+    "only 5 league apps"
+   ],
+   [
+    "Brent Sancho",
+    "only 0 league apps"
+   ],
+   [
+    "Jason Puncheon",
+    "only 7 league apps"
+   ],
+   [
+    "Matthew Briggs",
+    "only 8 league apps"
+   ],
+   [
+    "Daniel Ballard",
+    "Wikidata label is wrong, real name Dan Ballard"
+   ]
+  ],
+  "added": [
+   "Dan Ballard",
+   "Maik Taylor",
+   "Ryan Fredericks",
+   "Magaye Gueye",
+   "Kenny Cunningham",
+   "Carlos Edwards",
+   "Callum Styles",
+   "Jamie O'Hara",
+   "Lewis Grabban",
+   "Kerry Dixon",
+   "Nigel Spink",
+   "Andy Keogh",
+   "Simeon Jackson",
+   "Jos Hooiveld"
+  ]
+ },
+ "norwich": {
+  "removed": [
+   [
+    "Harry Kane",
+    "only 3 league apps"
+   ],
+   [
+    "Kieran Gibbs",
+    "only 7 league apps"
+   ],
+   [
+    "Jonás Gutiérrez",
+    "only 4 league apps"
+   ],
+   [
+    "Wynton Rufer",
+    "only 0 league apps"
+   ],
+   [
+    "Joseph Yobo",
+    "only 8 league apps"
+   ],
+   [
+    "Scott Parker",
+    "only 6 league apps"
+   ],
+   [
+    "Sam Vokes",
+    "only 4 league apps"
+   ],
+   [
+    "Patrick Bamford",
+    "only 7 league apps"
+   ],
+   [
+    "Ritchie De Laet",
+    "only 6 league apps"
+   ],
+   [
+    "Carlos Cuéllar",
+    "only 8 league apps"
+   ],
+   [
+    "Dani Pacheco",
+    "only 6 league apps"
+   ],
+   [
+    "Jan Mølby",
+    "only 3 league apps"
+   ],
+   [
+    "Patrick Roberts",
+    "only 3 league apps"
+   ]
+  ],
+  "added": [
+   "Åge Hareide",
+   "Emiliano Buendía",
+   "Ashley Barnes",
+   "Christos Tzolis",
+   "Matt Jarvis",
+   "Cameron Jerome",
+   "Dieumerci Mbokani",
+   "Robert Snodgrass",
+   "Javier Garrido",
+   "David Healy",
+   "Ricky van Wolfswinkel",
+   "Timm Klose",
+   "Henri Lansbury"
+  ]
+ },
+ "oxford": {
+  "removed": [
+   [
+    "Emiliano Martínez",
+    "only 1 league apps"
+   ],
+   [
+    "Ashley Barnes",
+    "only 3 league apps"
+   ],
+   [
+    "Keith Andrews",
+    "only 4 league apps"
+   ],
+   [
+    "Bruce Grobbelaar",
+    "only 0 league apps"
+   ],
+   [
+    "Garry Monk",
+    "only 5 league apps"
+   ],
+   [
+    "Nigel Winterburn",
+    "only 0 league apps"
+   ],
+   [
+    "Ian Walker",
+    "only 2 league apps"
+   ],
+   [
+    "Marselino Ferdinan",
+    "only 1 league apps"
+   ],
+   [
+    "Jordan Rhodes",
+    "only 4 league apps"
+   ],
+   [
+    "Max Crocombe",
+    "only 4 league apps"
+   ],
+   [
+    "Kerry Dixon",
+    "no senior spell at the club"
+   ],
+   [
+    "Scot Gemmill",
+    "only 1 league apps"
+   ],
+   [
+    "Daniel Crowley",
+    "only 6 league apps"
+   ],
+   [
+    "Jamie Ashdown",
+    "only 5 league apps"
+   ],
+   [
+    "Wesley Burns",
+    "Wikidata label is wrong, real name Wes Burns"
+   ]
+  ],
+  "added": [
+   "Josh McEachran",
+   "Gavin Whyte",
+   "Andy Melville",
+   "Jim Magilton",
+   "Steven MacLean",
+   "Yunus Emre Konak",
+   "Andy Linighan",
+   "Ben Abbey",
+   "Alex MacDonald",
+   "Mark Sykes",
+   "David Bardsley",
+   "Ryan Williams",
+   "Josh Parker",
+   "Chris Cadden",
+   "Sam Winnall"
+  ]
+ },
+ "portsmouth": {
+  "removed": [
+   [
+    "Theofanis Gekas",
+    "only 1 league apps"
+   ],
+   [
+    "Alf Ramsey",
+    "no senior spell at the club"
+   ],
+   [
+    "Kostas Chalkias",
+    "only 5 league apps"
+   ],
+   [
+    "Duško Tošić",
+    "only 0 league apps"
+   ],
+   [
+    "Mart Poom",
+    "only 4 league apps"
+   ],
+   [
+    "Eddie Howe",
+    "only 2 league apps"
+   ]
+  ],
+  "added": [
+   "Pedro Mendes",
+   "Hassan Yebda",
+   "Nadir Belhadj",
+   "Salif Diao",
+   "Darren Anderton",
+   "Paul Mariner"
+  ]
+ },
+ "preston": {
+  "removed": [
+   [
+    "David Beckham",
+    "only 5 league apps"
+   ],
+   [
+    "Danny Welbeck",
+    "only 8 league apps"
+   ],
+   [
+    "Álvaro Fernández",
+    "Wikidata label is wrong, real name Álvaro Carreras"
+   ],
+   [
+    "Bongani Khumalo",
+    "only 6 league apps"
+   ],
+   [
+    "Joshua King",
+    "only 8 league apps"
+   ],
+   [
+    "Ritchie De Laet",
+    "only 5 league apps"
+   ],
+   [
+    "Brian McBride",
+    "only 9 league apps"
+   ],
+   [
+    "Richard Wright",
+    "only 0 league apps"
+   ],
+   [
+    "Ricardo Gardner",
+    "only 4 league apps"
+   ],
+   [
+    "Chris Kirkland",
+    "only 5 league apps"
+   ],
+   [
+    "Sylvan Ebanks-Blake",
+    "only 9 league apps"
+   ],
+   [
+    "Tamás Priskin",
+    "only 5 league apps"
+   ],
+   [
+    "Steve Sumner",
     "no senior spell at the club"
    ]
   ],
   "added": [
+   "Álvaro Carreras",
+   "Scott Sinclair",
+   "Graham Alexander",
+   "Marnick Vermijl",
+   "Ben Davies",
+   "Greg Cunningham",
+   "Andy Lonergan",
+   "Archie Gemmill",
+   "Josh Brownhill",
+   "Iain Turner",
+   "Carlo Nash",
+   "Michael Robinson",
+   "Alex James"
+  ]
+ },
+ "qpr": {
+  "removed": [
+   [
+    "Osvaldo Ardiles",
+    "only 8 league apps"
+   ],
+   [
+    "Vinnie Jones",
+    "only 9 league apps"
+   ],
+   [
+    "Tom Heaton",
+    "only 0 league apps"
+   ],
+   [
+    "Ned Zelic",
+    "only 4 league apps"
+   ],
+   [
+    "Federico Macheda",
+    "only 3 league apps"
+   ],
+   [
+    "Oguchi Onyewu",
+    "only 0 league apps"
+   ],
+   [
+    "Kieron Dyer",
+    "only 5 league apps"
+   ],
+   [
+    "Mauro Zárate",
+    "only 4 league apps"
+   ],
+   [
+    "Kevin Doyle",
+    "only 9 league apps"
+   ],
+   [
+    "Duško Tošić",
+    "only 5 league apps"
+   ],
+   [
+    "Damiano Tommasi",
+    "only 7 league apps"
+   ],
+   [
+    "Stan Bowles",
+    "255 apps, but less famous than the 50 chosen"
+   ]
+  ],
+  "added": [
+   "Ray Wilkins",
+   "Massimo Luongo",
+   "Luke Young",
+   "Bobby Zamora",
+   "Danny Gabbidon",
+   "Jack Colback",
+   "Anton Ferdinand",
+   "Steven Caulker",
+   "Junior Hoilett",
+   "David Marshall",
+   "Nedum Onuoha",
+   "Leon Balogun"
+  ]
+ },
+ "sheffutd": {
+  "removed": [
+   [
+    "Ian Rush",
+    "only 4 league apps"
+   ],
+   [
+    "Sam Vokes",
+    "only 6 league apps"
+   ],
+   [
+    "Jack Rodwell",
+    "only 1 league apps"
+   ],
+   [
+    "Ritchie De Laet",
+    "only 6 league apps"
+   ],
+   [
+    "Quinton Fortune",
+    "no senior spell at the club"
+   ],
+   [
+    "Adlène Guedioura",
+    "only 1 league apps"
+   ],
+   [
+    "Colin Kâzım-Richards",
+    "Wikidata label is wrong, real name Colin Kazim-Richards"
+   ],
+   [
+    "Richard Wright",
+    "only 2 league apps"
+   ],
+   [
+    "Ahmed Fathy",
+    "only 3 league apps"
+   ],
+   [
+    "Nathan Dyer",
+    "only 7 league apps"
+   ],
+   [
+    "Hao Haidong",
+    "only 0 league apps"
+   ],
+   [
+    "Lee Baxter",
+    "only 1 league apps"
+   ],
+   [
+    "Jim Leighton",
+    "only 0 league apps"
+   ],
+   [
+    "Matthew Lowton",
+    "Wikidata label is wrong, real name Matt Lowton"
+   ],
+   [
+    "Rhian Brewster",
+    "106 apps, but less famous than the 50 chosen"
+   ]
+  ],
+  "added": [
+   "Harry Maguire",
+   "Rob Holding",
+   "Danny Ings",
+   "Robin Olsen",
+   "Tahith Chong",
+   "Mason Holgate",
+   "Kieffer Moore",
+   "Harry Souttar",
+   "Colin Kazim-Richards",
+   "Hamza Choudhury",
+   "Ben Mee",
+   "Tom Davies",
+   "Jaïro Riedewald",
+   "Matt Lowton",
+   "David Carney"
+  ]
+ },
+ "sheffwed": {
+  "removed": [
+   [
+    "Goce Sedloski",
+    "only 4 league apps"
+   ],
+   [
+    "Gabriel Agbonlahor",
+    "only 8 league apps"
+   ],
+   [
+    "Scott Carson",
+    "only 9 league apps"
+   ],
+   [
+    "Stuart Holden",
+    "only 4 league apps"
+   ],
+   [
+    "Kenwyne Jones",
+    "only 7 league apps"
+   ],
+   [
+    "Nathan Redmond",
+    "only 6 league apps"
+   ],
+   [
+    "Lewis Baker",
+    "only 4 league apps"
+   ],
+   [
+    "Bruce Grobbelaar",
+    "only 0 league apps"
+   ],
+   [
+    "Junior Agogo",
+    "only 2 league apps"
+   ]
+  ],
+  "added": [
+   "Liam Cooper",
+   "Stuart Armstrong",
+   "Nigel Pearson",
+   "Lee Grant",
+   "Dean Smith",
+   "David Stockdale",
+   "Des Walker",
+   "Pavel Srníček",
+   "Chris Woods"
+  ]
+ },
+ "southampton": {
+  "removed": [
+   [
+    "Tadanari Lee",
+    "only 7 league apps"
+   ],
+   [
+    "Gareth Southgate",
+    "no senior spell at the club"
+   ],
+   [
+    "Martín Cáceres",
+    "only 1 league apps"
+   ],
+   [
+    "Graham Potter",
+    "only 8 league apps"
+   ]
+  ],
+  "added": [
+   "Ainsley Maitland-Niles",
+   "James Ward-Prowse",
+   "Sofiane Boufal",
+   "Danny Ings"
+  ]
+ },
+ "stoke": {
+  "removed": [
+   [
+    "Michael Owen",
+    "only 8 league apps"
+   ],
+   [
+    "Eiður Guðjohnsen",
+    "only 4 league apps"
+   ],
+   [
+    "Ben Foster",
+    "only 0 league apps"
+   ],
+   [
+    "Shay Given",
+    "only 8 league apps"
+   ],
+   [
+    "Jay Bothroyd",
+    "only 4 league apps"
+   ],
+   [
+    "Jesé Rodríguez",
+    "Wikidata label is wrong, real name Jesé"
+   ],
+   [
+    "Ciaran Clark",
+    "only 3 league apps"
+   ],
+   [
+    "John Guidetti",
+    "only 6 league apps"
+   ],
+   [
+    "Patrik Berger",
+    "only 7 league apps"
+   ],
+   [
+    "Shola Ameobi",
+    "only 6 league apps"
+   ]
+  ],
+  "added": [
+   "Jesé",
+   "Sam Vokes",
+   "Aaron Cresswell",
+   "Leo Østigård",
+   "Liam Delap",
+   "Stephen Ward",
+   "Erik Pieters",
+   "Tuncay Şanlı",
+   "Kevin Wimmer",
+   "Phil Bardsley"
+  ]
+ },
+ "swansea": {
+  "removed": [
+   [
+    "Frank Lampard",
+    "only 9 league apps"
+   ],
+   [
+    "John Charles",
+    "no senior spell at the club"
+   ],
+   [
+    "Fabio Borini",
+    "only 9 league apps"
+   ],
+   [
+    "Miguel Pérez Cuesta",
+    "Wikidata label is wrong, real name Michu"
+   ],
+   [
+    "Giorgio Chinaglia",
+    "only 6 league apps"
+   ],
+   [
+    "Emlyn Hughes",
+    "only 7 league apps"
+   ],
+   [
+    "Pablo Hernández Domínguez",
+    "Wikidata label is wrong, real name Pablo Hernández"
+   ],
+   [
+    "Morgan Gibbs-White",
+    "only 5 league apps"
+   ]
+  ],
+  "added": [
+   "Michu",
+   "Pablo Hernández",
+   "Álvaro Vázquez",
+   "Jefferson Montero",
+   "Luciano Narsingh",
+   "Connor Roberts",
+   "Tom Carroll",
+   "Nathan Dyer"
+  ]
+ },
+ "watford": {
+  "removed": [
+   [
+    "Héctor Bellerín",
+    "only 8 league apps"
+   ],
+   [
+    "Lucas Neill",
+    "only 1 league apps"
+   ],
+   [
+    "Mbaye Niang",
+    "Wikidata label is wrong, real name M'Baye Niang"
+   ],
+   [
+    "Angelo Ogbonna",
+    "only 6 league apps"
+   ],
+   [
+    "Alessandro Diamanti",
+    "only 3 league apps"
+   ],
+   [
+    "Víctor Ibarbo",
+    "only 4 league apps"
+   ],
+   [
+    "Gabriel Agbonlahor",
+    "only 2 league apps"
+   ],
+   [
+    "Park Chu-young",
+    "only 2 league apps"
+   ],
+   [
+    "Albert Riera",
+    "only 8 league apps"
+   ],
+   [
+    "Carlos Sánchez",
+    "only 9 league apps"
+   ],
+   [
+    "Costel Pantilimon",
+    "only 2 league apps"
+   ],
+   [
+    "Nicolas Nkoulou",
+    "only 3 league apps"
+   ],
+   [
+    "Pervis Estupiñán",
+    "only 0 league apps"
+   ],
+   [
+    "Les Ferdinand",
+    "only 0 league apps"
+   ],
+   [
+    "Andros Townsend",
+    "only 3 league apps"
+   ],
+   [
+    "Steven Berghuis",
+    "only 9 league apps"
+   ],
+   [
+    "Luther Blissett",
+    "no senior spell at the club"
+   ]
+  ],
+  "added": [
+   "M'Baye Niang",
+   "Mart Poom",
+   "Étienne Capoue",
+   "Joshua King",
+   "Chris Eagles",
+   "Sébastien Bassong",
+   "Dan Gosling",
+   "Andreas Weimann",
+   "Adlène Guedioura",
+   "Mario Suárez",
+   "Cucho Hernández",
+   "Nathaniel Chalobah",
+   "Orestis Karnezis",
+   "Matěj Vydra",
+   "Younes Kaboul",
+   "Troy Deeney",
+   "Stephen Kelly"
+  ]
+ },
+ "westbrom": {
+  "removed": [
+   [
+    "Carlos Vela",
+    "only 8 league apps"
+   ],
+   [
+    "Daniel Sturridge",
+    "only 6 league apps"
+   ],
+   [
+    "Serge Gnabry",
+    "only 1 league apps"
+   ],
+   [
+    "Giorgos Samaras",
+    "Wikidata label is wrong, real name Georgios Samaras"
+   ],
+   [
+    "Diego Lugano",
+    "only 9 league apps"
+   ],
+   [
+    "Anders Lindegaard",
+    "only 0 league apps"
+   ],
+   [
+    "Ashley Williams",
+    "no senior spell at the club"
+   ],
+   [
+    "Silvestre Varela",
+    "only 7 league apps"
+   ],
+   [
+    "Sam Allardyce",
+    "only 1 league apps"
+   ],
+   [
+    "Martin Kelly",
+    "only 5 league apps"
+   ],
+   [
+    "Morgan Rogers",
+    "only 0 league apps"
+   ],
+   [
+    "Cosmin Contra",
+    "only 5 league apps"
+   ],
+   [
+    "Wes Hoolahan",
+    "only 6 league apps"
+   ]
+  ],
+  "added": [
+   "Kevin Phillips",
+   "Cristian Gamboa",
+   "Boštjan Cesar",
+   "James McClean",
+   "Borja Valero",
+   "Charlie Austin",
+   "Chris Baird",
+   "Martin Jol",
+   "Marek Čech",
+   "Curtis Davies",
+   "Tosin Adarabioyo",
+   "Erik Pieters",
+   "Jay Rodriguez"
+  ]
+ },
+ "wrexham": {
+  "removed": [
+   [
+    "Joe Allen",
+    "only 2 league apps"
+   ],
+   [
+    "Jón Daði Böðvarsson",
+    "only 4 league apps"
+   ],
+   [
+    "Danny Ward",
+    "only 8 league apps"
+   ],
+   [
+    "Ritchie De Laet",
+    "only 3 league apps"
+   ],
+   [
+    "John Ruddy",
+    "only 5 league apps"
+   ],
+   [
+    "Gunnar Nielsen",
+    "only 4 league apps"
+   ],
+   [
+    "David Jones",
+    "only 4 league apps"
+   ],
+   [
+    "Jimmy Case",
+    "only 4 league apps"
+   ],
+   [
+    "Stuart Williams",
+    "only 5 league apps"
+   ],
+   [
+    "Arthur Berry",
+    "only 0 league apps"
+   ],
+   [
+    "Danny Allsopp",
+    "only 3 league apps"
+   ],
+   [
+    "Peter Barnes",
+    "only 0 league apps"
+   ],
+   [
+    "Ed McIlvenny",
+    "only 7 league apps"
+   ],
+   [
+    "Christian Gyan",
+    "only 0 league apps"
+   ],
+   [
+    "Mark Duffy",
+    "no senior spell at the club"
+   ],
+   [
+    "Phil Woosnam",
+    "no senior spell at the club"
+   ]
+  ],
+  "added": [
+   "Jay Rodriguez",
+   "Kieffer Moore",
+   "Stephen Wright",
+   "Daniel Bennett",
+   "Ron Hewitt",
+   "Rhys Taylor",
+   "Aurélien Collin",
+   "Craig Morgan",
+   "Mickey Thomas",
+   "David Artell",
+   "David Gaskell",
+   "Chris Maxwell",
+   "Louis Moult",
+   "Mike Hooper",
+   "Dick Allman",
+   "John Curtis"
+  ]
+ },
+ "barnsley": {
+  "removed": [
+   [
+    "Chris Wood",
+    "only 7 league apps"
+   ],
+   [
+    "Vito Mannone",
+    "only 2 league apps"
+   ],
+   [
+    "Emmanuel Frimpong",
+    "only 9 league apps"
+   ],
+   [
+    "Jay Rodriguez",
+    "only 6 league apps"
+   ],
+   [
+    "Mido",
+    "only 1 league apps"
+   ],
+   [
+    "Jonathan Walters",
+    "only 8 league apps"
+   ],
+   [
+    "Rory Delap",
+    "only 6 league apps"
+   ],
+   [
+    "Jan Mølby",
+    "only 5 league apps"
+   ],
+   [
+    "Jonathan Greening",
+    "only 6 league apps"
+   ],
+   [
+    "Bartosz Białkowski",
+    "only 2 league apps"
+   ],
+   [
+    "Don Goodman",
+    "only 8 league apps"
+   ],
+   [
+    "Brek Shea",
+    "only 8 league apps"
+   ],
+   [
+    "Deon Burton",
+    "only 3 league apps"
+   ]
+  ],
+  "added": [
+   "Leroy Lita",
+   "Callum Styles",
+   "David Murphy",
+   "Kevin Long",
+   "Garry O'Connor",
+   "George Robledo",
+   "Liam Lawrence",
+   "Alfie Mawson",
+   "Jacob Butterfield",
+   "Georgi Hristov",
+   "Jason Scotland",
+   "Jason Shackell",
+   "Adam Hammill"
+  ]
+ },
+ "blackpool": {
+  "removed": [
+   [
+    "Joe Hart",
+    "only 5 league apps"
+   ],
+   [
+    "Séamus Coleman",
+    "only 9 league apps"
+   ],
+   [
+    "Rickie Lambert",
+    "only 3 league apps"
+   ],
+   [
+    "Chris Eagles",
+    "only 7 league apps"
+   ],
+   [
+    "Tyler Blackett",
+    "only 5 league apps"
+   ],
+   [
+    "Krisztián Németh",
+    "only 1 league apps"
+   ],
+   [
+    "Sone Aluko",
+    "only 1 league apps"
+   ],
+   [
+    "Grant Holt",
+    "only 4 league apps"
+   ],
+   [
+    "James Beattie",
+    "only 9 league apps"
+   ],
+   [
+    "Danny Graham",
+    "only 4 league apps"
+   ],
+   [
+    "Ian Harte",
+    "only 4 league apps"
+   ],
+   [
+    "Robert Earnshaw",
+    "only 1 league apps"
+   ],
+   [
+    "Sergei Kornilenko",
+    "only 6 league apps"
+   ],
+   [
+    "Mike Summerbee",
+    "only 3 league apps"
+   ],
+   [
+    "Jacob Murphy",
+    "only 9 league apps"
+   ]
+  ],
+  "added": [
+   "Jay Spearing",
+   "Phil Brown",
+   "Emmerson Boyce",
+   "José Miguel Cubero",
+   "Michael Chopra",
+   "Dan Ballard",
+   "Kevin Sheedy",
+   "Isaiah Osbourne",
+   "Jason Puncheon",
+   "Colin Hendry",
+   "Matt Phillips",
+   "John Lundstram",
+   "Jamie O'Hara",
+   "Paul Dickov",
+   "Gary Ablett"
+  ]
+ },
+ "bolton": {
+  "removed": [
+   [
+    "Peter Shilton",
+    "only 1 league apps"
+   ],
+   [
+    "Akinori Nishizawa",
+    "only 0 league apps"
+   ],
+   [
+    "Marcos Alonso Mendoza",
+    "Wikidata label is wrong, real name Marcos Alonso"
+   ],
+   [
+    "Blerim Džemaili",
+    "only 0 league apps"
+   ],
+   [
+    "Vincent Candela",
+    "only 9 league apps"
+   ],
+   [
+    "Gaël Kakuta",
+    "only 4 league apps"
+   ],
+   [
+    "Dietmar Hamann",
+    "only 0 league apps"
+   ],
+   [
+    "Mário Jardel",
+    "only 7 league apps"
+   ],
+   [
+    "Shola Ameobi",
+    "only 8 league apps"
+   ],
+   [
+    "Christian Wilhelmsson",
+    "only 8 league apps"
+   ],
+   [
+    "Alan Hutton",
+    "only 9 league apps"
+   ]
+  ],
+  "added": [
+   "Marcos Alonso",
+   "Peter Beardsley",
+   "Tim Ream",
+   "Nat Lofthouse",
+   "Nigel Reo-Coker",
+   "Jay Spearing",
+   "Stuart Holden",
+   "Jared Borgetti",
+   "Tal Ben Haim",
+   "Nathan Delfouneso",
+   "Abdoulaye Faye"
+  ]
+ },
+ "bradford": {
+  "removed": [
+   [
+    "Brad Jones",
+    "only 3 league apps"
+   ],
+   [
+    "Ross Turnbull",
+    "only 2 league apps"
+   ],
+   [
+    "Nathan Delfouneso",
+    "only 6 league apps"
+   ],
+   [
+    "Steve Staunton",
+    "only 8 league apps"
+   ],
+   [
+    "Ray Wilson",
+    "only 2 league apps"
+   ],
+   [
+    "Steve Harper",
+    "only 1 league apps"
+   ],
+   [
+    "Oliver Burke",
+    "only 2 league apps"
+   ],
+   [
+    "Neville Southall",
+    "only 1 league apps"
+   ],
+   [
+    "Boaz Myhill",
+    "only 2 league apps"
+   ],
+   [
+    "John Egan",
+    "only 4 league apps"
+   ],
+   [
+    "Dave Beasant",
+    "only 0 league apps"
+   ],
+   [
+    "Karl Henry",
+    "only 4 league apps"
+   ],
+   [
+    "Charlie Taylor",
+    "only 3 league apps"
+   ],
+   [
+    "Martin Hansen",
+    "only 4 league apps"
+   ],
+   [
+    "Curtis Good",
+    "only 3 league apps"
+   ],
+   [
+    "Simon Grayson",
+    "only 7 league apps"
+   ],
+   [
+    "Steven Caldwell",
+    "only 9 league apps"
+   ],
+   [
+    "Dean Windass",
+    "216 apps, but less famous than the 50 chosen"
+   ]
+  ],
+  "added": [
+   "Nick Powell",
+   "James Vaughan",
+   "Liam Moore",
+   "Lee Hendrie",
+   "Benito Carbone",
+   "Laurie Scott",
+   "Clayton Donaldson",
+   "Jon McLaughlin",
+   "Gordon Cowans",
+   "Robbie Blake",
+   "Joe Spence",
+   "Eoin Jess",
+   "Paul Jewell",
+   "Nathan Doyle",
+   "Scott Loach",
+   "Dele Adebola",
+   "Jimmy Quinn",
+   "Jonathan Gould"
+  ]
+ },
+ "burton": {
+  "removed": [
+   [
+    "Rory Delap",
+    "only 6 league apps"
+   ],
+   [
+    "Adlène Guedioura",
+    "only 3 league apps"
+   ],
+   [
+    "Lee Camp",
+    "only 5 league apps"
+   ],
+   [
+    "Peter Taylor",
+    "only 0 league apps"
+   ],
+   [
+    "Mark Robins",
+    "only 9 league apps"
+   ],
+   [
+    "Benjamin Siegrist",
+    "only 0 league apps"
+   ],
+   [
+    "Aurélien Joachim",
+    "only 7 league apps"
+   ],
+   [
+    "Kevin Stewart",
+    "only 7 league apps"
+   ],
+   [
+    "Chris Riggott",
+    "only 0 league apps"
+   ],
+   [
+    "Alex Baptiste",
+    "only 3 league apps"
+   ],
+   [
+    "Martin Samuelsen",
+    "only 9 league apps"
+   ],
+   [
+    "Marc Edworthy",
+    "only 1 league apps"
+   ],
+   [
+    "Rob Kiernan",
+    "only 6 league apps"
+   ],
+   [
+    "Iván Calero",
+    "only 6 league apps"
+   ]
+  ],
+  "added": [
+   "Cameron Borthwick-Jackson",
+   "Oumar Niasse",
+   "Adi Yussuf",
+   "John Mousinho",
+   "Calum Butcher",
+   "Chris Hussey",
+   "Peter Ward",
+   "Toby Sibbick",
+   "Anthony O'Connor",
+   "Ian Storey-Moore",
+   "Lee Bell",
+   "James Collins",
+   "Zander Diamond",
+   "Mason Bennett"
+  ]
+ },
+ "cardiff": {
+  "removed": [
+   [
+    "Emiliano Sala",
+    "only 0 league apps"
+   ],
+   [
+    "Marouane Chamakh",
+    "only 2 league apps"
+   ],
+   [
+    "Danny Drinkwater",
+    "only 9 league apps"
+   ],
+   [
+    "Andreas Cornelius",
+    "only 8 league apps"
+   ],
+   [
+    "Ross Turnbull",
+    "only 6 league apps"
+   ],
+   [
+    "Gabriel Tamaș",
+    "only 0 league apps"
+   ],
+   [
+    "Quincy Owusu-Abeyie",
+    "only 5 league apps"
+   ],
+   [
+    "Gary O'Neil",
+    "only 9 league apps"
+   ],
+   [
+    "Wayne Routledge",
+    "only 9 league apps"
+   ],
+   [
+    "Albert Adomah",
+    "only 9 league apps"
+   ],
+   [
+    "Stuart Taylor",
+    "only 8 league apps"
+   ]
+  ],
+  "added": [
+   "Calum Chambers",
+   "Harry Wilson",
+   "Sol Bamba",
+   "Kieffer Moore",
+   "Connor Wickham",
+   "Anwar El Ghazi",
+   "Neil Etheridge",
+   "Heiðar Helguson",
+   "Peter Whittingham",
+   "Allan McGregor",
+   "Ivor Allchurch"
+  ]
+ },
+ "doncaster": {
+  "removed": [
+   [
+    "Lucas Neill",
+    "only 4 league apps"
+   ],
+   [
+    "Billy Bremner",
+    "only 5 league apps"
+   ],
+   [
+    "Peter Beardsley",
+    "no senior spell at the club"
+   ],
+   [
+    "Adebayo Akinfenwa",
+    "only 9 league apps"
+   ],
+   [
+    "Quinton Fortune",
+    "only 6 league apps"
+   ],
+   [
+    "Tony Woodcock",
+    "only 6 league apps"
+   ],
+   [
+    "David Healy",
+    "only 8 league apps"
+   ],
+   [
+    "Yun Suk-young",
+    "only 3 league apps"
+   ],
+   [
+    "Neville Southall",
+    "only 9 league apps"
+   ],
+   [
+    "Jacob Ramsey",
+    "only 7 league apps"
+   ],
+   [
+    "Chris Kirkland",
+    "only 1 league apps"
+   ],
+   [
+    "Felipe Mattioni",
+    "only 5 league apps"
+   ],
+   [
+    "Mike Williamson",
+    "only 0 league apps"
+   ],
+   [
+    "Lisa De Vanna",
+    "no senior spell at the club"
+   ],
+   [
+    "Don Goodman",
+    "only 6 league apps"
+   ],
+   [
+    "Damien Plessis",
+    "only 0 league apps"
+   ],
+   [
+    "Frédéric Piquionne",
+    "only 8 league apps"
+   ],
+   [
+    "Lamine Diatta",
+    "only 0 league apps"
+   ],
+   [
+    "Ben Alnwick",
+    "only 0 league apps"
+   ],
+   [
+    "Abdul Razak",
+    "only 9 league apps"
+   ],
+   [
+    "Iain Turner",
+    "only 8 league apps"
+   ],
+   [
+    "John Sheridan",
+    "only 7 league apps"
+   ]
+  ],
+  "added": [
+   "Neil Sullivan",
+   "Jed Steer",
+   "Kerry Dixon",
+   "Peter Doherty",
+   "Colin Miller",
+   "Jay Emmanuel-Thomas",
+   "Jason Shackell",
+   "Brian Deane",
+   "Dean Shiels",
+   "George Friend",
+   "Andy Griffin",
+   "Lynden Gooch",
+   "Gary McSheffrey",
+   "Iain Hume",
+   "Darren Moore",
+   "Ross McCormack",
+   "Kieran Agard",
+   "Jason Euell",
+   "Matthew Kilgallon",
+   "Byron Webster",
+   "Mark Duffy",
+   "Brian Flynn"
+  ]
+ },
+ "exeter": {
+  "removed": [
+   [
+    "Ethan Ampadu",
+    "only 8 league apps"
+   ],
+   [
+    "Lee Sharpe",
+    "only 4 league apps"
+   ],
+   [
+    "George Reader",
+    "only 1 league apps"
+   ],
+   [
+    "Lauri Dalla Valle",
+    "only 5 league apps"
+   ],
+   [
+    "Peter Taylor",
+    "only 8 league apps"
+   ],
+   [
+    "Marcus Haber",
+    "only 5 league apps"
+   ],
+   [
+    "Craig Noone",
+    "only 7 league apps"
+   ],
+   [
+    "Doug Bergqvist",
+    "only 0 league apps"
+   ],
+   [
+    "Rohan Ricketts",
+    "only 1 league apps"
+   ],
+   [
+    "Harry Haddock",
+    "only 1 league apps"
+   ],
+   [
+    "Simon Davies",
+    "only 6 league apps"
+   ],
+   [
+    "John Adshead",
+    "no senior spell at the club"
+   ],
+   [
+    "Jack Robinson",
+    "only 0 league apps"
+   ],
+   [
+    "Steve Lovell",
+    "only 5 league apps"
+   ],
+   [
+    "Lewis Buxton",
+    "only 4 league apps"
+   ],
+   [
+    "Nathan Jones",
+    "no senior spell at the club"
+   ],
+   [
+    "Lee Barnard",
+    "only 3 league apps"
+   ]
+  ],
+  "added": [
+   "Tom Carroll",
+   "Ray Harford",
+   "Alan Banks",
+   "Jayden Stockley",
+   "Daniel Nardiello",
+   "Kevin Amankwaah",
+   "Brian Birch",
+   "Scott Golbourne",
+   "Andy Marriott",
+   "Dean Moxey",
+   "John Wilkinson",
+   "David Pleat",
+   "Paul Birch",
+   "James Coppinger",
+   "Glen Crowe",
+   "Arron Davies",
+   "David Noble"
+  ]
+ },
+ "huddersfield": {
+  "removed": [
+   [
+    "Ben Chilwell",
+    "only 8 league apps"
+   ],
+   [
+    "Robert Green",
+    "only 0 league apps"
+   ],
+   [
+    "Martin Kelly",
+    "only 7 league apps"
+   ],
+   [
+    "Abdelhamid Sabiri",
+    "only 7 league apps"
+   ],
+   [
+    "Liam Cooper",
+    "only 4 league apps"
+   ],
+   [
+    "Tamás Kádár",
+    "only 2 league apps"
+   ],
+   [
+    "Neville Southall",
+    "only 0 league apps"
+   ],
+   [
+    "Jazz Richards",
+    "only 9 league apps"
+   ],
+   [
+    "Frank Stapleton",
+    "only 5 league apps"
+   ],
+   [
+    "Simon Church",
+    "only 7 league apps"
+   ],
+   [
+    "Kiatisuk Senamuang",
+    "only 0 league apps"
+   ],
+   [
+    "Giorgos Donis",
+    "Wikidata label is wrong, real name Georgios Donis"
+   ],
+   [
+    "Lutz Pfannenstiel",
+    "only 0 league apps"
+   ],
+   [
+    "Lukas Jutkiewicz",
+    "only 7 league apps"
+   ]
+  ],
+  "added": [
+   "Fraizer Campbell",
+   "Danny Ward",
+   "Terence Kongolo",
+   "Aaron Mooy",
+   "Georgios Donis",
+   "Efe Sodje",
+   "Jordan Rhodes",
+   "David Edgar",
+   "Willie Watson",
+   "Nahki Wells",
+   "Trevor Cherry",
+   "Danny Williams",
+   "Richard Stearman",
+   "Bill McGarry"
+  ]
+ },
+ "orient": {
+  "removed": [
+   [
+    "Peter Shilton",
+    "only 9 league apps"
+   ],
+   [
+    "Ray Wilkins",
+    "only 3 league apps"
+   ],
+   [
+    "Justin Fashanu",
+    "only 5 league apps"
+   ],
+   [
+    "Syam Ben Youssef",
+    "only 9 league apps"
+   ],
+   [
+    "Eric Lichaj",
+    "only 9 league apps"
+   ],
+   [
+    "Gary Hooper",
+    "only 4 league apps"
+   ],
+   [
+    "Steve Hodge",
+    "only 1 league apps"
+   ],
+   [
+    "Ben Alnwick",
+    "only 7 league apps"
+   ],
+   [
+    "Matthew Briggs",
+    "only 1 league apps"
+   ],
+   [
+    "Sebastián romero",
+    "Wikidata label is wrong, real name Jordan Spence"
+   ],
+   [
+    "Michael Turner",
+    "only 7 league apps"
+   ],
+   [
+    "Patrick O'Connell",
+    "only 0 league apps"
+   ],
+   [
+    "Sébastien Migné",
+    "only 0 league apps"
+   ],
+   [
+    "Jason Brown",
+    "only 3 league apps"
+   ],
+   [
+    "Mikele Leigertwood",
+    "only 8 league apps"
+   ],
+   [
+    "Sandy Turnbull",
+    "only 0 league apps"
+   ],
+   [
+    "David Button",
+    "only 1 league apps"
+   ]
+  ],
+  "added": [
+   "Jordan Spence",
+   "George Elokobi",
+   "Ian Bowyer",
+   "Chris Bart-Williams",
+   "Ryan Hedges",
+   "Gary Taylor-Fletcher",
+   "Jason Demetriou",
+   "Dave Halliday",
+   "Jamie Cureton",
+   "Phil Woosnam",
+   "Moses Odubajo",
+   "Dean Leacock",
+   "Tony Grealish",
+   "Ralph Coates",
+   "Lee Cook",
+   "Jamie Ness",
+   "Jimmy Bloomfield"
+  ]
+ },
+ "lincoln": {
+  "removed": [
+   [
+    "Steve McClaren",
+    "only 8 league apps"
+   ],
+   [
+    "Bruce Grobbelaar",
+    "only 2 league apps"
+   ],
+   [
+    "Tony Woodcock",
+    "only 4 league apps"
+   ],
+   [
+    "Junior Agogo",
+    "only 3 league apps"
+   ],
+   [
+    "Chris Wilder",
+    "only 3 league apps"
+   ],
+   [
+    "Eric Lichaj",
+    "only 6 league apps"
+   ],
+   [
+    "Jack Hobbs",
+    "only 1 league apps"
+   ],
+   [
+    "Peter Doherty",
+    "no senior spell at the club"
+   ],
+   [
+    "Sam Clucas",
+    "only 8 league apps"
+   ],
+   [
+    "Scott Loach",
+    "only 0 league apps"
+   ],
+   [
+    "Carl Cort",
+    "only 6 league apps"
+   ],
+   [
+    "Gary Megson",
+    "only 2 league apps"
+   ],
+   [
+    "Kris Bright",
+    "only 7 league apps"
+   ],
+   [
+    "David Campbell",
+    "only 4 league apps"
+   ],
+   [
+    "Michael Appleton",
+    "only 4 league apps"
+   ],
+   [
+    "Bobby Olejnik",
+    "only 0 league apps"
+   ],
+   [
+    "Jack Robinson",
+    "only 0 league apps"
+   ],
+   [
+    "Billy Garraty",
+    "only 0 league apps"
+   ],
+   [
+    "Fred Trueman",
+    "no football infobox (not a footballer)"
+   ],
+   [
+    "David Calderhead",
+    "only 2 league apps"
+   ],
+   [
+    "Colin Boulton",
+    "only 4 league apps"
+   ]
+  ],
+  "added": [
+   "Trevor Carson",
+   "Richard Pacquette",
+   "Ben Hutchinson",
+   "Jeff Hughes",
+   "Ray Harford",
+   "David Phillips",
+   "Jamie Clapham",
+   "Derek Asamoah",
+   "Chris Day",
+   "Mick Waitt",
+   "Bill Ashurst",
+   "Dany N'Guessan",
+   "Bill Dodgin Sr.",
+   "Delroy Facey",
+   "Ian Baraclough",
+   "Jock Dodds",
+   "Brian Birch",
+   "Hamza Bencherif",
+   "Jake Hesketh",
+   "Ron Allen",
+   "Lee Frecklington"
+  ]
+ },
+ "luton": {
+  "removed": [
+   [
+    "Gary McSheffrey",
+    "23 apps, but less famous than the 50 chosen"
+   ]
+  ],
+  "added": [
+   "Syd Owen"
+  ]
+ },
+ "mansfield": {
+  "removed": [
+   [
+    "Shane Smeltz",
+    "only 5 league apps"
+   ],
+   [
+    "Emlyn Hughes",
+    "only 0 league apps"
+   ],
+   [
+    "Steve Cook",
+    "only 8 league apps"
+   ],
+   [
+    "Damien Delaney",
+    "only 7 league apps"
+   ],
+   [
+    "John Aston, Jr.",
+    "Wikidata label is wrong, real name John Aston Jr."
+   ],
+   [
+    "Luther Blissett",
+    "only 5 league apps"
+   ],
+   [
+    "Mihkel Aksalu",
+    "only 2 league apps"
+   ],
+   [
+    "Carlton Palmer",
+    "only 1 league apps"
+   ],
+   [
+    "Nicky Weaver",
+    "only 1 league apps"
+   ],
+   [
+    "Maxime Chanot",
+    "only 5 league apps"
+   ],
+   [
+    "George Raynor",
+    "only 0 league apps"
+   ],
+   [
+    "Paul Hall",
+    "only 3 league apps"
+   ],
+   [
+    "Lewis Price",
+    "only 5 league apps"
+   ],
+   [
+    "Adnan Ahmed",
+    "only 9 league apps"
+   ],
+   [
+    "Keith Alexander",
+    "only 3 league apps"
+   ],
+   [
+    "Amari'i Bell",
+    "only 0 league apps"
+   ],
+   [
+    "Louis Moult",
+    "only 4 league apps"
+   ],
+   [
+    "Richard Cresswell",
+    "only 5 league apps"
+   ]
+  ],
+  "added": [
+   "John Aston Jr.",
+   "Junior Mendes",
+   "Ben Hutchinson",
+   "Freddie Steele",
+   "Daniel Alfei",
+   "Adi Yussuf",
+   "Leigh Bromby",
+   "Lee Gregory",
+   "Luke O'Neill",
+   "Hiram Boateng",
+   "Derek Asamoah",
+   "Bobby Hassell",
+   "Frank Wignall",
+   "Ian Baraclough",
+   "Reggie Lambe",
+   "Adam Barrett",
+   "Alan Waddle",
+   "Rakish Bingham"
+  ]
+ },
+ "northampton": {
+  "removed": [
+   [
+    "Kyle Walker",
+    "only 9 league apps"
+   ],
+   [
+    "Ron-Robert Zieler",
+    "only 2 league apps"
+   ],
+   [
+    "Graham Potter",
+    "only 4 league apps"
+   ],
+   [
+    "Chris Wilder",
+    "only 1 league apps"
+   ],
+   [
+    "George Baldock",
+    "only 5 league apps"
+   ],
+   [
+    "Simon Cox",
+    "only 8 league apps"
+   ],
+   [
+    "Mark Randall",
+    "no senior spell at the club"
+   ],
+   [
+    "Timi Max Elšnik",
+    "only 9 league apps"
+   ],
+   [
+    "Enda Stevens",
+    "only 4 league apps"
+   ],
+   [
+    "Kemar Roofe",
+    "only 6 league apps"
+   ],
+   [
+    "Paul Tisdale",
+    "only 5 league apps"
+   ],
+   [
+    "Yaser Kasim",
+    "only 6 league apps"
+   ],
+   [
+    "Cristian López",
+    "only 3 league apps"
+   ]
+  ],
+  "added": [
+   "John Roberts",
+   "Ken Leek",
+   "Emyr Huws",
+   "Lloyd Jones",
+   "Carlo Corazzin",
+   "Gábor Gyepes",
+   "Tom Eaves",
+   "Mark Little",
+   "Lee Williamson",
+   "Shay Facey",
+   "Billy Mckay",
+   "Alex Dyer",
+   "Daniel Jones"
+  ]
+ },
+ "peterborough": {
+  "removed": [
+   [
+    "Danny Rose",
+    "only 6 league apps"
+   ],
+   [
+    "Ben Amos",
+    "only 1 league apps"
+   ],
+   [
+    "James Chester",
+    "only 5 league apps"
+   ],
+   [
+    "Jake Livermore",
+    "only 9 league apps"
+   ],
+   [
+    "Zat Knight",
+    "only 8 league apps"
+   ],
+   [
+    "Stuart Taylor",
+    "only 6 league apps"
+   ],
+   [
+    "Peter McParland",
+    "only 0 league apps"
+   ],
+   [
+    "Matthew Briggs",
+    "only 5 league apps"
+   ],
+   [
+    "Alex Pritchard",
+    "only 6 league apps"
+   ],
+   [
+    "Darren Ferguson",
+    "only 0 league apps"
+   ],
+   [
+    "George Thorne",
+    "only 7 league apps"
+   ],
+   [
+    "Adam Clayton",
+    "only 7 league apps"
+   ],
+   [
+    "Kwesi Appiah",
+    "only 0 league apps"
+   ],
+   [
+    "Njazi Kuqi",
+    "only 1 league apps"
+   ],
+   [
+    "Brian Murphy",
+    "only 1 league apps"
+   ],
+   [
+    "Eddie Clamp",
+    "only 8 league apps"
+   ],
+   [
+    "Hogan Ephraim",
+    "only 8 league apps"
+   ],
+   [
+    "Andrew Crofts",
+    "only 9 league apps"
+   ],
+   [
+    "Scott Loach",
+    "only 5 league apps"
+   ],
+   [
+    "Jimmy Rooney",
+    "only 7 league apps"
+   ]
+  ],
+  "added": [
+   "Steven Taylor",
+   "Daniel Lafferty",
+   "Jimmy Quinn",
+   "Aidy Boothroyd",
+   "Joe Lewis",
+   "Christopher Kanu",
+   "Nathaniel Mendez-Laing",
+   "Grant McCann",
+   "George Swindin",
+   "Helgi Daníelsson",
+   "Martin Samuelsen",
+   "Adam Drury",
+   "Andre Boucaud",
+   "Siriki Dembélé",
+   "Christian Burgess",
+   "Mark Little",
+   "Leonardo Lopes",
+   "Bobby Olejnik",
+   "Steve Morrow",
+   "James Wesolowski"
+  ]
+ },
+ "plymouth": {
+  "removed": [
+   [
+    "James Chester",
+    "only 3 league apps"
+   ],
+   [
+    "Émile Mpenza",
+    "only 9 league apps"
+   ],
+   [
+    "Akihiro Hayashi",
+    "only 0 league apps"
+   ],
+   [
+    "Jack Stephens",
+    "only 5 league apps"
+   ],
+   [
+    "Lukas Jutkiewicz",
+    "only 3 league apps"
+   ],
+   [
+    "Jason Puncheon",
+    "only 6 league apps"
+   ],
+   [
+    "Jose Baxter",
+    "only 9 league apps"
+   ],
+   [
+    "Kenny Cooper",
+    "only 7 league apps"
+   ],
+   [
+    "Erik van Rossum",
+    "only 0 league apps"
+   ],
+   [
+    "Richard Eckersley",
+    "only 7 league apps"
+   ],
+   [
+    "John Gregory",
+    "only 3 league apps"
+   ],
+   [
+    "Gethin Jones",
+    "only 6 league apps"
+   ],
+   [
+    "Larrys Mabiala",
+    "only 0 league apps"
+   ]
+  ],
+  "added": [
+   "Nadjim Abdou",
+   "George Baker",
+   "Kieran Agard",
+   "Paul Gallagher",
+   "Craig Noone",
+   "Doug Livingstone",
+   "Gordon Astall",
+   "Barry Hayles",
+   "Réda Johnson",
+   "Jake Jervis",
+   "Bojan Djordjic",
+   "Gary Megson",
+   "Sammy McCrory"
+  ]
+ },
+ "portvale": {
+  "removed": [
+   [
+    "Billy Meredith",
+    "no senior spell at the club"
+   ],
+   [
+    "Ray Kennedy",
+    "no senior spell at the club"
+   ],
+   [
+    "Neville Southall",
+    "only 9 league apps"
+   ],
+   [
+    "Chris Killen",
+    "only 9 league apps"
+   ],
+   [
+    "Mark Harris",
+    "only 6 league apps"
+   ],
+   [
+    "Peter Taylor",
+    "only 1 league apps"
+   ],
+   [
+    "Alex Nimely",
+    "only 1 league apps"
+   ],
+   [
+    "Peter Doherty",
+    "no senior spell at the club"
+   ],
+   [
+    "Randy Samuel",
+    "only 9 league apps"
+   ],
+   [
+    "Romaine Sawyers",
+    "only 1 league apps"
+   ],
+   [
+    "Mel Charles",
+    "only 7 league apps"
+   ],
+   [
+    "André Bikey",
+    "only 7 league apps"
+   ],
+   [
+    "Alan Oakes",
+    "only 1 league apps"
+   ],
+   [
+    "Adnan Ahmed",
+    "only 5 league apps"
+   ],
+   [
+    "Frederick Chapman",
+    "no senior spell at the club"
+   ],
+   [
+    "Francisco Júnior",
+    "only 1 league apps"
+   ],
+   [
+    "Peter Barnes",
+    "only 3 league apps"
+   ],
+   [
+    "Onandi Lowe",
+    "only 5 league apps"
+   ],
+   [
+    "Andrew Little",
+    "only 7 league apps"
+   ],
+   [
+    "Jay O'Shea",
+    "only 5 league apps"
+   ],
+   [
+    "Frank Soo",
+    "no senior spell at the club"
+   ]
+  ],
+  "added": [
+   "Chris Eagles",
+   "James Wilson",
+   "Arthur Bridgett",
+   "Uche Ikpeazu",
+   "Gareth Ainsworth",
+   "Billy Aitken",
+   "Will Atkinson",
+   "Anthony Grant",
+   "Tom Cooper",
+   "Ian Taylor",
+   "Daniel Jones",
+   "Luke Rodgers",
+   "Billy Paynter",
+   "Jordan Hugill",
+   "Jimmy Greenhoff",
+   "Mark Chamberlain",
+   "Ryan Edmondson",
+   "Mark Bright",
+   "Dick Allman",
+   "Gavin Gunning",
+   "Tom Baddeley"
+  ]
+ },
+ "reading": {
+  "removed": [
+   [
+    "John O'Shea",
+    "only 9 league apps"
+   ],
+   [
+    "Brendan Rodgers",
+    "only 0 league apps"
+   ],
+   [
+    "Yakubu",
+    "only 7 league apps"
+   ],
+   [
+    "Nathan Aké",
+    "only 5 league apps"
+   ],
+   [
+    "Oliver Bozanic",
+    "only 0 league apps"
+   ],
+   [
+    "Mark Bowen",
+    "only 0 league apps"
+   ],
+   [
+    "Graham Potter",
+    "only 4 league apps"
+   ],
+   [
+    "Bongani Khumalo",
+    "only 4 league apps"
+   ],
+   [
+    "Alan Pardew",
+    "only 0 league apps"
+   ],
+   [
+    "Chris Baird",
+    "only 9 league apps"
+   ],
+   [
+    "Martin Keown",
+    "only 5 league apps"
+   ],
+   [
+    "Mary Earps",
+    "no senior spell at the club"
+   ],
+   [
+    "Paolo Hurtado",
+    "only 6 league apps"
+   ],
+   [
+    "Connor Wickham",
+    "no senior spell at the club"
+   ],
+   [
+    "Benik Afobe",
+    "only 3 league apps"
+   ]
+  ],
+  "added": [
+   "Michael Olise",
+   "Abdul Rahman Baba",
+   "Scott Dann",
+   "Tiago Ilori",
+   "Marcus Hahnemann",
+   "Lewis Baker",
+   "Shaka Hislop",
+   "Sone Aluko",
+   "David Edwards",
+   "Ulises de la Cruz",
+   "Matt Miazga",
+   "Lucas Boyé",
+   "Danny Guthrie",
+   "Adam Federici",
+   "Simon Church"
+  ]
+ },
+ "rotherham": {
+  "removed": [
+   [
+    "Emiliano Martínez",
+    "only 8 league apps"
+   ],
+   [
+    "Brad Jones",
+    "only 0 league apps"
+   ],
+   [
+    "Tom Lawrence",
+    "only 6 league apps"
+   ],
+   [
+    "David Stockdale",
+    "only 8 league apps"
+   ],
+   [
+    "Paddy Kenny",
+    "only 0 league apps"
+   ],
+   [
+    "Vadis Odjidja-Ofoe",
+    "only 4 league apps"
+   ],
+   [
+    "Luciano Becchio",
+    "only 7 league apps"
+   ],
+   [
+    "Nicky Hunt",
+    "only 9 league apps"
+   ],
+   [
+    "Scott Wootton",
+    "only 7 league apps"
+   ],
+   [
+    "Jack O'Connell",
+    "only 3 league apps"
+   ],
+   [
+    "Jerome Thomas",
+    "only 6 league apps"
+   ],
+   [
+    "Brandon Barker",
+    "only 4 league apps"
+   ],
+   [
+    "George Raynor",
+    "only 0 league apps"
+   ],
+   [
+    "Harry Toffolo",
+    "only 7 league apps"
+   ],
+   [
+    "Grant Leadbitter",
+    "only 5 league apps"
+   ],
+   [
+    "Scott Loach",
+    "only 2 league apps"
+   ],
+   [
+    "Miles Addison",
+    "only 6 league apps"
+   ]
+  ],
+  "added": [
+   "Will Grigg",
+   "Haris Vučkić",
+   "Claude Davis",
+   "Cafú",
+   "Chris Maguire",
+   "Greg Halford",
+   "José Júnior",
+   "Joe Mattock",
+   "Frazer Richardson",
+   "Jack Hunt",
+   "Kirk Broadfoot",
+   "Jody Morris",
+   "Richard Smallwood",
+   "Tony Grealish",
+   "Shaun Barker",
+   "Tom Eaves",
+   "Conrad Logan"
+  ]
+ },
+ "stevenage": {
+  "removed": [
+   [
+    "Teddy Sheringham",
+    "only 0 league apps"
+   ],
+   [
+    "Sean St Ledger",
+    "only 0 league apps"
+   ],
+   [
+    "Jamaal Lascelles",
+    "only 7 league apps"
+   ],
+   [
+    "Robbie Rogers",
+    "only 6 league apps"
+   ],
+   [
+    "David Stockdale",
+    "only 5 league apps"
+   ],
+   [
+    "Ray Houghton",
+    "only 3 league apps"
+   ],
+   [
+    "Dave Beasant",
+    "only 0 league apps"
+   ],
+   [
+    "Bradley Johnson",
+    "only 4 league apps"
+   ],
+   [
+    "Elijah Adebayo",
+    "only 2 league apps"
+   ],
+   [
+    "Njazi Kuqi",
+    "only 1 league apps"
+   ],
+   [
+    "Chuks Aneke",
+    "only 6 league apps"
+   ],
+   [
+    "Keinan Davis",
+    "no senior spell at the club"
+   ],
+   [
+    "Ryan Hedges",
+    "only 6 league apps"
+   ],
+   [
+    "Leon Cort",
+    "only 9 league apps"
+   ],
+   [
+    "Max Ehmer",
+    "only 6 league apps"
+   ],
+   [
+    "Tom Flanagan",
+    "only 2 league apps"
+   ],
+   [
+    "Johnny Brooks",
+    "no senior spell at the club"
+   ],
+   [
+    "Kevin Lisbie",
+    "only 3 league apps"
+   ],
+   [
+    "Jay O'Shea",
+    "only 5 league apps"
+   ],
+   [
+    "Conor Henderson",
+    "only 3 league apps"
+   ],
+   [
+    "Ben Abbey",
+    "only 1 league apps"
+   ],
+   [
+    "Chris Nurse",
+    "only 2 league apps"
+   ]
+  ],
+  "added": [
+   "Bira Dembélé",
+   "Steve Guppy",
+   "Mark Rogers",
+   "Tom King",
+   "David Phillips",
+   "Filipe Morais",
+   "Sam Hoskins",
+   "Mitchell Cole",
+   "Chris Day",
+   "Michael Doughty",
+   "François Zoko",
+   "Connor Ogilvie",
+   "Jimmy Smith",
+   "Andy Drury",
+   "Michael Bostwick",
+   "Oumare Tounkara",
+   "Jamie Reid",
+   "Anthony Elding",
+   "Alan Julian",
+   "Robin Shroot",
+   "Jefferson Louis",
+   "Curtis Obeng"
+  ]
+ },
+ "stockport": {
+  "removed": [
+   [
+    "George Best",
+    "only 3 league apps"
+   ],
+   [
+    "Dean Henderson",
+    "only 9 league apps"
+   ],
+   [
+    "Fraser Forster",
+    "only 6 league apps"
+   ],
+   [
+    "Brad Jones",
+    "only 1 league apps"
+   ],
+   [
+    "Stuart Baxter",
+    "only 4 league apps"
+   ],
+   [
+    "Steve Harper",
+    "only 0 league apps"
+   ],
+   [
+    "Boaz Myhill",
+    "only 2 league apps"
+   ],
+   [
+    "Garry Monk",
+    "only 2 league apps"
+   ],
+   [
+    "Jamie Ward",
+    "only 9 league apps"
+   ],
+   [
+    "Martin Taylor",
+    "only 7 league apps"
+   ],
+   [
+    "Tim Flowers",
+    "only 4 league apps"
+   ],
+   [
+    "Johnny Warren",
+    "only 0 league apps"
+   ],
+   [
+    "Carl Ikeme",
+    "only 9 league apps"
+   ],
+   [
+    "Alan Kelly Jr.",
+    "only 2 league apps"
+   ],
+   [
+    "Eddie McGoldrick",
+    "only 2 league apps"
+   ],
+   [
+    "Bruce Murray",
+    "only 3 league apps"
+   ],
+   [
+    "Gordon Cowans",
+    "only 7 league apps"
+   ],
+   [
+    "Gary McSheffrey",
+    "only 5 league apps"
+   ],
+   [
+    "George Kay",
+    "only 2 league apps"
+   ],
+   [
+    "Craig Davies",
+    "only 9 league apps"
+   ],
+   [
+    "Ryan Allsop",
+    "only 0 league apps"
+   ],
+   [
+    "Michael Emenalo",
+    "no senior spell at the club"
+   ],
+   [
+    "David Ashworth",
+    "no senior spell at the club"
+   ],
+   [
+    "Shaleum Logan",
+    "Wikidata label is wrong, real name Shay Logan"
+   ],
+   [
+    "Jack Crompton",
+    "only 0 league apps"
+   ],
+   [
+    "Peter Barnes",
+    "only 0 league apps"
+   ]
+  ],
+  "added": [
+   "Nick Powell",
+   "Len Allchurch",
+   "Aaron Wilbraham",
+   "Paul Jones",
+   "Frank Worthington",
+   "Stephen O'Halloran",
+   "Asa Hartford",
+   "Paul Huntington",
+   "Joe Smith",
+   "Conrad Logan",
+   "Paul Hart",
+   "Paul Connolly",
+   "Martin Nash",
+   "Neil Franklin",
+   "Jim Gannon",
+   "Alex Young",
+   "Gareth Roberts",
+   "Chris O'Grady",
+   "Jemal Johnson",
+   "Charlie Jones",
+   "Carl Baker",
+   "Nick Colgan",
+   "Stephen Gleeson",
+   "Harry Burgess",
+   "Tommy Rowe",
+   "Nick Chadwick"
+  ]
+ },
+ "wigan": {
+  "removed": [
+   [
+    "Ryo Miyaichi",
+    "only 4 league apps"
+   ],
+   [
+    "Vladimir Stojković",
+    "only 4 league apps"
+   ],
+   [
+    "Marc Albrighton",
+    "only 4 league apps"
+   ],
+   [
+    "Martin Kelly",
+    "only 1 league apps"
+   ],
+   [
+    "Mark Bowen",
+    "only 7 league apps"
+   ],
+   [
+    "Patrick van Aanholt",
+    "only 3 league apps"
+   ],
+   [
+    "Joel Robles",
+    "only 9 league apps"
+   ],
+   [
+    "Richard Kingson",
+    "only 4 league apps"
+   ],
+   [
+    "Ángelo Henríquez",
+    "only 4 league apps"
+   ]
+  ],
+  "added": [
+   "Harry Maguire",
+   "Charles N'Zogbia",
+   "Antonee Robinson",
+   "Lee Cattermole",
+   "David Marshall",
+   "Ádám Bogdán",
+   "Roy Carroll",
+   "Mohamed Diamé",
+   "Henri Camara"
+  ]
+ },
+ "wycombe": {
+  "removed": [
+   [
+    "Graham Potter",
+    "only 3 league apps"
+   ],
+   [
+    "Ray Wilkins",
+    "only 1 league apps"
+   ],
+   [
+    "Jordon Ibe",
+    "only 7 league apps"
+   ],
+   [
+    "Adam Smith",
+    "only 3 league apps"
+   ],
+   [
+    "Steven Taylor",
+    "only 6 league apps"
+   ],
+   [
+    "Neil Lennon",
+    "only 9 league apps"
+   ],
+   [
+    "Alex McCarthy",
+    "no senior spell at the club"
+   ],
+   [
+    "Simon Church",
+    "only 9 league apps"
+   ],
+   [
+    "Luke Moore",
+    "only 6 league apps"
+   ],
+   [
+    "Li Ke",
+    "Wikidata label is wrong, real name Nico Yennaris"
+   ],
+   [
+    "Chris Herd",
+    "only 4 league apps"
+   ],
+   [
+    "Frank Sinclair",
+    "only 9 league apps"
+   ],
+   [
+    "Andy Lonergan",
+    "only 2 league apps"
+   ],
+   [
+    "Colin McDonald",
+    "no senior spell at the club"
+   ],
+   [
+    "Ali Al-Hamadi",
+    "only 9 league apps"
+   ],
+   [
+    "Iain Turner",
+    "only 3 league apps"
+   ],
+   [
+    "Gary Ablett",
+    "only 4 league apps"
+   ],
+   [
+    "Benjamin Siegrist",
+    "only 1 league apps"
+   ],
+   [
+    "John McClelland",
+    "only 0 league apps"
+   ],
+   [
+    "Marcello Trotta",
+    "only 8 league apps"
+   ],
+   [
+    "Marek Štěch",
+    "only 2 league apps"
+   ],
+   [
+    "Kenny Swain",
+    "only 6 league apps"
+   ],
+   [
+    "Janoi Donacien",
+    "only 2 league apps"
+   ]
+  ],
+  "added": [
+   "Sam Vokes",
+   "Adebayo Akinfenwa",
+   "Nico Yennaris",
+   "Gareth Ainsworth",
+   "Josh Parker",
+   "Luke O'Nien",
+   "Anis Mehmeti",
+   "Anthony Grant",
+   "Nathan Tyson",
+   "Steve Claridge",
+   "Kevin Betsy",
+   "Matt Ingram",
+   "Aaron Pierre",
+   "Michael Harriman",
+   "Jermaine Easter",
+   "Ricardo Batista",
+   "Martin Rowlands",
+   "John Mousinho",
+   "John Sutton",
+   "Steve Guppy",
+   "John Akinde",
+   "Mark Rogers",
+   "Anthony Jeffrey"
+  ]
+ },
+ "wimbledon": {
+  "removed": [
+   [
+    "Kim Grant",
+    "only 4 league apps"
+   ],
+   [
+    "David Connolly",
+    "only 8 league apps"
+   ],
+   [
+    "Gavin Hoyte",
+    "only 3 league apps"
+   ],
+   [
+    "Semi Ajayi",
+    "only 5 league apps"
+   ],
+   [
+    "James Younghusband",
+    "only 2 league apps"
+   ],
+   [
+    "Jimmy Abdou",
+    "Wikidata label is wrong, real name Nadjim Abdou"
+   ],
+   [
+    "Jason Euell",
+    "only 9 league apps"
+   ],
+   [
+    "Rhys Murphy",
+    "only 7 league apps"
+   ],
+   [
+    "Josh Parker",
+    "only 2 league apps"
+   ],
+   [
+    "Rhys Weston",
+    "only 7 league apps"
+   ],
+   [
+    "Shayon Harrison",
+    "only 1 league apps"
+   ],
+   [
+    "Ben Wilson",
+    "only 9 league apps"
+   ],
+   [
+    "Angus MacDonald",
+    "only 4 league apps"
+   ],
+   [
+    "Jeff Campbell",
+    "only 3 league apps"
+   ],
+   [
+    "Ray Lewington",
+    "no senior spell at the club"
+   ],
+   [
+    "Nathan Ashton",
+    "only 1 league apps"
+   ],
+   [
+    "Stephen James",
+    "only 4 league apps"
+   ],
+   [
+    "Peter Sweeney",
+    "Wikidata label is wrong, real name Peter Henry Sweeney"
+   ],
+   [
+    "Kelly Youga",
+    "only 3 league apps"
+   ]
+  ],
+  "added": [
+   "Nadjim Abdou",
+   "Jack Rudoni",
+   "Peter Henry Sweeney",
+   "Billy Knott",
+   "Charles Ademeno",
+   "Curtis Osano",
+   "Dannie Bulman",
+   "Darius Charles",
+   "Ade Azeez",
+   "Kieran Djilali",
+   "Craig Tanner",
+   "Rashid Yussuff",
+   "Ryan Jackson",
+   "Pim Balkestein",
+   "Chris Arthur",
+   "Danny Blanchett",
+   "Aaron Morris",
+   "Seb Brown",
+   "Andre Blackman"
+  ]
+ },
+ "accrington": {
+  "removed": [
+   [
+    "Nathan Delfouneso",
+    "only 4 league apps"
+   ],
+   [
+    "Jesse Joronen",
+    "only 4 league apps"
+   ],
+   [
+    "Francis Jeffers",
+    "only 7 league apps"
+   ],
+   [
+    "Carl Ikeme",
+    "only 3 league apps"
+   ],
+   [
+    "Henry Cockburn",
+    "no senior spell at the club"
+   ],
+   [
+    "Bob Glendenning",
+    "no senior spell at the club"
+   ],
+   [
+    "Matt Macey",
+    "only 4 league apps"
+   ],
+   [
+    "Anthony Gerrard",
+    "only 5 league apps"
+   ],
+   [
+    "Gary Taylor-Fletcher",
+    "only 4 league apps"
+   ],
+   [
+    "Adam Morgan",
+    "only 2 league apps"
+   ],
+   [
+    "Tony Warner",
+    "only 0 league apps"
+   ],
+   [
+    "Andrew Little",
+    "only 0 league apps"
+   ],
+   [
+    "Tom Waring",
+    "no senior spell at the club"
+   ],
+   [
+    "Mike Duxbury",
+    "no senior spell at the club"
+   ],
+   [
+    "Gerardo Bruna",
+    "only 9 league apps"
+   ],
+   [
+    "Mike Marsh",
+    "only 0 league apps"
+   ],
+   [
+    "Rob Kiernan",
+    "only 3 league apps"
+   ],
+   [
+    "Louis Moult",
+    "only 4 league apps"
+   ],
+   [
+    "Fred Warburton",
+    "no senior spell at the club"
+   ],
+   [
+    "Godwin Antwi",
+    "only 9 league apps"
+   ],
+   [
+    "Joe Shaw",
+    "no senior spell at the club"
+   ],
+   [
+    "Bob Haworth",
+    "no senior spell at the club"
+   ],
+   [
+    "Michael Smith",
+    "only 6 league apps"
+   ]
+  ],
+  "added": [
+   "Kayode Odejayi",
+   "Matt Crooks",
+   "Sean Maguire",
+   "Brad Halliday",
+   "Joe Jacobson",
+   "Anthony Barry",
+   "Danny Coid",
+   "Kallum Higginbotham",
+   "Matty Pearson",
+   "James Gray",
+   "Joe Maguire",
+   "Tom Aldred",
+   "Alex Cisak",
+   "Paul Cook",
+   "Charlie Barnett",
+   "Mallik Wilks",
+   "Michael Nottingham",
+   "Ray Putterill",
+   "Ged Brannan",
+   "Paul Crichton",
+   "Kal Naismith",
+   "Jimmy Ryan",
+   "Scott Davies"
+  ]
+ },
+ "barnet": {
+  "removed": [
+   [
+    "Mark Lawrenson",
+    "only 2 league apps"
+   ],
+   [
+    "Dion Dublin",
+    "only 1 league apps"
+   ],
+   [
+    "David Forde",
+    "only 7 league apps"
+   ],
+   [
+    "Max Crocombe",
+    "only 5 league apps"
+   ],
+   [
+    "Collins John",
+    "only 1 league apps"
+   ],
+   [
+    "Bradley Walsh",
+    "not a footballer with a Wikidata spell at the club"
+   ],
+   [
+    "Fitz Hall",
+    "only 0 league apps"
+   ],
+   [
+    "Craig Beattie",
+    "only 5 league apps"
+   ],
+   [
+    "Jack Stacey",
+    "only 2 league apps"
+   ],
+   [
+    "Chris James",
+    "only 2 league apps"
+   ],
+   [
+    "Raphael Spiegel",
+    "only 1 league apps"
+   ],
+   [
+    "Eddie Newton",
+    "only 4 league apps"
+   ],
+   [
+    "David Hillier",
+    "only 6 league apps"
+   ],
+   [
+    "Carl Fletcher",
+    "only 3 league apps"
+   ],
+   [
+    "Oliver Lee",
+    "Wikidata label is wrong, real name Olly Lee"
+   ],
+   [
+    "Danny Dichio",
+    "only 9 league apps"
+   ],
+   [
+    "Tom Flanagan",
+    "only 9 league apps"
+   ],
+   [
+    "Louie Annesley",
+    "only 1 league apps"
+   ],
+   [
+    "Steve Morrow",
+    "only 1 league apps"
+   ],
+   [
+    "Kevin Lisbie",
+    "only 3 league apps"
+   ],
+   [
+    "Ömer Rıza",
+    "Wikidata label is wrong, real name Omer Riza"
+   ],
+   [
+    "Ivor Powell",
+    "only 0 league apps"
+   ],
+   [
+    "Alassane N'Diaye",
+    "only 6 league apps"
+   ]
+  ],
+  "added": [
+   "Olly Lee",
+   "Omer Riza",
+   "Mark Gower",
+   "Josh Wright",
+   "Trésor Kandol",
+   "Sead Hajrović",
+   "Jack Taylor",
+   "Bira Dembélé",
+   "John Akinde",
+   "Alie Sesay",
+   "Valentin Gjokaj",
+   "Luisma",
+   "Micah Hyde",
+   "Paul Warhurst",
+   "Kevin Blackwell",
+   "Sagi Burton",
+   "Luke Gambin",
+   "Magno Vieira",
+   "Joe O'Cearuill",
+   "Shaq Coulthirst",
+   "Anthony Edgar",
+   "Darren Currie",
+   "George Francomb"
+  ]
+ },
+ "barrow": {
+  "removed": [
+   [
+    "Peter Withe",
+    "only 1 league apps"
+   ],
+   [
+    "Brian Kidd",
+    "no senior spell at the club"
+   ],
+   [
+    "Alan Kennedy",
+    "only 0 league apps"
+   ],
+   [
+    "Leo Bertos",
+    "only 0 league apps"
+   ],
+   [
+    "Glenn Murray",
+    "only 6 league apps"
+   ],
+   [
+    "Ron Yeats",
+    "only 0 league apps"
+   ],
+   [
+    "Efe Sodje",
+    "only 9 league apps"
+   ],
+   [
+    "David Johnson",
+    "only 0 league apps"
+   ],
+   [
+    "Tendayi Darikwa",
+    "only 1 league apps"
+   ],
+   [
+    "Jordan Bowery",
+    "only 4 league apps"
+   ],
+   [
+    "Sam Cosgrove",
+    "only 5 league apps"
+   ],
+   [
+    "Tim Erlandsson",
+    "only 2 league apps"
+   ],
+   [
+    "Mike Marsh",
+    "only 0 league apps"
+   ],
+   [
+    "Alex Cairns",
+    "only 0 league apps"
+   ],
+   [
+    "Ted Adams",
+    "only 0 league apps"
+   ],
+   [
+    "Brad Abbott",
+    "only 5 league apps"
+   ],
+   [
+    "Chris Humphrey",
+    "only 1 league apps"
+   ],
+   [
+    "Charlie Bell",
+    "only 0 league apps"
+   ],
+   [
+    "Peter McDonnell",
+    "only 0 league apps"
+   ],
+   [
+    "Thomas Reid",
+    "Wikidata label is wrong, real name Tommy Reid"
+   ],
+   [
+    "Otis Khan",
+    "only 8 league apps"
+   ],
+   [
+    "Charlie Griffiths",
+    "Wikidata label is wrong, real name Charles Griffiths"
+   ],
+   [
+    "Andy McGuigan",
+    "only 0 league apps"
+   ]
+  ],
+  "added": [
+   "Tommy Reid",
+   "Brian Pilkington",
+   "Ian Foster",
+   "Billy Adams",
+   "Billy McAdams",
+   "Keith Eddy",
+   "Asa Hall",
+   "Danny Rowe",
+   "Fred Else",
+   "Neil Ashton",
+   "Neil Campbell",
+   "Tom Anderson",
+   "Adam Boyes",
+   "Richie Baker",
+   "Steve Jennings",
+   "Steve McNulty",
+   "Stuart Tomlinson",
+   "Terry Caldwell",
+   "Richie Bennett",
+   "Tim Deasy",
+   "Benjamin van den Broek",
+   "James Baker",
+   "Frank Alford"
+  ]
+ },
+ "bristolrovers": {
+  "removed": [
+   [
+    "Craig Bellamy",
+    "no senior spell at the club"
+   ],
+   [
+    "Fraser Forster",
+    "only 4 league apps"
+   ],
+   [
+    "Bobby Zamora",
+    "only 4 league apps"
+   ],
+   [
+    "Stuart Taylor",
+    "only 4 league apps"
+   ],
+   [
+    "Oli McBurnie",
+    "only 5 league apps"
+   ],
+   [
+    "Rory Fallon",
+    "only 3 league apps"
+   ],
+   [
+    "Jess Fishlock",
+    "no senior spell at the club"
+   ],
+   [
+    "Anouk Hoogendijk",
+    "no senior spell at the club"
+   ],
+   [
+    "Danny Allsopp",
+    "only 6 league apps"
+   ],
+   [
+    "Matt Macey",
+    "no senior spell at the club"
+   ],
+   [
+    "Luke Daniels",
+    "only 9 league apps"
+   ],
+   [
+    "Mick Channon",
+    "only 9 league apps"
+   ],
+   [
+    "Bo Henriksen",
+    "only 4 league apps"
+   ],
+   [
+    "Laura del Río García",
+    "no senior spell at the club"
+   ]
+  ],
+  "added": [
+   "Josh McEachran",
+   "Conrad Logan",
+   "Jake Gosling",
+   "Tom Eaves",
+   "Matty Lund",
+   "Gerry Francis",
+   "Daniel Jones",
+   "David Clarkson",
+   "Byron Stevenson",
+   "Bobby Gould",
+   "Marc Bola",
+   "Nick Culkin",
+   "Jeff Hughes",
+   "Jermaine Easter"
+  ]
+ },
+ "bromley": {
+  "removed": [
+   [
+    "Gerry Armstrong",
+    "only 0 league apps"
+   ],
+   [
+    "Zavon Hines",
+    "only 6 league apps"
+   ],
+   [
+    "Douglas McWhirter",
+    "no football infobox (not a footballer)"
+   ],
+   [
+    "Mike Acland",
+    "only 0 league apps"
+   ],
+   [
+    "Stan Charlton",
+    "only 0 league apps"
+   ],
+   [
+    "Anthony Bardon",
+    "only 3 league apps"
+   ],
+   [
+    "Joe Pigott",
+    "only 5 league apps"
+   ],
+   [
+    "Reg Osborne",
+    "only 0 league apps"
+   ],
+   [
+    "Steve Pinau",
+    "only 3 league apps"
+   ],
+   [
+    "Mitchell Pinnock",
+    "Wikidata label is wrong, real name Mitch Pinnock"
+   ],
+   [
+    "John Bumstead",
+    "only 0 league apps"
+   ],
+   [
+    "Phil Smith",
+    "only 2 league apps"
+   ],
+   [
+    "Sean Devine",
+    "only 0 league apps"
+   ],
+   [
+    "Rarmani Edmonds-Green",
+    "only 7 league apps"
+   ],
+   [
+    "Ollie Tanner",
+    "only 2 league apps"
+   ],
+   [
+    "Peter Croker",
+    "only 0 league apps"
+   ],
+   [
+    "Johnny Jordan",
+    "only 0 league apps"
+   ],
+   [
+    "Adam Phillip",
+    "Wikidata label is wrong, real name Adam Coombes"
+   ],
+   [
+    "Antonio German",
+    "only 2 league apps"
+   ],
+   [
+    "Byron Bubb",
+    "only 2 league apps"
+   ],
+   [
+    "Tony Burman",
+    "only 0 league apps"
+   ],
+   [
+    "Eric Fright",
+    "only 0 league apps"
+   ],
+   [
+    "Harold Hobbis",
+    "only 0 league apps"
+   ],
+   [
+    "Ibra Sekajja",
+    "only 5 league apps"
+   ],
+   [
+    "Jacob Erskine",
+    "only 1 league apps"
+   ],
+   [
+    "Matt Carmichael",
+    "only 0 league apps"
+   ],
+   [
+    "Michael Boateng",
+    "only 1 league apps"
+   ]
+  ],
+  "added": [
+   "Carl Jenkinson",
+   "Mitch Pinnock",
+   "Adam Coombes",
+   "Albert Jarrett",
+   "Solomon Taiwo",
+   "Adam Mekki",
+   "Andy Ansah",
+   "Anthony Cook",
+   "Ben Chorley",
+   "Ben Swallow",
+   "Billy Bingham",
+   "Moses Emmanuel",
+   "Jamie England",
+   "Josh Rees",
+   "Harrison Dunk",
+   "Nathan Green",
+   "Luke Coulson",
+   "Reeco Hackett-Fairchild",
+   "Gareth Williams",
+   "Adam Locke",
+   "Ali Fuseini",
+   "Ashley Nicholls",
+   "Ashley-Paul Robinson",
+   "Mark Corneille",
+   "Bobby Bowry",
+   "Brendan Kiernan",
+   "Chris Bush"
+  ]
+ },
+ "cambridge": {
+  "removed": [
+   [
+    "Nick Pope",
+    "only 9 league apps"
+   ],
+   [
+    "Alex McCarthy",
+    "only 1 league apps"
+   ],
+   [
+    "James Meredith",
+    "only 1 league apps"
+   ],
+   [
+    "Jesse Joronen",
+    "only 0 league apps"
+   ],
+   [
+    "Bradley Johnson",
+    "only 1 league apps"
+   ],
+   [
+    "Jed Steer",
+    "only 4 league apps"
+   ],
+   [
+    "Wilf Mannion",
+    "only 0 league apps"
+   ],
+   [
+    "Benjamin Siegrist",
+    "only 3 league apps"
+   ],
+   [
+    "Jason Brown",
+    "only 0 league apps"
+   ],
+   [
+    "Lewis Price",
+    "only 6 league apps"
+   ],
+   [
+    "Sammy McCrory",
+    "only 0 league apps"
+   ],
+   [
+    "Karlan Grant",
+    "only 3 league apps"
+   ],
+   [
+    "Allan Harris",
+    "only 6 league apps"
+   ],
+   [
+    "David Campbell",
+    "only 1 league apps"
+   ],
+   [
+    "Shane O'Neill",
+    "only 2 league apps"
+   ],
+   [
+    "Ömer Rıza",
+    "Wikidata label is wrong, real name Omer Riza"
+   ],
+   [
+    "Gareth Ainsworth",
+    "only 4 league apps"
+   ],
+   [
+    "Gus Caesar",
+    "only 0 league apps"
+   ],
+   [
+    "Trésor Kandol",
+    "only 4 league apps"
+   ],
+   [
+    "Aaron Pierre",
+    "only 1 league apps"
+   ],
+   [
+    "Colin Booth",
+    "only 0 league apps"
+   ]
+  ],
+  "added": [
+   "Omer Riza",
+   "John Filan",
+   "Ryan Donaldson",
+   "Elliot Omozusi",
+   "Hiram Boateng",
+   "Jermaine Easter",
+   "Will Norris",
+   "Peter Butler",
+   "Micah Hyde",
+   "Magno Vieira",
+   "Trevor Benjamin",
+   "Zema Abbey",
+   "Danny Andrew",
+   "Danny Granville",
+   "Hayden Coulson",
+   "Jonas Axeldal",
+   "Mark Farrington",
+   "Ashley Chambers",
+   "Rob Gier",
+   "Tom Elliott",
+   "Stevland Angus"
+  ]
+ },
+ "cheltenham": {
+  "removed": [
+   [
+    "Oliver Bozanic",
+    "only 4 league apps"
+   ],
+   [
+    "Michail Antonio",
+    "only 9 league apps"
+   ],
+   [
+    "Hólmar Örn Eyjólfsson",
+    "only 4 league apps"
+   ],
+   [
+    "Yuri Berchiche",
+    "only 7 league apps"
+   ],
+   [
+    "Karl Henry",
+    "only 9 league apps"
+   ],
+   [
+    "Bobby De Cordova-Reid",
+    "only 1 league apps"
+   ],
+   [
+    "Terry Paine",
+    "only 0 league apps"
+   ],
+   [
+    "Luke McCullough",
+    "only 1 league apps"
+   ],
+   [
+    "Kemar Roofe",
+    "only 9 league apps"
+   ],
+   [
+    "Elijah Adebayo",
+    "only 7 league apps"
+   ],
+   [
+    "Kevin Stewart",
+    "only 4 league apps"
+   ],
+   [
+    "Connor Goldson",
+    "only 4 league apps"
+   ],
+   [
+    "Steve Cotterill",
+    "only 9 league apps"
+   ],
+   [
+    "Jonny Hayes",
+    "only 9 league apps"
+   ],
+   [
+    "Chris Iwelumo",
+    "only 4 league apps"
+   ],
+   [
+    "Wesley Burns",
+    "Wikidata label is wrong, real name Wes Burns"
+   ],
+   [
+    "Gary Johnson",
+    "no senior spell at the club"
+   ],
+   [
+    "Steven MacLean",
+    "only 3 league apps"
+   ],
+   [
+    "Lloyd Jones",
+    "only 6 league apps"
+   ],
+   [
+    "Jimmy Brain",
+    "only 0 league apps"
+   ],
+   [
+    "Sam Cox",
+    "only 1 league apps"
+   ],
+   [
+    "James Wesolowski",
+    "only 4 league apps"
+   ],
+   [
+    "Easah Suliman",
+    "only 9 league apps"
+   ],
+   [
+    "Nathan Tyson",
+    "only 8 league apps"
+   ],
+   [
+    "Jack Dunn",
+    "only 5 league apps"
+   ],
+   [
+    "Andrija Novakovich",
+    "only 4 league apps"
+   ],
+   [
+    "Ben Marshall",
+    "only 6 league apps"
+   ],
+   [
+    "Philip Bach",
+    "Wikidata label is wrong, real name Phil Bach"
+   ],
+   [
+    "Jake Taylor",
+    "only 8 league apps"
+   ],
+   [
+    "Dénes Rósa",
+    "only 4 league apps"
+   ],
+   [
+    "Colin Booth",
+    "only 0 league apps"
+   ]
+  ],
+  "added": [
+   "Wes Burns",
+   "Clive Walker",
+   "Kayode Odejayi",
+   "Scott Brown",
+   "Danny Andrew",
+   "Kevin Amankwaah",
+   "Will Boyle",
+   "Mohamed Eisa",
+   "Luke Summerfield",
+   "Darryl Duffy",
+   "David Noble",
+   "Elvis Hammond",
+   "Frankie Artus",
+   "Harry Pell",
+   "Marlon Pack",
+   "Omari Sterling-James",
+   "Ashley Eastham",
+   "Robert Dickie",
+   "Ian Westlake",
+   "Keith Lowe",
+   "Alan Bennett",
+   "John Marquis",
+   "Kane Ferdinand",
+   "Asa Hall",
+   "Wes Thomas",
+   "Daniel Parslow",
+   "Darren Carter",
+   "Aaron Downes",
+   "Steve Elliott",
+   "Chris Banks",
+   "Marvin Brown"
+  ]
+ },
+ "spireites": {
+  "removed": [
+   [
+    "Thomas Hitzlsperger",
+    "only 5 league apps"
+   ],
+   [
+    "Martin O'Neill",
+    "only 0 league apps"
+   ],
+   [
+    "Junior Agogo",
+    "only 4 league apps"
+   ],
+   [
+    "Charlie Daniels",
+    "only 2 league apps"
+   ],
+   [
+    "Márton Fülöp",
+    "only 7 league apps"
+   ],
+   [
+    "James Meredith",
+    "only 1 league apps"
+   ],
+   [
+    "Arthur Albiston",
+    "only 3 league apps"
+   ],
+   [
+    "Declan John",
+    "only 6 league apps"
+   ],
+   [
+    "Patrick O'Connell",
+    "only 0 league apps"
+   ],
+   [
+    "Gary McSheffrey",
+    "only 9 league apps"
+   ],
+   [
+    "David Davis",
+    "only 9 league apps"
+   ],
+   [
+    "Mark Duffy",
+    "only 3 league apps"
+   ],
+   [
+    "Gary Madine",
+    "only 4 league apps"
+   ],
+   [
+    "Michael Barnes",
+    "only 3 league apps"
+   ],
+   [
+    "Ernie Moss",
+    "not a footballer with a Wikidata spell at the club"
+   ]
+  ],
+  "added": [
+   "Will Grigg",
+   "Jay O'Shea",
+   "Daniel Jones",
+   "Jonathan Grounds",
+   "Nicky Ajose",
+   "Mike Pollitt",
+   "Steve Ogrizovic",
+   "Gevaro Nepomuceno",
+   "Eoin Doyle",
+   "Georg Margreitter",
+   "Dennis Westcott",
+   "Jack Lester",
+   "Conor Townsend",
+   "Romuald Boco",
+   "Trevor Carson"
+  ]
+ },
+ "colchester": {
+  "removed": [
+   [
+    "Glen Kamara",
+    "only 4 league apps"
+   ],
+   [
+    "Titus Bramble",
+    "only 2 league apps"
+   ],
+   [
+    "Kaspars Gorkšs",
+    "only 7 league apps"
+   ],
+   [
+    "Efe Sodje",
+    "only 3 league apps"
+   ],
+   [
+    "Franck Queudrue",
+    "only 3 league apps"
+   ],
+   [
+    "George Burley",
+    "only 7 league apps"
+   ],
+   [
+    "Kevin Beattie",
+    "only 4 league apps"
+   ],
+   [
+    "Kemar Roofe",
+    "only 2 league apps"
+   ],
+   [
+    "Dan Potts",
+    "only 5 league apps"
+   ],
+   [
+    "Refiloe Jane",
+    "no senior spell at the club"
+   ],
+   [
+    "Ritchie Jones",
+    "only 6 league apps"
+   ],
+   [
+    "Matt Mills",
+    "only 9 league apps"
+   ],
+   [
+    "Matthías Vilhjálmsson",
+    "only 3 league apps"
+   ],
+   [
+    "Nathan Oduwa",
+    "only 2 league apps"
+   ]
+  ],
+  "added": [
+   "Frank Nouble",
+   "Ray Crawford",
+   "Rhys Healey",
+   "Junior Tchamadeu",
+   "Kevin Lisbie",
+   "Mark Yeates",
+   "Wayne Brown",
+   "John Evans",
+   "Philip Ifil",
+   "Sanchez Watt",
+   "Mike Walker",
+   "Callum Harriott",
+   "David Fox",
+   "Gus Caesar"
+  ]
+ },
+ "crawley": {
+  "removed": [
+   [
+    "Rory Fallon",
+    "only 8 league apps"
+   ],
+   [
+    "Jamie Ashdown",
+    "only 9 league apps"
+   ],
+   [
+    "Tom McGill",
+    "only 1 league apps"
+   ],
+   [
+    "Leon Clarke",
+    "only 4 league apps"
+   ],
+   [
+    "Raphael Spiegel",
+    "only 0 league apps"
+   ],
+   [
+    "Paul Connolly",
+    "only 7 league apps"
+   ],
+   [
+    "Sullay Kaikai",
+    "only 5 league apps"
+   ],
+   [
+    "Aiden O'Brien",
+    "only 9 league apps"
+   ],
+   [
+    "Jay Tabb",
+    "only 0 league apps"
+   ],
+   [
+    "Jake Taylor",
+    "only 4 league apps"
+   ],
+   [
+    "Hiram Boateng",
+    "only 1 league apps"
+   ],
+   [
+    "John Cofie",
+    "only 1 league apps"
+   ],
+   [
+    "Jonte Smith",
+    "only 4 league apps"
+   ],
+   [
+    "Martin Hayes",
+    "only 0 league apps"
+   ]
+  ],
+  "added": [
+   "Jimmy Smith",
+   "Scott Shearer",
+   "Steve Fletcher",
+   "Jimmy Glass",
+   "Michael Bostwick",
+   "Joe Maguire",
+   "Panutche Camará",
+   "Simon Rusk",
+   "Gary Dicker",
+   "Mark Connolly",
+   "Emile Sinclair",
+   "Ronnie Bull",
+   "Gary Alexander",
+   "Ben Strevens"
+  ]
+ },
+ "crewe": {
+  "removed": [
+   [
+    "Harry Wilson",
+    "only 7 league apps"
+   ],
+   [
+    "Jonathan Walters",
+    "only 0 league apps"
+   ],
+   [
+    "Ádám Bogdán",
+    "only 1 league apps"
+   ],
+   [
+    "Jake Livermore",
+    "only 0 league apps"
+   ],
+   [
+    "Neil Etheridge",
+    "only 4 league apps"
+   ],
+   [
+    "Owain Fôn Williams",
+    "only 0 league apps"
+   ],
+   [
+    "Elliott Bennett",
+    "only 9 league apps"
+   ],
+   [
+    "Adam Legzdins",
+    "only 6 league apps"
+   ],
+   [
+    "David Gray",
+    "only 1 league apps"
+   ],
+   [
+    "Kevin Stewart",
+    "only 4 league apps"
+   ],
+   [
+    "Nathan Ellington",
+    "only 8 league apps"
+   ]
+  ],
+  "added": [
+   "Rob Jones",
+   "Nicky Maynard",
+   "Paul Rachubka",
+   "Luke Varney",
+   "Greg Leigh",
+   "Frank Blunstone",
+   "Stephen Wright",
+   "Jamie Ness",
+   "Neil Franklin",
+   "Luke Murphy",
+   "Uche Ikpeazu"
+  ]
+ },
+ "fleetwood": {
+  "removed": [
+   [
+    "Barry Ferguson",
+    "only 6 league apps"
+   ],
+   [
+    "Rob Edwards",
+    "only 4 league apps"
+   ],
+   [
+    "Martin Paterson",
+    "only 3 league apps"
+   ],
+   [
+    "Dionatan Teixeira",
+    "only 8 league apps"
+   ],
+   [
+    "Matt Gilks",
+    "only 5 league apps"
+   ],
+   [
+    "Iain Hume",
+    "only 8 league apps"
+   ],
+   [
+    "Wesley Burns",
+    "Wikidata label is wrong, real name Wes Burns"
+   ],
+   [
+    "Adam Campbell",
+    "only 2 league apps"
+   ],
+   [
+    "David Lucas",
+    "only 2 league apps"
+   ],
+   [
+    "Nathan Tyson",
+    "only 4 league apps"
+   ],
+   [
+    "Dion Charles",
+    "only 0 league apps"
+   ],
+   [
+    "Keith Southern",
+    "only 2 league apps"
+   ],
+   [
+    "Jean-Michel Fontaine",
+    "only 3 league apps"
+   ],
+   [
+    "Ryan Edwards",
+    "only 9 league apps"
+   ],
+   [
+    "Martyn Woolford",
+    "only 9 league apps"
+   ]
+  ],
+  "added": [
+   "Harry Souttar",
+   "Wes Burns",
+   "Ryan Crowther",
+   "Stephen Dobbie",
+   "Matty Blair",
+   "Scott Davies",
+   "Steve McNulty",
+   "Jamie Proctor",
+   "Antoni Sarcevic",
+   "Carlos Mendes Gomes",
+   "Neville Bannister",
+   "Jimmy Ryan",
+   "Youl Mawéné",
+   "Peter Cavanagh",
+   "Peter Till"
+  ]
+ },
+ "gillingham": {
+  "removed": [
+   [
+    "Darren Randolph",
+    "only 3 league apps"
+   ],
+   [
+    "Charlie Daniels",
+    "only 5 league apps"
+   ],
+   [
+    "Jlloyd Samuel",
+    "only 8 league apps"
+   ],
+   [
+    "Robbie Findley",
+    "only 7 league apps"
+   ],
+   [
+    "Stan Cullis",
+    "only 0 league apps"
+   ],
+   [
+    "Ricardo Infante",
+    "no senior spell at the club"
+   ],
+   [
+    "Luke Freeman",
+    "only 1 league apps"
+   ],
+   [
+    "Dean Marney",
+    "only 3 league apps"
+   ],
+   [
+    "Glenn Roeder",
+    "only 6 league apps"
+   ],
+   [
+    "Lars Hirschfeld",
+    "only 2 league apps"
+   ],
+   [
+    "Colin Clarke",
+    "only 8 league apps"
+   ],
+   [
+    "Andy Marshall",
+    "only 5 league apps"
+   ],
+   [
+    "Felix Bastians",
+    "only 5 league apps"
+   ],
+   [
+    "Jonathan Gould",
+    "only 3 league apps"
+   ],
+   [
+    "Kelvin Jack",
+    "only 9 league apps"
+   ],
+   [
+    "Rhys Murphy",
+    "only 1 league apps"
+   ],
+   [
+    "Amari'i Bell",
+    "only 7 league apps"
+   ],
+   [
+    "Stanley Aborah",
+    "only 1 league apps"
+   ],
+   [
+    "Andy Hessenthaler",
+    "not a footballer with a Wikidata spell at the club"
+   ]
+  ],
+  "added": [
+   "Sam Vokes",
+   "Max Ehmer",
+   "Tom Flanagan",
+   "Olly Lee",
+   "Tom Eaves",
+   "Frank Nouble",
+   "Stephen Bywater",
+   "Neil Harris",
+   "Bobby Beale",
+   "Amine Linganzi",
+   "Josh Wright",
+   "Michael Harriman",
+   "Iwan Roberts",
+   "Jonathan Douglas",
+   "Jay McEveley",
+   "Adam Miller",
+   "Mark McCammon",
+   "Gavin Peacock",
+   "Rory Donnelly"
+  ]
+ },
+ "grimsby": {
+  "removed": [
+   [
+    "Dean Henderson",
+    "only 7 league apps"
+   ],
+   [
+    "Simon Francis",
+    "only 5 league apps"
+   ],
+   [
+    "Josh Magennis",
+    "only 2 league apps"
+   ],
+   [
+    "Neil Webb",
+    "only 4 league apps"
+   ],
+   [
+    "Dave Beasant",
+    "only 6 league apps"
+   ],
+   [
+    "Dave Mulligan",
+    "only 6 league apps"
+   ],
+   [
+    "Simeon Jackson",
+    "only 5 league apps"
+   ],
+   [
+    "Gary McSheffrey",
+    "only 6 league apps"
+   ],
+   [
+    "Paul Jewell",
+    "only 5 league apps"
+   ],
+   [
+    "Elliot Grandin",
+    "only 5 league apps"
+   ],
+   [
+    "Shaleum Logan",
+    "Wikidata label is wrong, real name Shay Logan"
+   ],
+   [
+    "Ritchie Jones",
+    "only 6 league apps"
+   ],
+   [
+    "Jason Batty",
+    "only 0 league apps"
+   ],
+   [
+    "Luiz Carlos Nascimento Júnior",
+    "Wikidata label is wrong, real name Luizão"
+   ],
+   [
+    "Conor Henderson",
+    "only 3 league apps"
+   ],
+   [
+    "Joseph Bache",
+    "Wikidata label is wrong, real name Joe Bache"
+   ],
+   [
+    "Easah Suliman",
+    "only 2 league apps"
+   ],
+   [
+    "Jake Kean",
+    "only 3 league apps"
+   ],
+   [
+    "Martin Pringle",
+    "only 2 league apps"
+   ],
+   [
+    "Tomi Ameobi",
+    "only 2 league apps"
+   ]
+  ],
+  "added": [
+   "Junior Mendes",
+   "Gavin Gunning",
+   "Jean-Louis Akpa Akpro",
+   "Scott Vernon",
+   "Conor Townsend",
+   "Liam Trotter",
+   "Jack Lester",
+   "Andy Todd",
+   "Chris Doig",
+   "Sebastian Ring",
+   "Rob Jones",
+   "Bradley Allen",
+   "Danny Andrew",
+   "John Ackroyd",
+   "Knut Anders Fostervold",
+   "Harry Betmead",
+   "Jude Soonsup-Bell",
+   "Mattie Pollock",
+   "Luke Summerfield",
+   "Alan Neilson"
+  ]
+ },
+ "harrogate": {
+  "removed": [
+   [
+    "David Harvey",
+    "only 0 league apps"
+   ],
+   [
+    "Byron Webster",
+    "only 9 league apps"
+   ],
+   [
+    "Lewie Coyle",
+    "only 2 league apps"
+   ],
+   [
+    "Mark Atkins",
+    "only 0 league apps"
+   ],
+   [
+    "Adi Yussuf",
+    "only 2 league apps"
+   ],
+   [
+    "Lee Gregory",
+    "only 9 league apps"
+   ],
+   [
+    "Sonny Bradley",
+    "only 6 league apps"
+   ],
+   [
+    "Ben Wilson",
+    "only 3 league apps"
+   ],
+   [
+    "Brad Abbott",
+    "only 7 league apps"
+   ],
+   [
+    "Jerry Yates",
+    "only 8 league apps"
+   ],
+   [
+    "Trevor Benjamin",
+    "only 5 league apps"
+   ],
+   [
+    "Neil Aspin",
+    "only 0 league apps"
+   ],
+   [
+    "Noel Whelan",
+    "only 0 league apps"
+   ],
+   [
+    "Nicky Featherstone",
+    "only 4 league apps"
+   ],
+   [
+    "Tom Allan",
+    "only 2 league apps"
+   ],
+   [
+    "Ben Muirhead",
+    "only 8 league apps"
+   ],
+   [
+    "Anthony Griffith",
+    "only 1 league apps"
+   ],
+   [
+    "Stuart Elliott",
+    "only 8 league apps"
+   ],
+   [
+    "Danny Johnson",
+    "only 2 league apps"
+   ],
+   [
+    "Ian Blackstone",
+    "only 0 league apps"
+   ],
+   [
+    "Adam Baker",
+    "only 5 league apps"
+   ],
+   [
+    "Chris Brass",
+    "only 9 league apps"
+   ],
+   [
+    "Paddy McLaughlin",
+    "only 4 league apps"
+   ],
+   [
+    "Richard Dawson",
+    "only 0 league apps"
+   ],
+   [
+    "Curtis Woodhouse",
+    "only 0 league apps"
+   ],
+   [
+    "Darren Dunning",
+    "only 0 league apps"
+   ],
+   [
+    "Luke Ashworth",
+    "only 9 league apps"
+   ],
+   [
+    "Mitch Hancox",
+    "only 5 league apps"
+   ],
+   [
+    "Paul Bottomley",
+    "only 0 league apps"
+   ]
+  ],
+  "added": [
+   "Warren Burrell",
+   "Peter Bore",
+   "Phil Barnes",
+   "James Belshaw",
+   "Ryan Fallowfield",
+   "David McGurk",
+   "Dylan Kerr",
+   "Josh Falkingham",
+   "Paul Thirlwell",
+   "Alex Meechan",
+   "Brendon Daniels",
+   "Liam Darville",
+   "Lloyd Kerry",
+   "Martin Foster",
+   "Clint Marcelle",
+   "Paul Brayson",
+   "Lee Ellington",
+   "Tom Platt",
+   "Steve Bowey",
+   "Tom Cahill",
+   "Craig James",
+   "Gareth Grant",
+   "Joe Colbeck",
+   "Jon Maloney",
+   "Kirk Jackson",
+   "Leigh Franks",
+   "Aaron Hardy",
+   "Luke Dean",
+   "Matt Bloomer"
+  ]
+ },
+ "mkdons": {
+  "removed": [
+   [
+    "Matthew Upson",
+    "only 3 league apps"
+   ],
+   [
+    "Andros Townsend",
+    "only 9 league apps"
+   ],
+   [
+    "Nigel Reo-Coker",
+    "only 0 league apps"
+   ],
+   [
+    "Jake Livermore",
+    "only 5 league apps"
+   ],
+   [
+    "James Tavernier",
+    "only 7 league apps"
+   ],
+   [
+    "John Hartson",
+    "no senior spell at the club"
+   ],
+   [
+    "Nigel Winterburn",
+    "no senior spell at the club"
+   ],
+   [
+    "Jimmy Bullard",
+    "only 2 league apps"
+   ],
+   [
+    "David Connolly",
+    "no senior spell at the club"
+   ],
+   [
+    "Lutz Pfannenstiel",
+    "no senior spell at the club"
+   ],
+   [
+    "Tommaso Berni",
+    "no senior spell at the club"
+   ],
+   [
+    "Sebastián romero",
+    "Wikidata label is wrong, real name Jordan Spence"
+   ],
+   [
+    "Jamie Mackie",
+    "only 3 league apps"
+   ],
+   [
+    "Kevin Long",
+    "only 2 league apps"
+   ],
+   [
+    "Clinton Morrison",
+    "only 6 league apps"
+   ],
+   [
+    "Adam Clayton",
+    "only 6 league apps"
+   ],
+   [
+    "Cristian Benavente",
+    "only 2 league apps"
+   ],
+   [
+    "Jay Emmanuel-Thomas",
+    "only 4 league apps"
+   ]
+  ],
+  "added": [
+   "Connor Wickham",
+   "Josh McEachran",
+   "Tom Carroll",
+   "Jordan Spence",
+   "Darren Potter",
+   "Josh Murphy",
+   "Sam Gallagher",
+   "Ben Reeves",
+   "Luke Chadwick",
+   "Kieran Agard",
+   "Jonny Hayes",
+   "Mark Beevers",
+   "Lloyd Dyer",
+   "Aaron Wilbraham",
+   "Shaun Cummings",
+   "Nicky Maynard",
+   "Tom Flanagan",
+   "Jay O'Shea"
+  ]
+ },
+ "newport": {
+  "removed": [
+   [
+    "Joe Ledley",
+    "only 4 league apps"
+   ],
+   [
+    "Abdoulaye Méïté",
+    "only 4 league apps"
+   ],
+   [
+    "Oli McBurnie",
+    "only 3 league apps"
+   ],
+   [
+    "Karl Darlow",
+    "only 8 league apps"
+   ],
+   [
+    "Darren Campbell",
+    "no football infobox (not a footballer)"
+   ],
+   [
+    "Trevor Ford",
+    "only 8 league apps"
+   ],
+   [
+    "Souleymane Coulibaly",
+    "only 6 league apps"
+   ],
+   [
+    "John Elsworthy",
+    "no senior spell at the club"
+   ],
+   [
+    "Simon Thomas",
+    "only 0 league apps"
+   ],
+   [
+    "Jake Gosling",
+    "only 6 league apps"
+   ],
+   [
+    "Keith Armstrong",
+    "only 4 league apps"
+   ],
+   [
+    "Paul Bodin",
+    "only 6 league apps"
+   ],
+   [
+    "Rhys Taylor",
+    "only 1 league apps"
+   ],
+   [
+    "Darcy Blake",
+    "only 8 league apps"
+   ],
+   [
+    "Josh Laurent",
+    "only 3 league apps"
+   ],
+   [
+    "Nathan Blake",
+    "only 5 league apps"
+   ],
+   [
+    "Andy Legg",
+    "only 3 league apps"
+   ],
+   [
+    "Elliot Parish",
+    "only 7 league apps"
+   ],
+   [
+    "Kyle Letheren",
+    "only 1 league apps"
+   ],
+   [
+    "Michael Smith",
+    "only 9 league apps"
+   ],
+   [
+    "Alex Gilbey",
+    "only 5 league apps"
+   ]
+  ],
+  "added": [
+   "Max Thompson",
+   "Scot Bennett",
+   "Paul Bradshaw",
+   "Tommy Tynan",
+   "Roger Freestone",
+   "Joe Pigott",
+   "Tom Naylor",
+   "Alex Rodman",
+   "Eddie Carr",
+   "Jefferson Louis",
+   "Alan Julian",
+   "Mark Aizlewood",
+   "Paul Rodgers",
+   "Steve Cooper",
+   "Sam Foley",
+   "Lenny Pidgeley",
+   "Nathaniel Jarvis",
+   "Steve Aizlewood",
+   "Andrew Hughes",
+   "Kyle Cameron",
+   "Ryan Charles"
+  ]
+ },
+ "nottscounty": {
+  "removed": [
+   [
+    "Sol Campbell",
+    "only 1 league apps"
+   ],
+   [
+    "Jermaine Pennant",
+    "only 0 league apps"
+   ],
+   [
+    "Dixie Dean",
+    "only 9 league apps"
+   ],
+   [
+    "Herbert Chapman",
+    "only 7 league apps"
+   ],
+   [
+    "Kim Grant",
+    "only 6 league apps"
+   ],
+   [
+    "Peter Reid",
+    "only 5 league apps"
+   ],
+   [
+    "Tom Ince",
+    "only 6 league apps"
+   ],
+   [
+    "Li Ke",
+    "Wikidata label is wrong, real name Nico Yennaris"
+   ],
+   [
+    "Andy Goram",
+    "only 1 league apps"
+   ],
+   [
+    "Rob Elliot",
+    "only 4 league apps"
+   ],
+   [
+    "Andy Gray",
+    "only 4 league apps"
+   ],
+   [
+    "Enda Stevens",
+    "only 2 league apps"
+   ],
+   [
+    "Colin Calderwood",
+    "only 5 league apps"
+   ],
+   [
+    "Leroy Lita",
+    "only 6 league apps"
+   ],
+   [
+    "MJ Williams",
+    "only 8 league apps"
+   ],
+   [
+    "Shaun Goater",
+    "only 1 league apps"
+   ],
+   [
+    "Kwesi Appiah",
+    "only 7 league apps"
+   ],
+   [
+    "Frank Farina",
+    "only 3 league apps"
+   ],
+   [
+    "Glenn Roeder",
+    "only 4 league apps"
+   ],
+   [
+    "Craig Lindfield",
+    "only 3 league apps"
+   ],
+   [
+    "Michael Emenalo",
+    "only 7 league apps"
+   ],
+   [
+    "John McClelland",
+    "only 6 league apps"
+   ],
+   [
+    "Kenny Burns",
+    "only 2 league apps"
+   ]
+  ],
+  "added": [
+   "Shola Ameobi",
+   "Scott Loach",
+   "Blair Adams",
+   "David Watson",
+   "Kieron Freeman",
+   "Marcus Haber",
+   "Rachid Harkouk",
+   "Paddy McCourt",
+   "Jake Jervis",
+   "Mark Draper",
+   "Hayden Mullins",
+   "Julian Jenner",
+   "Shaun Murphy",
+   "Jon Stead",
+   "Stanley Aborah",
+   "Graham Burke",
+   "Njogu Demba-Nyrén",
+   "Alan Judge",
+   "Don Masson",
+   "David Campbell",
+   "Andre Boucaud",
+   "Lee Hughes",
+   "Radojko Avramović"
+  ]
+ },
+ "oldham": {
+  "removed": [
+   [
+    "Sam Johnstone",
+    "only 0 league apps"
+   ],
+   [
+    "Keiren Westwood",
+    "only 0 league apps"
+   ],
+   [
+    "Bruce Grobbelaar",
+    "only 4 league apps"
+   ],
+   [
+    "Neil Etheridge",
+    "only 0 league apps"
+   ],
+   [
+    "Junior Agogo",
+    "only 2 league apps"
+   ],
+   [
+    "David Dunn",
+    "only 8 league apps"
+   ],
+   [
+    "David Carney",
+    "only 0 league apps"
+   ],
+   [
+    "Miki Roqué",
+    "only 4 league apps"
+   ],
+   [
+    "Ricardo Fuller",
+    "only 5 league apps"
+   ],
+   [
+    "Johnny Placide",
+    "Wikidata label is wrong, real name Johny Placide"
+   ],
+   [
+    "Albert Rusnák",
+    "only 3 league apps"
+   ],
+   [
+    "Rob Lee",
+    "only 0 league apps"
+   ],
+   [
+    "Paddy Kenny",
+    "only 3 league apps"
+   ],
+   [
+    "David Jones",
+    "only 6 league apps"
+   ],
+   [
+    "Bobby De Cordova-Reid",
+    "only 7 league apps"
+   ],
+   [
+    "Bobby Collins",
+    "only 7 league apps"
+   ],
+   [
+    "Kenny Cooper",
+    "only 7 league apps"
+   ],
+   [
+    "Richard Eckersley",
+    "only 4 league apps"
+   ],
+   [
+    "Paul Dickov",
+    "only 2 league apps"
+   ],
+   [
+    "Lewis Grabban",
+    "only 9 league apps"
+   ],
+   [
+    "Eddie Hopkinson",
+    "only 3 league apps"
+   ],
+   [
+    "Adam Legzdins",
+    "only 0 league apps"
+   ]
+  ],
+  "added": [
+   "Chris Eagles",
+   "Cameron Borthwick-Jackson",
+   "Johny Placide",
+   "Fitz Hall",
+   "Jimmy McIlroy",
+   "Youssouf M'Changama",
+   "Craig Davies",
+   "Adam Rooney",
+   "Ishmael Miller",
+   "George Elokobi",
+   "Neil Kilkenny",
+   "Bobby Johnstone",
+   "Anthony Gerrard",
+   "Carl Valentine",
+   "Daniel Lafferty",
+   "Dean Windass",
+   "Kieran Lee",
+   "Rhys Murphy",
+   "Neal Eardley",
+   "Sam Surridge",
+   "Aidy White",
+   "Pawel Abbott"
+  ]
+ },
+ "salford": {
+  "removed": [
+   [
+    "James Chester",
+    "only 0 league apps"
+   ],
+   [
+    "Frank Fielding",
+    "only 2 league apps"
+   ],
+   [
+    "Neil Redfearn",
+    "only 0 league apps"
+   ],
+   [
+    "Sadiq El Fitouri",
+    "only 1 league apps"
+   ],
+   [
+    "Gil Gomes",
+    "only 0 league apps"
+   ],
+   [
+    "Harry Brockbank",
+    "only 1 league apps"
+   ],
+   [
+    "Shaun Beeley",
+    "only 0 league apps"
+   ],
+   [
+    "Steve Brackenridge",
+    "only 0 league apps"
+   ],
+   [
+    "Karl Marginson",
+    "only 0 league apps"
+   ],
+   [
+    "Adam Docker",
+    "Wikidata label is wrong, real name Adam Karim"
+   ],
+   [
+    "Ben Thornley",
+    "only 0 league apps"
+   ],
+   [
+    "Chris Thompson",
+    "only 0 league apps"
+   ],
+   [
+    "Craig Dootson",
+    "only 0 league apps"
+   ],
+   [
+    "Mike Flynn",
+    "only 0 league apps"
+   ],
+   [
+    "Phil Bolland",
+    "only 0 league apps"
+   ],
+   [
+    "Alex Doyle",
+    "only 2 league apps"
+   ],
+   [
+    "Kyle Collins",
+    "not a footballer with a Wikidata spell at the club"
+   ],
+   [
+    "Bohan Dixon",
+    "only 0 league apps"
+   ],
+   [
+    "Matty Edwards",
+    "only 0 league apps"
+   ],
+   [
+    "Raphale Evans",
+    "only 0 league apps"
+   ],
+   [
+    "Scott Tynan",
+    "only 0 league apps"
+   ],
+   [
+    "Steven Hogg",
+    "only 0 league apps"
+   ],
+   [
+    "Sam Fielding",
+    "only 0 league apps"
+   ],
+   [
+    "Chris Howarth",
+    "only 0 league apps"
+   ]
+  ],
+  "added": [
+   "James Wilson",
+   "Gareth Seddon",
+   "Jack Redshaw",
+   "Joe Mwasile",
+   "Adam Karim",
+   "Simon Wiles"
+  ]
+ },
+ "shrewsbury": {
+  "removed": [
+   [
+    "Gylfi Sigurðsson",
+    "only 5 league apps"
+   ],
+   [
+    "Graham Potter",
+    "only 5 league apps"
+   ],
+   [
+    "Daniel James",
+    "only 0 league apps"
+   ],
+   [
+    "Jack Hendry",
+    "only 6 league apps"
+   ],
+   [
+    "Neville Southall",
+    "only 0 league apps"
+   ],
+   [
+    "Sylvan Ebanks-Blake",
+    "only 7 league apps"
+   ],
+   [
+    "James Tavernier",
+    "only 1 league apps"
+   ],
+   [
+    "James Meredith",
+    "only 3 league apps"
+   ],
+   [
+    "Ivor Allchurch",
+    "no senior spell at the club"
+   ],
+   [
+    "Conor McLaughlin",
+    "only 4 league apps"
+   ],
+   [
+    "Andre Gray",
+    "only 4 league apps"
+   ],
+   [
+    "Rob Edwards",
+    "only 4 league apps"
+   ],
+   [
+    "Michael Hector",
+    "only 8 league apps"
+   ],
+   [
+    "Andy Wilkinson",
+    "only 9 league apps"
+   ],
+   [
+    "Connor Randall",
+    "only 1 league apps"
+   ],
+   [
+    "Romaine Sawyers",
+    "only 7 league apps"
+   ],
+   [
+    "Carl Robinson",
+    "only 4 league apps"
+   ],
+   [
+    "Craig Davies",
+    "no senior spell at the club"
+   ],
+   [
+    "Matt Gilks",
+    "only 4 league apps"
+   ],
+   [
+    "Ebou Adams",
+    "only 5 league apps"
+   ],
+   [
+    "Elliot Grandin",
+    "only 0 league apps"
+   ],
+   [
+    "Jake Jervis",
+    "no senior spell at the club"
+   ],
+   [
+    "Graham Burke",
+    "only 3 league apps"
+   ]
+  ],
+  "added": [
+   "Jamie Cureton",
+   "Terry Dunfield",
+   "Bernard McNally",
+   "Arthur Rowley",
+   "Kris Bright",
+   "Asa Hartford",
+   "Greg Docherty",
+   "Sullay Kaikai",
+   "Omer Riza",
+   "Stephen McGinn",
+   "Tom Eaves",
+   "Gerry Daly",
+   "Max Mata",
+   "Ian Black",
+   "James Wesolowski",
+   "Steve Ogrizovic",
+   "Mickey Thomas",
+   "Luke Rodgers",
+   "David Artell",
+   "Adam Reach",
+   "Ryan Bowman",
+   "Marc Tierney",
+   "Nick Chadwick"
+  ]
+ },
+ "swindon": {
+  "removed": [
+   [
+    "Michael Carrick",
+    "only 6 league apps"
+   ],
+   [
+    "James Milner",
+    "only 6 league apps"
+   ],
+   [
+    "Osvaldo Ardiles",
+    "only 2 league apps"
+   ],
+   [
+    "Shay Given",
+    "only 5 league apps"
+   ],
+   [
+    "Paul Ince",
+    "only 3 league apps"
+   ],
+   [
+    "Herbert Chapman",
+    "only 3 league apps"
+   ],
+   [
+    "Eddie Howe",
+    "only 0 league apps"
+   ],
+   [
+    "Gus Poyet",
+    "only 0 league apps"
+   ],
+   [
+    "Neil Webb",
+    "only 6 league apps"
+   ],
+   [
+    "Brad Smith",
+    "only 7 league apps"
+   ],
+   [
+    "Jacob Murphy",
+    "only 6 league apps"
+   ],
+   [
+    "Phil Brown",
+    "no senior spell at the club"
+   ],
+   [
+    "Tim Flowers",
+    "only 7 league apps"
+   ],
+   [
+    "Henrik Ojamaa",
+    "only 9 league apps"
+   ],
+   [
+    "Daniel Ballard",
+    "Wikidata label is wrong, real name Dan Ballard"
+   ],
+   [
+    "Deon Burton",
+    "only 4 league apps"
+   ],
+   [
+    "Andy Lonergan",
+    "only 1 league apps"
+   ],
+   [
+    "Sam Ricketts",
+    "only 9 league apps"
+   ],
+   [
+    "Gabriel Zakuani",
+    "only 6 league apps"
+   ],
+   [
+    "Jimmy Murphy",
+    "only 4 league apps"
+   ]
+  ],
+  "added": [
+   "Elijah Adebayo",
+   "Sean Morrison",
+   "Danny Ward",
+   "Adam Rooney",
+   "Alan McDonald",
+   "Wes Foderingham",
+   "Neil Ruddock",
+   "Harry Toffolo",
+   "Jimmy Quinn",
+   "Fitzroy Simpson",
+   "David Thompson",
+   "Jake Jervis",
+   "Norman Uprichard",
+   "Oliver Risser",
+   "Yaser Kasim",
+   "Lawrence Vigouroux",
+   "Mark Walters",
+   "Jamie Cureton",
+   "Moses Ashikodi",
+   "Paul Allen"
+  ]
+ },
+ "tranmere": {
+  "removed": [
+   [
+    "Joe Hart",
+    "only 6 league apps"
+   ],
+   [
+    "Thomas Myhre",
+    "only 3 league apps"
+   ],
+   [
+    "Gunnar Nielsen",
+    "only 2 league apps"
+   ],
+   [
+    "Ian St John",
+    "only 9 league apps"
+   ],
+   [
+    "David Martin",
+    "only 3 league apps"
+   ],
+   [
+    "Ben Davies",
+    "only 3 league apps"
+   ],
+   [
+    "Phil Babb",
+    "only 4 league apps"
+   ],
+   [
+    "Iain Turner",
+    "only 1 league apps"
+   ],
+   [
+    "Laurie Hughes",
+    "no senior spell at the club"
+   ],
+   [
+    "Marvin Sordell",
+    "only 8 league apps"
+   ],
+   [
+    "Nathan Eccleston",
+    "only 1 league apps"
+   ],
+   [
+    "Scott Wootton",
+    "only 7 league apps"
+   ],
+   [
+    "Steve Wooddin",
+    "only 3 league apps"
+   ],
+   [
+    "Kristoffer Peterson",
+    "only 6 league apps"
+   ],
+   [
+    "Matty Kennedy",
+    "only 8 league apps"
+   ],
+   [
+    "George Moorhouse",
+    "only 2 league apps"
+   ],
+   [
+    "Ishmael Miller",
+    "only 2 league apps"
+   ],
+   [
+    "Shaleum Logan",
+    "Wikidata label is wrong, real name Shay Logan"
+   ],
+   [
+    "Adnan Ahmed",
+    "only 6 league apps"
+   ]
+  ],
+  "added": [
+   "Jay Spearing",
+   "James Vaughan",
+   "Shay Logan",
+   "Dariusz Kubicki",
+   "Doug Livingstone",
+   "Roy McFarland",
+   "Luke Daniels",
+   "Liam Palmer",
+   "Mamady Sidibé",
+   "Pat Nevin",
+   "Gary Taylor-Fletcher",
+   "Tony Warner",
+   "Steve Simonsen",
+   "Frank Worthington",
+   "Michael Ricketts",
+   "Alec Chamberlain",
+   "John Welsh",
+   "David Amoo",
+   "Paul Rachubka"
+  ]
+ },
+ "walsall": {
+  "removed": [
+   [
+    "Roberto Martínez",
+    "only 6 league apps"
+   ],
+   [
+    "Sam Johnstone",
+    "only 7 league apps"
+   ],
+   [
+    "Krystian Bielik",
+    "only 0 league apps"
+   ],
+   [
+    "John Ruddy",
+    "only 5 league apps"
+   ],
+   [
+    "Steve Staunton",
+    "only 7 league apps"
+   ],
+   [
+    "Paul McShane",
+    "only 4 league apps"
+   ],
+   [
+    "Matt Jarvis",
+    "only 9 league apps"
+   ],
+   [
+    "Mark Paston",
+    "only 9 league apps"
+   ],
+   [
+    "Gary O'Neil",
+    "only 7 league apps"
+   ],
+   [
+    "Chris Wilder",
+    "only 4 league apps"
+   ],
+   [
+    "Karl Darlow",
+    "only 9 league apps"
+   ],
+   [
+    "Deon Burton",
+    "only 3 league apps"
+   ],
+   [
+    "Craig Burley",
+    "only 5 league apps"
+   ],
+   [
+    "Matthew Pennington",
+    "only 5 league apps"
+   ],
+   [
+    "Gary Shaw",
+    "only 9 league apps"
+   ],
+   [
+    "Alassane N'Dour",
+    "only 9 league apps"
+   ]
+  ],
+  "added": [
+   "Mark Gillespie",
+   "Fitzroy Simpson",
+   "Danny Hay",
+   "Matty Fryatt",
+   "Mick Bates",
+   "Jason Demetriou",
+   "Phil Parkes",
+   "Didier Tholot",
+   "Michael Ricketts",
+   "José Júnior",
+   "Amadou Bakayoko",
+   "Febian Brandy",
+   "Doug Lishman",
+   "Ryan McGivern",
+   "Kevin MacDonald",
+   "Tony Grealish"
+  ]
+ },
+ "aberdeen": {
+  "removed": [
+   [
+    "Michael O'Neill",
+    "only 6 league apps"
+   ],
+   [
+    "Ryan McLaughlin",
+    "only 4 league apps"
+   ],
+   [
+    "Scott Bain",
+    "only 0 league apps"
+   ],
+   [
+    "Martin Compston",
+    "no senior spell at the club"
+   ],
+   [
+    "Hallur Hansson",
+    "only 1 league apps"
+   ],
+   [
+    "Nicky Weaver",
+    "only 2 league apps"
+   ],
+   [
+    "Andrew Driver",
+    "only 1 league apps"
+   ]
+  ],
+  "added": [
+   "Ryan Christie",
+   "James Wilson",
+   "Eoin Jess",
+   "Jason Brown",
+   "Nikola Vujadinović",
+   "Paul Hartley",
+   "Adam Rooney"
+  ]
+ },
+ "celtic": {
+  "removed": [
+   [
+    "Freddie Ljungberg",
+    "only 7 league apps"
+   ],
+   [
+    "Kolo Touré",
+    "only 9 league apps"
+   ],
+   [
+    "Giorgos Samaras",
+    "Wikidata label is wrong, real name Georgios Samaras"
+   ],
+   [
+    "Michael McGlinchey",
+    "only 1 league apps"
+   ],
+   [
+    "Ian Wright",
+    "only 8 league apps"
+   ],
+   [
+    "Yōsuke Ideguchi",
+    "only 3 league apps"
+   ],
+   [
+    "Diego Walter",
+    "Wikidata label is wrong, real name Diego Laxalt"
+   ],
+   [
+    "Mubarak Wakaso",
+    "only 5 league apps"
+   ],
+   [
+    "Jackson Irvine",
+    "only 1 league apps"
+   ]
+  ],
+  "added": [
+   "Georgios Samaras",
+   "Diego Laxalt",
+   "Cristian Gamboa",
+   "Zheng Zhi",
+   "Moussa Dembélé",
+   "Shaun Maloney",
+   "Emilio Izaguirre",
+   "Cha Du-ri",
+   "Thomas Gravesen"
+  ]
+ },
+ "dundee": {
+  "removed": [
+   [
+    "Fabrizio Ravanelli",
+    "only 5 league apps"
+   ],
+   [
+    "Jimmy Johnstone",
+    "only 3 league apps"
+   ],
+   [
+    "José Manuel Rey",
+    "no senior spell at the club"
+   ],
+   [
+    "Clayton Ince",
+    "only 0 league apps"
+   ],
+   [
+    "Craig Burley",
+    "only 2 league apps"
+   ],
+   [
+    "Theo Snelders",
+    "no senior spell at the club"
+   ],
+   [
+    "Christophe Berra",
+    "only 6 league apps"
+   ],
+   [
+    "Giorgos Efrem",
+    "Wikidata label is wrong, real name Georgios Efrem"
+   ],
+   [
+    "Njazi Kuqi",
+    "only 3 league apps"
+   ],
+   [
+    "Alan Kernaghan",
+    "only 0 league apps"
+   ],
+   [
+    "Kevin Ratcliffe",
+    "only 4 league apps"
+   ],
+   [
+    "Barry Smith",
+    "not a footballer with a Wikidata spell at the club"
+   ]
+  ],
+  "added": [
+   "Steven Caulker",
+   "Glen Kamara",
+   "Niall McGinn",
+   "Adrian Madaschi",
+   "Dave Halliday",
+   "Erich Schaedler",
+   "Carl Bertelsen",
+   "Bill Brown",
+   "Charlie Cooke",
+   "Alex Rae",
+   "Ivano Bonetti",
+   "Stephen McGinn"
+  ]
+ },
+ "dundeeutd": {
+  "removed": [
+   [
+    "Peter Bonetti",
+    "only 5 league apps"
+   ],
+   [
+    "Glen Kamara",
+    "no senior spell at the club"
+   ],
+   [
+    "Florent Sinama Pongolle",
+    "only 4 league apps"
+   ],
+   [
+    "Stuart Baxter",
+    "only 0 league apps"
+   ],
+   [
+    "Adam Taggart",
+    "only 7 league apps"
+   ],
+   [
+    "Michael McGovern",
+    "only 0 league apps"
+   ],
+   [
+    "Russell Latapy",
+    "only 7 league apps"
+   ],
+   [
+    "Theo Snelders",
+    "no senior spell at the club"
+   ],
+   [
+    "Curtis Good",
+    "only 4 league apps"
+   ],
+   [
+    "Riku Riski",
+    "only 3 league apps"
+   ],
+   [
+    "Lars Hirschfeld",
+    "only 2 league apps"
+   ],
+   [
+    "Charlie George",
+    "only 0 league apps"
+   ],
+   [
+    "Grégory Vignal",
+    "only 0 league apps"
+   ]
+  ],
+  "added": [
+   "Collin Samuel",
+   "Lauri Dalla Valle",
+   "Gary Mackay-Steven",
+   "Steven Pressley",
+   "Jason de Vos",
+   "Paul Sturrock",
+   "Stewart McKimmie",
+   "Barry Robson",
+   "Derek McInnes",
+   "David Goodwillie",
+   "Łukasz Załuska",
+   "Jim Bett",
+   "Tommy Coyne"
+  ]
+ },
+ "falkirk": {
+  "removed": [
+   [
+    "Chris Waddle",
+    "only 4 league apps"
+   ],
+   [
+    "George Burley",
+    "only 1 league apps"
+   ],
+   [
+    "Densill Theobald",
+    "only 0 league apps"
+   ],
+   [
+    "Alan Kernaghan",
+    "only 9 league apps"
+   ],
+   [
+    "Tommy Younger",
+    "only 6 league apps"
+   ],
+   [
+    "Tommy Coyne",
+    "only 8 league apps"
+   ],
+   [
+    "Josh Wagenaar",
+    "only 0 league apps"
+   ],
+   [
+    "Roman Wallner",
+    "only 2 league apps"
+   ],
+   [
+    "Robbie Neilson",
+    "only 3 league apps"
+   ],
+   [
+    "Frank McAvennie",
+    "only 3 league apps"
+   ],
+   [
+    "Joe Shaughnessy",
+    "only 9 league apps"
+   ],
+   [
+    "John Dempsey",
+    "no senior spell at the club"
+   ],
+   [
+    "Kjartan Finnbogason",
+    "only 7 league apps"
+   ],
+   [
+    "Danny McLennan",
+    "only 6 league apps"
+   ]
+  ],
+  "added": [
+   "Gerard Aafjes",
+   "Bobby Brown",
+   "Cammy Bell",
+   "Patrick Cregg",
+   "Jimmy Delaney",
+   "Colin Healy",
+   "Steve Lovell",
+   "Daniel McBreen",
+   "Syd Puddefoot",
+   "Jamie MacDonald",
+   "Tom Taiwo",
+   "Liam Craig",
+   "Alex Young",
+   "Davide Xausa"
+  ]
+ },
+ "hearts": {
+  "removed": [
+   [
+    "Raïs M'Bolhi",
+    "only 0 league apps"
+   ],
+   [
+    "Mauricio Pinilla",
+    "only 5 league apps"
+   ],
+   [
+    "Martin Petráš",
+    "only 5 league apps"
+   ],
+   [
+    "Arnaud Sutchuin",
+    "Wikidata label is wrong, real name Arnaud Djoum"
+   ],
+   [
+    "Juanma Delgado",
+    "Wikidata label is wrong, real name Juanma"
+   ],
+   [
+    "Peter Enckelman",
+    "only 1 league apps"
+   ],
+   [
+    "Gilles Rousset",
+    "132 apps, but less famous than the 50 chosen"
+   ]
+  ],
+  "added": [
+   "Oliver Bozanic",
+   "Kyle Lafferty",
+   "Steven Naismith",
+   "Robert Snodgrass",
+   "Arnaud Djoum",
+   "Juanma",
+   "Mehdi Taouil"
+  ]
+ },
+ "hibs": {
+  "removed": [
+   [
+    "Aiden McGeady",
+    "only 9 league apps"
+   ],
+   [
+    "Matt Busby",
+    "no senior spell at the club"
+   ],
+   [
+    "Jonathan Spector",
+    "only 1 league apps"
+   ],
+   [
+    "Ulises Cruz",
+    "Wikidata label is wrong, real name Ulises de la Cruz"
+   ],
+   [
+    "Kim Little",
+    "no senior spell at the club"
+   ],
+   [
+    "Henri Anier",
+    "only 3 league apps"
+   ],
+   [
+    "Jonatan Johansson",
+    "only 9 league apps"
+   ],
+   [
+    "Duncan Watmore",
+    "only 9 league apps"
+   ]
+  ],
+  "added": [
+   "David Marshall",
+   "Felix Passlack",
+   "Ulises de la Cruz",
+   "Steven Whittaker",
+   "Steven Tweed",
+   "David Gray",
+   "Darren Jackson",
+   "Clayton Donaldson"
+  ]
+ },
+ "kilmarnock": {
+  "removed": [
+   [
+    "Julien Faubert",
+    "only 9 league apps"
+   ],
+   [
+    "Packie Bonner",
+    "no senior spell at the club"
+   ],
+   [
+    "Vitālijs Maksimenko",
+    "only 8 league apps"
+   ],
+   [
+    "Giorgos Fotakis",
+    "Wikidata label is wrong, real name Georgios Fotakis"
+   ],
+   [
+    "Willy Aubameyang",
+    "only 6 league apps"
+   ],
+   [
+    "Reuben Gabriel",
+    "only 3 league apps"
+   ],
+   [
+    "David Moberg Karlsson",
+    "only 4 league apps"
+   ],
+   [
+    "Gary Shaw",
+    "only 2 league apps"
+   ],
+   [
+    "Lee McCulloch",
+    "only 1 league apps"
+   ],
+   [
+    "Alan McInally",
+    "only 8 league apps"
+   ],
+   [
+    "Kieran Agard",
+    "only 8 league apps"
+   ],
+   [
+    "Rabiu Ibrahim",
+    "Wikidata label is wrong, real name Ibrahim Rabiu"
+   ],
+   [
+    "Robert Prytz",
+    "only 3 league apps"
+   ]
+  ],
+  "added": [
+   "Kyle Lafferty",
+   "Ibrahim Rabiu",
+   "Harry Forrester",
+   "Conor Sammon",
+   "Kevin Kyle",
+   "Craig Samson",
+   "Lee Johnson",
+   "Tope Obadeyi",
+   "Craig Bryson",
+   "Cammy Bell",
+   "David Silva",
+   "Jim McLean",
+   "Antonio Calderón"
+  ]
+ },
+ "livingston": {
+  "removed": [
+   [
+    "Paul Lambert",
+    "only 7 league apps"
+   ],
+   [
+    "Guillermo Amor",
+    "only 3 league apps"
+   ],
+   [
+    "Esmaël Gonçalves",
+    "only 8 league apps"
+   ],
+   [
+    "Theodore Whitmore",
+    "only 3 league apps"
+   ],
+   [
+    "Sergio Berti",
+    "only 0 league apps"
+   ],
+   [
+    "Simone Del Nero",
+    "only 1 league apps"
+   ],
+   [
+    "Barry Douglas",
+    "no senior spell at the club"
+   ],
+   [
+    "Alan Kernaghan",
+    "only 4 league apps"
+   ],
+   [
+    "Hassan Kachloul",
+    "only 8 league apps"
+   ],
+   [
+    "Thomson Allan",
+    "only 2 league apps"
+   ],
+   [
+    "Pascal Nouma",
+    "only 2 league apps"
+   ],
+   [
+    "Grant McCann",
+    "only 4 league apps"
+   ],
+   [
+    "Ferenc Horváth",
+    "only 8 league apps"
+   ],
+   [
+    "Maurice Ross",
+    "only 8 league apps"
+   ],
+   [
+    "Marko Rajamäki",
+    "only 5 league apps"
+   ],
+   [
+    "Pasquale Rocco",
+    "only 0 league apps"
+   ],
+   [
+    "Colin Healy",
+    "only 9 league apps"
+   ],
+   [
+    "Ivan Konovalov",
+    "only 7 league apps"
+   ],
+   [
+    "Scott Cuthbert",
+    "only 4 league apps"
+   ],
+   [
+    "David Fernández Miramontes",
+    "Wikidata label is wrong, real name David Fernández"
+   ],
+   [
+    "Neil Barrett",
+    "only 9 league apps"
+   ]
+  ],
+  "added": [
+   "David Fernández",
+   "Javier Sánchez Broto",
+   "Gustave Bahoken",
+   "Craig Halkett",
+   "Murray Davidson",
+   "Daryl Smylie",
+   "Mark Fotheringham",
+   "Andrew McNeil",
+   "Tomáš Pešír",
+   "Kevin McCann",
+   "Rab Douglas",
+   "Sam Stanton",
+   "Robbie Winters",
+   "Paul Dalglish",
+   "James Penrice",
+   "Craig Sives",
+   "Mike Mampuya",
+   "Gary Miller",
+   "Emmanuel Dorado",
+   "Raffaele De Vita",
+   "Didier Santini"
+  ]
+ },
+ "motherwell": {
+  "removed": [
+   [
+    "Michael McGlinchey",
+    "only 8 league apps"
+   ],
+   [
+    "Alex McLeish",
+    "only 3 league apps"
+   ],
+   [
+    "Saïd Chiba",
+    "only 7 league apps"
+   ],
+   [
+    "Lewis Grabban",
+    "only 5 league apps"
+   ],
+   [
+    "Jim Bellamy",
+    "only 8 league apps"
+   ],
+   [
+    "Luke Daniels",
+    "only 2 league apps"
+   ]
+  ],
+  "added": [
+   "Shaun Hutchinson",
+   "Mark Caughey",
+   "Stephen Pearson",
+   "Robert Maaskant",
+   "Jamie Murphy",
+   "Mikko Kavén"
+  ]
+ },
+ "rangers": {
+  "removed": [
+   [
+    "Aaron Ramsey",
+    "only 7 league apps"
+   ],
+   [
+    "Philippe Senderos",
+    "only 3 league apps"
+   ],
+   [
+    "Alou Diarra",
+    "no senior spell at the club"
+   ],
+   [
+    "Sotiris Kyrgiakos",
+    "Wikidata label is wrong, real name Sotirios Kyrgiakos"
+   ],
+   [
+    "Andy King",
+    "only 2 league apps"
+   ],
+   [
+    "Phil Bardsley",
+    "only 5 league apps"
+   ],
+   [
+    "Gareth McAuley",
+    "only 7 league apps"
+   ],
+   [
+    "Sadiq Umar",
+    "Wikidata label is wrong, real name Umar Sadiq"
+   ],
+   [
+    "Jörg Albertz",
+    "not a footballer with a Wikidata spell at the club"
+   ],
+   [
+    "Barry Ferguson",
+    "288 apps, but less famous than the 50 chosen"
+   ],
+   [
+    "Richard Gough",
+    "318 apps, but less famous than the 50 chosen"
+   ]
+  ],
+  "added": [
+   "Jack Butland",
+   "Sotirios Kyrgiakos",
+   "Tugay Kerimoğlu",
+   "Madjid Bougherra",
+   "Claudio Reyna",
+   "Jon Flanagan",
+   "Alejandro Bedoya",
+   "Borna Barišić",
+   "Nikola Katić",
+   "Leon Balogun",
+   "Nathan Patterson"
+  ]
+ },
+ "stmirren": {
+  "removed": [
+   [
+    "Éric Djemba-Djemba",
+    "only 2 league apps"
+   ],
+   [
+    "Chris Birchall",
+    "only 9 league apps"
+   ],
+   [
+    "Stéphane Bahoken",
+    "only 5 league apps"
+   ],
+   [
+    "Sander Puri",
+    "only 3 league apps"
+   ],
+   [
+    "Viktor Genev",
+    "only 6 league apps"
+   ],
+   [
+    "Christopher Wreh",
+    "only 3 league apps"
+   ],
+   [
+    "Robert Millar",
+    "only 0 league apps"
+   ],
+   [
+    "Jim Stewart",
+    "only 9 league apps"
+   ],
+   [
+    "David Cornell",
+    "only 5 league apps"
+   ],
+   [
+    "Ian Ure",
+    "only 3 league apps"
+   ]
+  ],
+  "added": [
+   "Anton Ferdinand",
+   "Patrick Cregg",
+   "David Clarkson",
+   "Mihai Popescu",
+   "Junior Mendes",
+   "Gregg Wylde",
+   "Gary Teale",
+   "Alex Young",
+   "Frank McDougall",
+   "Jamie Langfield"
+  ]
+ },
+ "alaves": {
+  "removed": [
+   [
+    "Andoni Zubizarreta",
+    "only 0 league apps"
+   ],
+   [
+    "Adrián López Álvarez",
+    "Wikidata label is wrong, real name Adrián López"
+   ],
+   [
+    "Mário Jardel",
+    "no senior spell at the club"
+   ],
+   [
+    "Daniel Vivian",
+    "no senior spell at the club"
+   ],
+   [
+    "Aleksandr Mostovoi",
+    "only 1 league apps"
+   ],
+   [
+    "Aitor Karanka",
+    "no senior spell at the club"
+   ],
+   [
+    "Fernando Pacheco Flores",
+    "Wikidata label is wrong, real name Fernando Pacheco"
+   ],
+   [
+    "Ermedin Demirović",
+    "only 3 league apps"
+   ],
+   [
+    "Nicola Berti",
+    "only 8 league apps"
+   ],
+   [
+    "Alexis Ruano Delgado",
+    "Wikidata label is wrong, real name Alexis"
+   ],
+   [
+    "Raúl Tamudo",
+    "only 6 league apps"
+   ],
+   [
+    "José Ramón Alexanko",
+    "only 5 league apps"
+   ]
+  ],
+  "added": [
+   "Mubarak Wakaso",
+   "Carles Aleñá",
+   "Adrián López",
+   "Jonny Otto",
+   "Fernando Pacheco",
+   "Alexis",
+   "Joan Jordán",
+   "Lucas Boyé",
+   "Pape Thiaw",
+   "Ibai Gómez",
+   "Manuel Preciado",
+   "Gaizka Toquero"
+  ]
+ },
+ "athletic": {
+  "removed": [
+   [
+    "Rafael Moreno Aranzadi",
+    "Wikidata label is wrong, real name Pichichi"
+   ],
+   [
+    "Alejandro Remiro",
+    "Wikidata label is wrong, real name Álex Remiro"
+   ],
+   [
+    "Mikel Alonso",
+    "no senior spell at the club"
+   ],
+   [
+    "José Antonio Aguirre",
+    "only 0 league apps"
+   ],
+   [
+    "Xabier Azkargorta",
+    "only 0 league apps"
+   ],
+   [
+    "Imanol Agirretxe",
+    "no senior spell at the club"
+   ]
+  ],
+  "added": [
+   "Pichichi",
+   "Ibai Gómez",
+   "José Iraragorri",
+   "Pablo Orbaiz",
+   "José Ramón Alexanko",
+   "Beñat Etxebarria"
+  ]
+ },
+ "atletico": {
+  "removed": [
+   [
+    "Diogo Jota",
+    "only 0 league apps"
+   ],
+   [
+    "Thiago Motta",
+    "only 6 league apps"
+   ],
+   [
+    "Martín Demichelis",
+    "only 0 league apps"
+   ],
+   [
+    "Yassine Bounou",
+    "only 0 league apps"
+   ],
+   [
+    "Emre Belözoğlu",
+    "only 7 league apps"
+   ],
+   [
+    "Gabi",
+    "297 apps, but less famous than the 50 chosen"
+   ]
+  ],
+  "added": [
+   "Luis Aragonés",
+   "Juanfran",
+   "Demetrio Albertini",
+   "Lucas Torreira",
+   "Hugo Sánchez",
+   "Thomas Lemar"
+  ]
+ },
+ "barca": {
+  "removed": [
+   [
+    "Xavi Hernández",
+    "Wikidata label is wrong, real name Xavi"
+   ],
+   [
+    "Sergio Agüero",
+    "only 4 league apps"
+   ],
+   [
+    "Daniel Alves",
+    "Wikidata label is wrong, real name Dani Alves"
+   ],
+   [
+    "Mikel Arteta",
+    "no senior spell at the club"
+   ]
+  ],
+  "added": [
+   "Xavi",
+   "Dani Alves",
+   "Marc-André ter Stegen",
+   "Ferran Torres"
+  ]
+ },
+ "celta": {
+  "removed": [
+   [
+    "Carlos Vela",
+    "only 0 league apps"
+   ],
+   [
+    "Manuel Almunia",
+    "only 0 league apps"
+   ],
+   [
+    "Marcos Alonso Mendoza",
+    "Wikidata label is wrong, real name Marcos Alonso"
+   ],
+   [
+    "Zvonimir Boban",
+    "only 4 league apps"
+   ],
+   [
+    "Rodrigo",
+    "no senior spell at the club"
+   ],
+   [
+    "Marko Pantelić",
+    "only 0 league apps"
+   ],
+   [
+    "Fiodor Smolov",
+    "Wikidata label is wrong, real name Fyodor Smolov"
+   ],
+   [
+    "Valeri Karpin",
+    "Wikidata label is wrong, real name Valery Karpin"
+   ],
+   [
+    "Anto Drobnjak",
+    "no senior spell at the club"
+   ],
+   [
+    "Matías Vecino",
+    "only 6 league apps"
+   ],
+   [
+    "Jordi Cruyff",
+    "only 8 league apps"
+   ],
+   [
+    "Māris Verpakovskis",
+    "only 8 league apps"
+   ],
+   [
+    "Diego Alves",
+    "only 0 league apps"
+   ],
+   [
+    "Miguel Pérez Cuesta",
+    "Wikidata label is wrong, real name Michu"
+   ]
+  ],
+  "added": [
+   "Marcos Alonso",
+   "Fyodor Smolov",
+   "Valery Karpin",
+   "Michu",
+   "Augusto Fernández",
+   "Aleksandr Mostovoi",
+   "Maxi Gómez",
+   "Roger Guerreiro",
+   "Mario Suárez",
+   "Jonny Otto",
+   "Jørgen Strand Larsen",
+   "Saša Ilić",
+   "Lyuboslav Penev",
+   "Marcelo Díaz"
+  ]
+ },
+ "elche": {
+  "removed": [
+   [
+    "Vavá",
+    "no senior spell at the club"
+   ],
+   [
+    "Santiago Cañizares",
+    "only 7 league apps"
+   ],
+   [
+    "László Kubala",
+    "no senior spell at the club"
+   ],
+   [
+    "Juande Ramos",
+    "only 3 league apps"
+   ],
+   [
+    "Garry Mendes Rodrigues",
+    "Wikidata label is wrong, real name Garry Rodrigues"
+   ],
+   [
+    "Mario Gaspar Pérez",
+    "Wikidata label is wrong, real name Mario Gaspar"
+   ],
+   [
+    "Francis Uzoho",
+    "only 8 league apps"
+   ],
+   [
+    "Cristian Săpunaru",
+    "only 8 league apps"
+   ],
+   [
+    "César Rodríguez Álvarez",
+    "Wikidata label is wrong, real name César Rodríguez"
+   ],
+   [
+    "Manuel del Moral",
+    "Wikidata label is wrong, real name Manu del Moral"
+   ],
+   [
+    "Rubén Pérez del Mármol",
+    "Wikidata label is wrong, real name Rubén Pérez"
+   ],
+   [
+    "Ángel Luis Rodríguez Díaz",
+    "Wikidata label is wrong, real name Ángel Rodríguez"
+   ],
+   [
+    "Gaby Mudingayi",
+    "no senior spell at the club"
+   ]
+  ],
+  "added": [
+   "Garry Rodrigues",
+   "Pablo Piatti",
+   "Mario Gaspar",
+   "Johan Mojica",
+   "César Rodríguez",
+   "Manu del Moral",
+   "Rubén Pérez",
+   "Ezequiel Ponce",
+   "Ángel Rodríguez",
+   "Álex Fernández",
+   "Jorge Molina",
+   "José Luis Capón",
+   "Óscar Trejo"
+  ]
+ },
+ "espanyol": {
+  "removed": [
+   [
+    "Samuel Eto'o",
+    "only 0 league apps"
+   ],
+   [
+    "Dani Olmo",
+    "no senior spell at the club"
+   ],
+   [
+    "Marc Hagit Cucurella",
+    "no senior spell at the club"
+   ],
+   [
+    "Martín Demichelis",
+    "only 2 league apps"
+   ],
+   [
+    "Marc Bartra",
+    "no senior spell at the club"
+   ],
+   [
+    "Juanfran Torres",
+    "Wikidata label is wrong, real name Juanfran"
+   ],
+   [
+    "Akinori Nishizawa",
+    "only 6 league apps"
+   ],
+   [
+    "Alejandro Balde",
+    "no senior spell at the club"
+   ],
+   [
+    "Eric Bailly",
+    "only 5 league apps"
+   ],
+   [
+    "Isaac Cuenca",
+    "no senior spell at the club"
+   ],
+   [
+    "Martin Petrov",
+    "only 8 league apps"
+   ],
+   [
+    "Steve Finnan",
+    "only 4 league apps"
+   ]
+  ],
+  "added": [
+   "Juanfran",
+   "Mustapha Hadji",
+   "Dani Osvaldo",
+   "Marko Dmitrović",
+   "Zoltán Czibor",
+   "Sergio García",
+   "Juan Esnáider",
+   "Thomas N'Kono",
+   "Kalu Uche",
+   "Clemente Rodríguez",
+   "Felipe Caicedo",
+   "César Montes"
+  ]
+ },
+ "getafe": {
+  "removed": [
+   [
+    "Dani Carvajal",
+    "only 4 league apps"
+   ],
+   [
+    "Emiliano Martínez",
+    "only 5 league apps"
+   ],
+   [
+    "Marc Hagit Cucurella",
+    "Wikidata label is wrong, real name Marc Cucurella"
+   ],
+   [
+    "Daniel González Güiza",
+    "Wikidata label is wrong, real name Dani Güiza"
+   ],
+   [
+    "Vladimir Stojković",
+    "only 5 league apps"
+   ],
+   [
+    "Álvaro Pereira",
+    "only 6 league apps"
+   ],
+   [
+    "Gabriel Fernández Arena",
+    "Wikidata label is wrong, real name Gabi"
+   ],
+   [
+    "Kiko Casilla",
+    "only 0 league apps"
+   ],
+   [
+    "Rubén",
+    "Wikidata label is wrong, real name Rubén de la Red"
+   ],
+   [
+    "Pablo Hernández Domínguez",
+    "Wikidata label is wrong, real name Pablo Hernández"
+   ],
+   [
+    "Alexis Ruano Delgado",
+    "Wikidata label is wrong, real name Alexis"
+   ],
+   [
+    "Jefferson Montero",
+    "only 4 league apps"
+   ],
+   [
+    "Jaime Mata",
+    "not a footballer with a Wikidata spell at the club"
+   ]
+  ],
+  "added": [
+   "Marc Cucurella",
+   "Dani Güiza",
+   "Gabi",
+   "Rubén de la Red",
+   "Kenedy",
+   "Pablo Hernández",
+   "Cucho Hernández",
+   "Dani Pacheco",
+   "Juanmi",
+   "Alexis",
+   "Medhi Lacen",
+   "Sergio Escudero",
+   "Stefan Mitrović"
+  ]
+ },
+ "girona": {
+  "removed": [
+   [
+    "Marc-André ter Stegen",
+    "only 2 league apps"
+   ],
+   [
+    "Pau Cubarsí",
+    "no senior spell at the club"
+   ],
+   [
+    "Dominik Livaković",
+    "only 0 league apps"
+   ],
+   [
+    "Angeliño",
+    "only 0 league apps"
+   ],
+   [
+    "Andreu Fontàs",
+    "only 1 league apps"
+   ],
+   [
+    "Arijanet Muric",
+    "only 2 league apps"
+   ],
+   [
+    "Paik Seung-ho",
+    "only 3 league apps"
+   ],
+   [
+    "Savinho",
+    "Wikidata label is wrong, real name Sávio"
+   ],
+   [
+    "Reinier",
+    "Wikidata label is wrong, real name Reinier Jesus"
+   ],
+   [
+    "Pablo Marí",
+    "only 8 league apps"
+   ],
+   [
+    "David López Silva",
+    "Wikidata label is wrong, real name David López"
+   ],
+   [
+    "Hiroshi Ibusuki",
+    "only 6 league apps"
+   ]
+  ],
+  "added": [
+   "Johan Mojica",
+   "Sávio",
+   "Reinier Jesus",
+   "David López",
+   "Rubén Sobrino",
+   "Gerard Gumbau",
+   "Keko",
+   "Samuele Longo",
+   "Àlex Moreno",
+   "Delfí Geli",
+   "Coro",
+   "Asier Riesgo"
+  ]
+ },
+ "levante": {
+  "removed": [
+   [
+    "Theofanis Gekas",
+    "only 4 league apps"
+   ],
+   [
+    "Giampaolo Pazzini",
+    "only 9 league apps"
+   ],
+   [
+    "Dragiša Binić",
+    "only 7 league apps"
+   ],
+   [
+    "José Enrique",
+    "not a footballer with a Wikidata spell at the club"
+   ],
+   [
+    "Mitchell Langerak",
+    "only 0 league apps"
+   ],
+   [
+    "Quique Setién",
+    "only 3 league apps"
+   ],
+   [
+    "Armando Sadiku",
+    "only 6 league apps"
+   ],
+   [
+    "Shota Arveladze",
+    "only 4 league apps"
+   ],
+   [
+    "Sergio García de la Fuente",
+    "Wikidata label is wrong, real name Sergio García"
+   ],
+   [
+    "Alejandro Remiro",
+    "Wikidata label is wrong, real name Álex Remiro"
+   ],
+   [
+    "Fahad Al-Muwallad",
+    "only 2 league apps"
+   ],
+   [
+    "Jesús Fernández Collado",
+    "Wikidata label is wrong, real name Jesús Fernández"
+   ],
+   [
+    "Dariusz Dudka",
+    "only 3 league apps"
+   ],
+   [
+    "Enes Ünal",
+    "only 7 league apps"
+   ]
+  ],
+  "added": [
+   "Sergio García",
+   "Aïssa Mandi",
+   "Duda",
+   "Joan Verdú",
+   "Sergio González",
+   "Abdelkader Ghezzal",
+   "Coke",
+   "Asier del Horno",
+   "Carl Medjani",
+   "Olivier Kapo",
+   "Peguy Luyindula",
+   "Faas Wilkes",
+   "Rubén Martínez",
+   "Diego Mariño"
+  ]
+ },
+ "mallorca": {
+  "removed": [
+   [
+    "Daniel González Güiza",
+    "Wikidata label is wrong, real name Dani Güiza"
+   ],
+   [
+    "Alberto Moreno",
+    "only 5 league apps"
+   ],
+   [
+    "Felipe Melo",
+    "only 7 league apps"
+   ],
+   [
+    "Ki Sung-yueng",
+    "only 1 league apps"
+   ],
+   [
+    "Ludwig Augustinsson",
+    "only 4 league apps"
+   ],
+   [
+    "Andreu Fontàs",
+    "only 9 league apps"
+   ],
+   [
+    "Juan Arango",
+    "183 apps, but less famous than the 50 chosen"
+   ]
+  ],
+  "added": [
    "Takuma Asano",
-   "Alexander Hleb",
-   "Nico González",
-   "William Kvist",
-   "Markus Babbel",
-   "Slobodan Dubajić",
-   "Horst Köppel",
+   "Dani Güiza",
+   "Cucho Hernández",
+   "Mario Suárez",
+   "Finidi George",
+   "Germán Lux",
+   "Lauren"
+  ]
+ },
+ "osasuna": {
+  "removed": [
+   [
+    "Nico Williams",
+    "no senior spell at the club"
+   ],
+   [
+    "Javi Martínez",
+    "no senior spell at the club"
+   ],
+   [
+    "Juanfran Torres",
+    "Wikidata label is wrong, real name Juanfran"
+   ],
+   [
+    "Hugo Viana",
+    "only 9 league apps"
+   ],
+   [
+    "Adrián López Álvarez",
+    "Wikidata label is wrong, real name Adrián López"
+   ],
+   [
+    "Anthony Annan",
+    "only 6 league apps"
+   ],
+   [
+    "Pablo Gabriel García",
+    "Wikidata label is wrong, real name Pablo García"
+   ],
+   [
+    "Julio César Pinheiro",
+    "only 0 league apps"
+   ],
+   [
+    "Oihan Sancet",
+    "no senior spell at the club"
+   ],
+   [
+    "Rubén Iván Martínez",
+    "Wikidata label is wrong, real name Rubén Martínez"
+   ],
+   [
+    "José Ángel Valdés",
+    "Wikidata label is wrong, real name Cote"
+   ],
+   [
+    "Javier García Portillo",
+    "Wikidata label is wrong, real name Javier Portillo"
+   ]
+  ],
+  "added": [
+   "Juanfran",
+   "Adrián López",
+   "Johan Mojica",
+   "Pablo García",
+   "Rubén Martínez",
+   "Cote",
+   "Javier Portillo",
+   "Sammy Lee",
+   "Sisi",
+   "Ricardo",
+   "Xavier Margairaz",
+   "Kike García"
+  ]
+ },
+ "rayo": {
+  "removed": [
+   [
+    "James Rodríguez",
+    "only 6 league apps"
+   ],
+   [
+    "Saúl Ñíguez",
+    "Wikidata label is wrong, real name Saúl"
+   ],
+   [
+    "Diego López",
+    "only 2 league apps"
+   ],
+   [
+    "Juan Carlos Villamayor",
+    "only 0 league apps"
+   ],
+   [
+    "Lucas Pérez",
+    "only 6 league apps"
+   ],
+   [
+    "Christian Cueva",
+    "only 1 league apps"
+   ],
+   [
+    "Miguel Pérez Cuesta",
+    "Wikidata label is wrong, real name Michu"
+   ],
+   [
+    "Derek Boateng",
+    "only 0 league apps"
+   ],
+   [
+    "Pablo Hernández Domínguez",
+    "Wikidata label is wrong, real name Pablo Hernández"
+   ],
+   [
+    "Franco Di Santo",
+    "only 6 league apps"
+   ],
+   [
+    "Fran Mérida",
+    "no senior spell at the club"
+   ],
+   [
+    "Sebastián Fernández",
+    "only 9 league apps"
+   ],
+   [
+    "Roman Zozulya",
+    "only 0 league apps"
+   ],
+   [
+    "Raúl Bravo",
+    "only 6 league apps"
+   ],
+   [
+    "Isi Palazón",
+    "237 apps, but less famous than the 50 chosen"
+   ]
+  ],
+  "added": [
+   "Saúl",
+   "Michu",
+   "Pablo Hernández",
+   "Alejandro Domínguez",
+   "Joaquín Larrivey",
+   "Kasey Keller",
+   "Ismael Urzaiz",
+   "Coke",
+   "Leonardo Ulloa",
+   "Goyo Benito",
+   "Rubén Martínez",
+   "Laurie Cunningham",
+   "Stole Dimitrievski",
+   "Sergio Camello",
+   "Fran Beltrán"
+  ]
+ },
+ "betis": {
+  "removed": [
+   [
+    "Youssouf Sabaly",
+    "67 apps, but less famous than the 50 chosen"
+   ]
+  ],
+  "added": [
+   "Nery Pumpido"
+  ]
+ },
+ "realmadrid": {
+  "removed": [
+   [
+    "Samuel Eto'o",
+    "only 3 league apps"
+   ],
+   [
+    "Raúl",
+    "Wikidata label is wrong, real name Raúl González"
+   ],
+   [
+    "Marcelo Vieira",
+    "Wikidata label is wrong, real name Marcelo"
+   ],
+   [
+    "Míchel",
+    "404 apps, but less famous than the 50 chosen"
+   ],
+   [
+    "Emilio Butragueño",
+    "341 apps, but less famous than the 50 chosen"
+   ],
+   [
+    "Santillana",
+    "not a footballer with a Wikidata spell at the club"
+   ]
+  ],
+  "added": [
+   "Sergio Ramos",
+   "Raúl González",
+   "Marcelo",
+   "Raúl Albiol",
+   "David Alaba",
+   "Rafael van der Vaart"
+  ]
+ },
+ "oviedo": {
+  "removed": [],
+  "added": []
+ },
+ "realsociedad": {
+  "removed": [
+   [
+    "Unai Emery",
+    "only 5 league apps"
+   ],
+   [
+    "Andoni Zubizarreta",
+    "no senior spell at the club"
+   ],
+   [
+    "Sergio Canales Madrazo",
+    "Wikidata label is wrong, real name Sergio Canales"
+   ],
+   [
+    "Valeri Karpin",
+    "Wikidata label is wrong, real name Valery Karpin"
+   ],
+   [
+    "Mathew Ryan",
+    "only 3 league apps"
+   ],
+   [
+    "Eduardo Chillida",
+    "no football infobox (not a footballer)"
+   ],
+   [
+    "Joseba Etxeberria",
+    "only 7 league apps"
+   ]
+  ],
+  "added": [
+   "Sergio Canales",
+   "Valery Karpin",
+   "Kieran Tierney",
+   "John Aldridge",
+   "Álex Remiro",
+   "Luis Arconada",
+   "Umar Sadiq"
+  ]
+ },
+ "sevilla": {
+  "removed": [
+   [
+    "Daniel Alves",
+    "Wikidata label is wrong, real name Dani Alves"
+   ],
+   [
+    "Javier Hernández",
+    "only 9 league apps"
+   ],
+   [
+    "Bebeto",
+    "only 6 league apps"
+   ],
+   [
+    "Denis Cheryshev",
+    "only 4 league apps"
+   ],
+   [
+    "Ciro Immobile",
+    "only 8 league apps"
+   ],
+   [
+    "Hiroshi Kiyotake",
+    "only 4 league apps"
+   ],
+   [
+    "Anthony Martial",
+    "only 9 league apps"
+   ],
+   [
+    "Salvatore Sirigu",
+    "only 2 league apps"
+   ],
+   [
+    "Khalid Boulahrouz",
+    "only 6 league apps"
+   ],
+   [
+    "Saúl Ñíguez",
+    "Wikidata label is wrong, real name Saúl"
+   ],
+   [
+    "Morgan De Sanctis",
+    "only 8 league apps"
+   ]
+  ],
+  "added": [
+   "Sergio Ramos",
+   "Dani Alves",
+   "Saúl",
+   "Grzegorz Krychowiak",
+   "Aleix Vidal",
+   "Luis de la Fuente",
+   "Clément Lenglet",
+   "Carlos Bacca",
+   "Enzo Maresca",
+   "Nolito",
+   "Suso"
+  ]
+ },
+ "valencia": {
+  "removed": [
+   [
+    "Juan Mata Pata",
+    "not a footballer with a Wikidata spell at the club"
+   ],
+   [
+    "Isco",
+    "only 4 league apps"
+   ],
+   [
+    "Philippe Senderos",
+    "only 8 league apps"
+   ],
+   [
+    "José Luis Gayà",
+    "Wikidata label is wrong, real name José Gayà"
+   ],
+   [
+    "Marcelinho Carioca",
+    "only 5 league apps"
+   ]
+  ],
+  "added": [
+   "Juan Mata",
+   "José Gayà",
+   "Joaquín",
+   "Sergio Canales",
+   "Santiago Cañizares"
+  ]
+ },
+ "villarreal": {
+  "removed": [
+   [
+    "Antonio Valencia",
+    "only 2 league apps"
+   ],
+   [
+    "Martín Cáceres",
+    "only 0 league apps"
+   ],
+   [
+    "Roberto Ayala",
+    "no senior spell at the club"
+   ],
+   [
+    "Edmílson",
+    "only 6 league apps"
+   ],
+   [
+    "Salem Al-Dawsari",
+    "only 1 league apps"
+   ],
+   [
+    "Jozy Altidore",
+    "only 9 league apps"
+   ],
+   [
+    "Péter Gulácsi",
+    "only 9 league apps"
+   ],
+   [
+    "André-Frank Zambo Anguissa",
+    "Wikidata label is wrong, real name Frank Anguissa"
+   ]
+  ],
+  "added": [
+   "Carlos Bacca",
+   "Frank Anguissa",
+   "Nicolas Jackson",
+   "Georges Mikautadze",
+   "Giuseppe Rossi",
+   "Daniele Bonera",
+   "José Enrique",
+   "David Albelda"
+  ]
+ },
+ "atalanta": {
+  "removed": [
+   [
+    "Rui Patrício",
+    "only 3 league apps"
+   ],
+   [
+    "Simon Kjær",
+    "only 5 league apps"
+   ],
+   [
+    "Martin Škrtel",
+    "only 0 league apps"
+   ],
+   [
+    "Simone Zaza",
+    "only 3 league apps"
+   ],
+   [
+    "Vlada Avramov",
+    "only 1 league apps"
+   ],
+   [
+    "Amad Diallo",
+    "only 4 league apps"
+   ],
+   [
+    "Piermario Morosini",
+    "no senior spell at the club"
+   ],
+   [
+    "Alessandro Bastoni",
+    "only 7 league apps"
+   ],
+   [
+    "Evair Aparecido Paulino",
+    "Wikidata label is wrong, real name Evair"
+   ],
+   [
+    "Urby Emanuelson",
+    "only 9 league apps"
+   ]
+  ],
+  "added": [
+   "Evair",
+   "Josip Iličić",
+   "Joakim Mæhle",
+   "Rafael Tolói",
+   "Davide Zappacosta",
+   "Gabriel Paletta",
+   "Gianluca Scamacca",
+   "Marten de Roon",
+   "Etrit Berisha",
+   "Trevor Francis"
+  ]
+ },
+ "bologna": {
+  "removed": [
+   [
+    "Ciro Immobile",
+    "only 6 league apps"
+   ],
+   [
+    "Matteo Darmian",
+    "only 2 league apps"
+   ],
+   [
+    "Stephen Appiah",
+    "only 2 league apps"
+   ],
+   [
+    "Diego Walter",
+    "Wikidata label is wrong, real name Diego Laxalt"
+   ],
+   [
+    "Artem Dovbyk",
+    "only 4 league apps"
+   ],
+   [
+    "Juan Camilo Zúñiga",
+    "only 9 league apps"
+   ],
+   [
+    "Julio Ricardo Cruz",
+    "Wikidata label is wrong, real name Julio Cruz"
+   ]
+  ],
+  "added": [
+   "Diego Laxalt",
+   "Julio Cruz",
+   "Ádám Nagy",
+   "Manolo Gabbiadini",
+   "Arthur Theate",
+   "Łukasz Skorupski",
+   "György Garics"
+  ]
+ },
+ "cagliari": {
+  "removed": [
+   [
+    "Andrea Belotti",
+    "only 8 league apps"
+   ],
+   [
+    "Gregory van der Wiel",
+    "only 5 league apps"
+   ],
+   [
+    "Kwadwo Asamoah",
+    "only 9 league apps"
+   ],
+   [
+    "Antonio Adán",
+    "only 2 league apps"
+   ],
+   [
+    "Matías Vecino",
+    "only 9 league apps"
+   ],
+   [
+    "Yukinari Sugawara",
+    "only 6 league apps"
+   ],
+   [
+    "Harry Winks",
+    "only 8 league apps"
+   ],
+   [
+    "Walter Mazzarri",
+    "only 4 league apps"
+   ],
+   [
+    "Alberto Paloschi",
+    "only 7 league apps"
+   ],
+   [
+    "Juan Pablo Carrizo",
+    "no senior spell at the club"
+   ]
+  ],
+  "added": [
+   "Giovanni Simeone",
+   "Daniele Rugani",
+   "Robin Olsen",
+   "Jakub Jankto",
+   "Leandro Castán",
+   "Angelo Domenghini",
+   "Alfred Duncan",
+   "Raoul Bellanova",
+   "Marco Andreolli",
+   "Joaquín Larrivey"
+  ]
+ },
+ "como": {
+  "removed": [
+   [
+    "Raphaël Varane",
+    "only 0 league apps"
+   ],
+   [
+    "Paolo Rossi",
+    "only 6 league apps"
+   ],
+   [
+    "Dele Alli",
+    "only 1 league apps"
+   ],
+   [
+    "Moise Kean",
+    "only 3 league apps"
+   ],
+   [
+    "Robert Sánchez",
+    "only 3 league apps"
+   ],
+   [
+    "Carlo Cudicini",
+    "only 6 league apps"
+   ],
+   [
+    "Roberto De Zerbi",
+    "only 6 league apps"
+   ],
+   [
+    "Marek Čech",
+    "only 4 league apps"
+   ],
+   [
+    "Daniel Fonseca",
+    "only 2 league apps"
+   ],
+   [
+    "Claudio Borghi",
+    "only 7 league apps"
+   ],
+   [
+    "Adolfo Baloncieri",
+    "only 3 league apps"
+   ],
+   [
+    "Daniele Padelli",
+    "only 0 league apps"
+   ],
+   [
+    "Annibale Frossi",
+    "only 5 league apps"
+   ],
+   [
+    "Osvaldo Fattori",
+    "no senior spell at the club"
+   ]
+  ],
+  "added": [
+   "Alfred Gomis",
+   "Jacobo Ramón",
+   "Massimo Taibi",
+   "Luca Fusi",
+   "Emilio Caprile",
+   "Andrea Fortunato",
+   "Stephen Makinwa",
+   "Giovanni Viola",
+   "Álex Valle",
+   "Stefano Colantuono",
+   "Luigi Cevenini",
+   "Benito Carbone",
+   "Stefano Borgonovo",
+   "Fabiano Santacroce"
+  ]
+ },
+ "cremonese": {
+  "removed": [
+   [
+    "Aristide Guarneri",
+    "only 8 league apps"
+   ],
+   [
+    "Giacomo Losi",
+    "no senior spell at the club"
+   ],
+   [
+    "Pietro Pasinati",
+    "Wikidata label is wrong, real name Piero Pasinati"
+   ],
+   [
+    "Samuele Longo",
+    "only 4 league apps"
+   ],
+   [
+    "Ionuț Radu",
+    "only 9 league apps"
+   ],
+   [
+    "Christian Riganò",
+    "only 7 league apps"
+   ],
+   [
+    "Graziano Bini",
+    "no senior spell at the club"
+   ],
+   [
+    "Domenico Morfeo",
+    "only 4 league apps"
+   ]
+  ],
+  "added": [
+   "Johan Vásquez",
+   "Samir Ujkani",
+   "Santiago Ascacíbar",
+   "Pasquale Vivolo",
+   "Innocenzo Donina",
+   "Massimo Coda",
+   "Francesco Colonnese",
+   "Vasile Mogoș"
+  ]
+ },
+ "fiorentina": {
+  "removed": [
+   [
+    "Marko Marin",
+    "only 0 league apps"
+   ],
+   [
+    "Haris Seferovic",
+    "only 8 league apps"
+   ],
+   [
+    "Salvatore Sirigu",
+    "only 1 league apps"
+   ],
+   [
+    "Anderson",
+    "only 7 league apps"
+   ],
+   [
+    "Yerry Mina",
+    "only 4 league apps"
+   ],
+   [
+    "Ante Rebić",
+    "only 8 league apps"
+   ],
+   [
+    "Marcos Alonso Mendoza",
+    "Wikidata label is wrong, real name Marcos Alonso"
+   ]
+  ],
+  "added": [
+   "Jakub Błaszczykowski",
+   "Marcos Alonso",
+   "Andrea Belotti",
+   "Luis Muriel",
+   "Sofyan Amrabat",
+   "Valon Behrami",
+   "Francesco Toldo"
+  ]
+ },
+ "genoa": {
+  "removed": [
+   [
+    "Mario Balotelli",
+    "only 6 league apps"
+   ],
+   [
+    "Leonardo Bonucci",
+    "only 0 league apps"
+   ],
+   [
+    "Kevin-Prince Boateng",
+    "only 0 league apps"
+   ],
+   [
+    "Mbaye Niang",
+    "Wikidata label is wrong, real name M'Baye Niang"
+   ],
+   [
+    "Riccardo Calafiori",
+    "only 3 league apps"
+   ],
+   [
+    "Antonio Nocerino",
+    "only 5 league apps"
+   ],
+   [
+    "Federico Marchetti",
+    "only 8 league apps"
+   ],
+   [
+    "Diego Walter",
+    "Wikidata label is wrong, real name Diego Laxalt"
+   ],
+   [
+    "Francesco Acerbi",
+    "only 0 league apps"
+   ]
+  ],
+  "added": [
+   "M'Baye Niang",
+   "Domenico Criscito",
+   "Giovanni Simeone",
+   "Diego Laxalt",
+   "Davide Zappacosta",
+   "Lucas Ocampos",
+   "Nadiem Amiri",
+   "Bruno Conti",
+   "Gianluca Scamacca"
+  ]
+ },
+ "verona": {
+  "removed": [
+   [
+    "Rafael Márquez El piojo",
+    "not a footballer with a Wikidata spell at the club"
+   ],
+   [
+    "Antonio Cassano",
+    "only 0 league apps"
+   ],
+   [
+    "Francesco Toldo",
+    "only 0 league apps"
+   ],
+   [
+    "Enzo Maresca",
+    "only 8 league apps"
+   ],
+   [
+    "Marco Di Vaio",
+    "only 7 league apps"
+   ],
+   [
+    "Salvatore Bocchetti",
+    "only 5 league apps"
+   ],
+   [
+    "Rade Krunić",
+    "only 0 league apps"
+   ],
+   [
+    "Antonio Di Gennaro",
+    "182 apps, but less famous than the 50 chosen"
+   ]
+  ],
+  "added": [
+   "Rafael Márquez",
+   "Giovanni Simeone",
+   "Karol Świderski",
+   "Paolo Cannavaro",
+   "Dirceu",
+   "Lazaros Christodoulopoulos",
+   "Juan Iturbe",
+   "Andy Selva"
+  ]
+ },
+ "inter": {
+  "removed": [
+   [
+    "Leonardo Bonucci",
+    "only 1 league apps"
+   ],
+   [
+    "Robbie Keane",
+    "only 6 league apps"
+   ],
+   [
+    "John Stones",
+    "only 5 league apps"
+   ],
+   [
+    "Giacinto Facchetti",
+    "476 apps, but less famous than the 50 chosen"
+   ]
+  ],
+  "added": [
+   "João Cancelo",
+   "Sulley Muntari",
+   "Laurent Blanc",
+   "Maicon"
+  ]
+ },
+ "juve": {
+  "removed": [
+   [
+    "Daniel Alves",
+    "Wikidata label is wrong, real name Dani Alves"
+   ],
+   [
+    "Nicolas Anelka",
+    "only 2 league apps"
+   ],
+   [
+    "Nicklas Bendtner",
+    "only 9 league apps"
+   ],
+   [
+    "Ciro Immobile",
+    "only 3 league apps"
+   ],
+   [
+    "Benedikt Höwedes",
+    "only 3 league apps"
+   ]
+  ],
+  "added": [
+   "Dani Alves",
+   "João Cancelo",
+   "Kingsley Coman",
+   "Miralem Pjanić",
+   "Edgar Davids"
+  ]
+ },
+ "lazio": {
+  "removed": [
+   [
+    "Marco Materazzi",
+    "no senior spell at the club"
+   ],
+   [
+    "Hélder Postiga",
+    "only 5 league apps"
+   ],
+   [
+    "Louis Saha",
+    "only 6 league apps"
+   ],
+   [
+    "Thomas Hitzlsperger",
+    "only 6 league apps"
+   ],
+   [
+    "Giorgio Chinaglia",
+    "209 apps, but less famous than the 50 chosen"
+   ]
+  ],
+  "added": [
+   "Sérgio Conceição",
+   "Angelo Peruzzi",
+   "Paolo Di Canio",
+   "Matías Vecino",
+   "Federico Marchetti"
+  ]
+ },
+ "lecce": {
+  "removed": [
+   [
+    "Haris Seferovic",
+    "only 5 league apps"
+   ],
+   [
+    "Matteo Pessina",
+    "only 3 league apps"
+   ],
+   [
+    "Cristian Daniel Ledesma",
+    "Wikidata label is wrong, real name Cristian Ledesma"
+   ],
+   [
+    "Dimitris Papadopoulos",
+    "Wikidata label is wrong, real name Dimitrios Papadopoulos"
+   ],
+   [
+    "Digão",
+    "only 2 league apps"
+   ],
+   [
+    "Dušan Basta",
+    "only 7 league apps"
+   ],
+   [
+    "Ernesto Javier Chevantón",
+    "Wikidata label is wrong, real name Javier Chevantón"
+   ],
+   [
+    "Sergio Brio",
+    "only 1 league apps"
+   ]
+  ],
+  "added": [
+   "Patrick Dorgu",
+   "Cristian Ledesma",
+   "Riccardo Saponara",
+   "Dimitrios Papadopoulos",
+   "Nicola Sansone",
+   "Gabriel",
+   "Javier Chevantón",
+   "Pietro Paolo Virdis"
+  ]
+ },
+ "milan": {
+  "removed": [
+   [
+    "Pepe Reina",
+    "only 5 league apps"
+   ],
+   [
+    "Pierre-Emerick Aubameyang",
+    "only 0 league apps"
+   ],
+   [
+    "Patrick Vieira",
+    "only 2 league apps"
+   ],
+   [
+    "Jens Lehmann",
+    "only 5 league apps"
+   ],
+   [
+    "Gianni Rivera",
+    "501 apps, but less famous than the 50 chosen"
+   ]
+  ],
+  "added": [
+   "Alexandre Pato",
+   "Rafael Leão",
+   "Adrien Rabiot",
+   "Mark van Bommel",
+   "Adil Rami"
+  ]
+ },
+ "napoli": {
+  "removed": [
+   [
+    "Massimiliano Allegri",
+    "only 7 league apps"
+   ],
+   [
+    "Salvatore Sirigu",
+    "only 0 league apps"
+   ]
+  ],
+  "added": [
+   "Emanuele Giaccherini",
+   "Frank Anguissa"
+  ]
+ },
+ "parma": {
+  "removed": [
+   [
+    "Gigi Riva",
+    "no senior spell at the club"
+   ],
+   [
+    "Marco Amelia",
+    "only 0 league apps"
+   ],
+   [
+    "Cristian Rodríguez",
+    "only 5 league apps"
+   ],
+   [
+    "Fabio Borini",
+    "only 0 league apps"
+   ],
+   [
+    "Danilo Pereira",
+    "only 5 league apps"
+   ],
+   [
+    "Joshua Zirkzee",
+    "only 4 league apps"
+   ]
+  ],
+  "added": [
+   "Gabriel Paletta",
+   "Faustino Asprilla",
+   "Amauri",
+   "Cristian Ansaldi",
+   "Stefano Pioli",
+   "Zion Suzuki"
+  ]
+ },
+ "pisa": {
+  "removed": [
+   [
+    "Raúl Albiol",
+    "only 8 league apps"
+   ],
+   [
+    "Massimiliano Allegri",
+    "only 2 league apps"
+   ],
+   [
+    "Daniele Padelli",
+    "only 7 league apps"
+   ],
+   [
+    "Walter Schachner",
+    "only 0 league apps"
+   ],
+   [
+    "Leandro Greco",
+    "only 8 league apps"
+   ],
+   [
+    "Gilbert Agius",
+    "only 4 league apps"
+   ]
+  ],
+  "added": [
+   "Ádám Nagy",
+   "Samir Ujkani",
+   "Petar Golubović",
+   "Giuseppe Chiappella",
+   "Davide Moscardelli",
+   "Christian Puggioni"
+  ]
+ },
+ "roma": {
+  "removed": [
+   [
+    "Pep Guardiola",
+    "only 4 league apps"
+   ],
+   [
+    "Giorgio Chiellini",
+    "only 0 league apps"
+   ],
+   [
+    "Claudio Ranieri",
+    "only 6 league apps"
+   ],
+   [
+    "Thomas Vermaelen",
+    "only 9 league apps"
+   ],
+   [
+    "Adriano",
+    "only 5 league apps"
+   ],
+   [
+    "Renato Sanches",
+    "only 7 league apps"
+   ]
+  ],
+  "added": [
+   "Medhi Benatia",
+   "Radja Nainggolan",
+   "Gunnar Nordahl",
+   "Jérémy Ménez",
+   "Seydou Doumbia",
+   "Erik Lamela"
+  ]
+ },
+ "sassuolo": {
+  "removed": [
+   [
+    "Duje Ćaleta-Car",
+    "only 9 league apps"
+   ],
+   [
+    "Antonio Sanabria",
+    "only 2 league apps"
+   ],
+   [
+    "Marash Kumbulla",
+    "only 7 league apps"
+   ]
+  ],
+  "added": [
+   "Kaan Ayhan",
+   "Pedro Obiang",
+   "Jasmin Kurtić"
+  ]
+ },
+ "torino": {
+  "removed": [
+   [
+    "Hakan Şükür",
+    "only 5 league apps"
+   ],
+   [
+    "Christian Vieri",
+    "only 7 league apps"
+   ],
+   [
+    "Kwadwo Asamoah",
+    "no senior spell at the club"
+   ],
+   [
+    "Mbaye Niang",
+    "Wikidata label is wrong, real name M'Baye Niang"
+   ],
+   [
+    "Vlada Avramov",
+    "only 0 league apps"
+   ],
+   [
+    "Antonio Nocerino",
+    "only 5 league apps"
+   ],
+   [
+    "Federico Marchetti",
+    "only 1 league apps"
+   ],
+   [
+    "Júnior",
+    "Wikidata label is wrong, real name Léo Júnior"
+   ],
+   [
+    "Diego Walter",
+    "Wikidata label is wrong, real name Diego Laxalt"
+   ]
+  ],
+  "added": [
+   "M'Baye Niang",
+   "Aleksei Miranchuk",
+   "Léo Júnior",
+   "Giovanni Simeone",
+   "Diego Laxalt",
+   "Enzo Scifo",
+   "Amauri",
+   "Cristian Ansaldi",
+   "Valentino Mazzola"
+  ]
+ },
+ "udinese": {
+  "removed": [
+   [
+    "David Alaba",
+    "only 3 league apps"
+   ],
+   [
+    "Antonio Candreva",
+    "only 3 league apps"
+   ],
+   [
+    "Piermario Morosini",
+    "only 5 league apps"
+   ],
+   [
+    "Albert Riera",
+    "only 0 league apps"
+   ],
+   [
+    "Alex Meret",
+    "only 0 league apps"
+   ],
+   [
+    "Jeison Murillo",
+    "only 0 league apps"
+   ],
+   [
+    "Sebastian Prödl",
+    "only 0 league apps"
+   ],
+   [
+    "Alfredo Foni",
+    "only 0 league apps"
+   ]
+  ],
+  "added": [
+   "Samir Handanović",
+   "Silvan Widmer",
+   "Fulvio Collovati",
+   "Francesco Graziani",
+   "Daniel Bertoni",
+   "Tomáš Sivok",
+   "Christian Kabasele",
+   "Zdravko Kuzmanović"
+  ]
+ },
+ "augsburg": {
+  "removed": [
+   [
+    "Thomas Tuchel",
+    "no senior spell at the club"
+   ],
+   [
+    "Julian Nagelsmann",
+    "no senior spell at the club"
+   ],
+   [
+    "Baba Rahman",
+    "Wikidata label is wrong, real name Abdul Rahman Baba"
+   ],
+   [
+    "Piotr Trochowski",
+    "only 6 league apps"
+   ],
+   [
+    "Ernst Wilimowski",
+    "no senior spell at the club"
+   ],
+   [
+    "Armin Veh",
+    "only 7 league apps"
+   ],
+   [
+    "Giovanni Sio",
+    "only 6 league apps"
+   ]
+  ],
+  "added": [
+   "Alex Manninger",
+   "Abdul Rahman Baba",
+   "Jens Hegeler",
+   "Aristide Bancé",
+   "Hong Jeong-ho",
+   "Arne Maier",
+   "Alexander Esswein"
+  ]
+ },
+ "leverkusen": {
+  "removed": [
+   [
+    "Landon Donovan",
+    "only 7 league apps"
+   ],
+   [
+    "Vedran Ćorluka",
+    "only 7 league apps"
+   ],
+   [
+    "Arkadiusz Milik",
+    "only 6 league apps"
+   ],
+   [
+    "Domagoj Vida",
+    "only 1 league apps"
+   ],
+   [
+    "Aggelos Charisteas",
+    "Wikidata label is wrong, real name Angelos Charisteas"
+   ],
+   [
+    "Andrés Guardado",
+    "only 4 league apps"
+   ],
+   [
+    "Yahiro Kazama",
+    "no senior spell at the club"
+   ]
+  ],
+  "added": [
+   "Angelos Charisteas",
+   "Simon Rolfes",
+   "Ramon Menezes",
+   "Tranquillo Barnetta",
+   "Admir Mehmedi",
+   "Jeremie Frimpong",
+   "René Adler"
+  ]
+ },
+ "bayern": {
+  "removed": [
+   [
+    "Pepe Reina",
+    "only 3 league apps"
+   ],
+   [
+    "Emre Can",
+    "only 4 league apps"
+   ],
+   [
+    "Takashi Usami",
+    "only 3 league apps"
+   ],
+   [
+    "Landon Donovan",
+    "only 6 league apps"
+   ],
+   [
+    "Daley Blind",
+    "only 4 league apps"
+   ],
+   [
+    "Sepp Maier",
+    "537 apps, but less famous than the 50 chosen"
+   ]
+  ],
+  "added": [
+   "Michael Olise",
+   "Hansi Flick",
+   "Martín Demichelis",
+   "Eric Dier",
+   "Matthijs de Ligt",
+   "Serge Gnabry"
+  ]
+ },
+ "dortmund": {
+  "removed": [
+   [
+    "Alexander Isak",
+    "only 5 league apps"
+   ],
+   [
+    "Mikel Merino",
+    "only 8 league apps"
+   ],
+   [
+    "Michael Zorc",
+    "not a footballer with a Wikidata spell at the club"
+   ]
+  ],
+  "added": [
+   "Jakub Błaszczykowski",
+   "Sebastian Kehl",
+   "Christoph Metzelder"
+  ]
+ },
+ "gladbach": {
+  "removed": [
+   [
+    "Yuki Otsu",
+    "only 3 league apps"
+   ],
+   [
+    "Oliver Bierhoff",
+    "only 8 league apps"
+   ],
+   [
+    "Tomislav Marić",
+    "only 7 league apps"
+   ],
+   [
+    "Igor Belanov",
+    "no football infobox (not a footballer)"
+   ],
+   [
+    "Giovanni Reyna",
+    "no football infobox (not a footballer)"
+   ],
+   [
+    "Andriy Voronin",
+    "only 9 league apps"
+   ],
+   [
+    "Mathew Leckie",
+    "only 9 league apps"
+   ],
+   [
+    "Udo Lattek",
+    "no senior spell at the club"
+   ],
+   [
+    "Giovane Élber",
+    "only 4 league apps"
+   ]
+  ],
+  "added": [
+   "Tomáš Galásek",
+   "Toni Polster",
+   "Eugen Polanski",
+   "Sebastian Deisler",
+   "Max Kruse",
+   "Patrik Andersson",
+   "Florian Neuhaus",
+   "Manu Koné",
+   "Václav Svěrkoš"
+  ]
+ },
+ "frankfurt": {
+  "removed": [
+   [
+    "Jürgen Klopp",
+    "no senior spell at the club"
+   ],
+   [
+    "Donny van de Beek",
+    "only 8 league apps"
+   ],
+   [
+    "Timo Hildebrand",
+    "only 3 league apps"
+   ],
+   [
+    "Sotiris Kyrgiakos",
+    "Wikidata label is wrong, real name Sotirios Kyrgiakos"
+   ]
+  ],
+  "added": [
+   "Sotirios Kyrgiakos",
+   "Willian Pacho",
+   "Jetro Willems",
+   "Włodzimierz Smolarek"
+  ]
+ },
+ "freiburg": {
+  "removed": [
+   [
+    "Václav Pilař",
+    "only 6 league apps"
+   ],
+   [
+    "Hikaru Naomoto",
+    "no senior spell at the club"
+   ],
+   [
+    "Andreas Hinkel",
+    "only 7 league apps"
+   ],
+   [
+    "Bartosz Kapustka",
+    "only 7 league apps"
+   ],
+   [
+    "Zack Steffen",
+    "no senior spell at the club"
+   ],
+   [
+    "Mohammadou Idrissou",
+    "Wikidata label is wrong, real name Mohamadou Idrissou"
+   ]
+  ],
+  "added": [
+   "Mohamadou Idrissou",
+   "Daniel Schwaab",
+   "Sascha Riether",
+   "Oliver Sorg",
+   "Christian Streich",
+   "Julian Schuster"
+  ]
+ },
+ "hamburg": {
+  "removed": [
+   [
+    "Thiago Neves",
+    "only 6 league apps"
+   ],
+   [
+    "Alen Halilović",
+    "only 6 league apps"
+   ],
+   [
+    "Horst Hrubesch",
+    "159 apps, but less famous than the 50 chosen"
+   ]
+  ],
+  "added": [
+   "Heiko Westermann",
+   "Juan Pablo Sorín",
+   "Besart Berisha"
+  ]
+ },
+ "heidenheim": {
+  "removed": [
+   [
+    "David Atanga",
+    "only 4 league apps"
+   ],
+   [
+    "Manuel Fischer",
+    "only 6 league apps"
+   ],
+   [
+    "Martin Rasner",
+    "only 7 league apps"
+   ],
+   [
+    "Vitus Eicher",
+    "only 6 league apps"
+   ],
+   [
+    "Christoph John",
+    "only 0 league apps"
+   ],
+   [
+    "Sandro Kaiser",
+    "only 0 league apps"
+   ],
+   [
+    "Sebastian Heidinger",
+    "only 4 league apps"
+   ],
+   [
+    "Felix Schröter",
+    "only 3 league apps"
+   ]
+  ],
+  "added": [
+   "Florian Pick",
+   "Richard Weil",
+   "Ünal Demirkıran",
+   "Dennis Malura",
+   "Timo Beermann",
+   "Tobias Schilk",
+   "Mathias Wittek",
+   "Philipp Riese"
+  ]
+ },
+ "hoffenheim": {
+  "removed": [
+   [
+    "Mana Iwabuchi",
+    "no senior spell at the club"
+   ],
+   [
+    "Thomas Delaney",
+    "only 6 league apps"
+   ],
+   [
+    "Pascal Groß",
+    "only 5 league apps"
+   ],
+   [
+    "Gregor Kobel",
+    "only 1 league apps"
+   ],
+   [
+    "Heurelho Gomes",
+    "only 9 league apps"
+   ],
+   [
+    "Michael Gregoritsch",
+    "only 0 league apps"
+   ],
+   [
+    "Jonas Hofmann",
+    "only 5 league apps"
+   ],
+   [
+    "Luis Advíncula",
+    "only 2 league apps"
+   ]
+  ],
+  "added": [
+   "Joelinton",
+   "Vladimír Coufal",
+   "Sandro Wagner",
+   "Tarik Elyounoussi",
+   "Ozan Kabak",
+   "Ermin Bičakčić",
+   "Andreas Beck",
+   "Håvard Nordtveit"
+  ]
+ },
+ "koln": {
+  "removed": [
+   [
+    "Tomoaki Makino",
+    "only 8 league apps"
+   ],
+   [
+    "Joshua Kennedy",
+    "only 4 league apps"
+   ],
+   [
+    "Ron-Robert Zieler",
+    "only 1 league apps"
+   ],
+   [
+    "Preben Elkjær",
+    "only 9 league apps"
+   ]
+  ],
+  "added": [
+   "Ellyes Skhiri",
+   "Pedro Geromel",
+   "Kevin Wimmer",
+   "Klaus Fischer"
+  ]
+ },
+ "mainz": {
+  "removed": [
+   [
+    "Ivan Klasnić",
+    "only 3 league apps"
+   ],
+   [
+    "Mario Gavranović",
+    "only 5 league apps"
+   ],
+   [
+    "Emil Kostadinov",
+    "only 4 league apps"
+   ],
+   [
+    "Eduardo Gonçalves de Oliveira",
+    "Wikidata label is wrong, real name Edu"
+   ]
+  ],
+  "added": [
+   "René Adler",
+   "Moussa Niakhaté",
+   "Edu",
+   "Yunus Mallı"
+  ]
+ },
+ "leipzig": {
+  "removed": [
+   [
+    "Ørjan Nyland",
+    "only 3 league apps"
+   ],
+   [
+    "Yan Diomandi",
+    "Wikidata label is wrong, real name Yan Diomande"
+   ],
+   [
+    "Ethan Ampadu",
+    "only 3 league apps"
+   ],
+   [
+    "Emile Smith Rowe",
+    "only 3 league apps"
+   ],
+   [
+    "Brian Brobbey",
+    "only 9 league apps"
+   ],
+   [
+    "Yvon Mvogo",
+    "only 5 league apps"
+   ],
+   [
+    "Abdou Diallo",
+    "only 8 league apps"
+   ],
+   [
+    "Kyriakos Papadopoulos",
+    "only 1 league apps"
+   ],
+   [
+    "Fábio Carvalho",
+    "only 9 league apps"
+   ],
+   [
+    "Marc Guiu Paz",
+    "Wikidata label is wrong, real name Marc Guiu"
+   ]
+  ],
+  "added": [
+   "Dominik Szoboszlai",
+   "Benjamin Šeško",
+   "Yan Diomande",
+   "Kevin Kampl",
+   "Bruma",
+   "Amadou Haidara",
+   "Diego Demme",
+   "Stefan Ilsanker",
+   "Oliver Burke",
+   "Mohamed Simakan"
+  ]
+ },
+ "stpauli": {
+  "removed": [
+   [
+    "Éric Maxim Choupo-Moting",
+    "no senior spell at the club"
+   ],
+   [
+    "Kazuo Ozaki",
+    "only 6 league apps"
+   ],
+   [
+    "Helmut Schön",
+    "only 3 league apps"
+   ],
+   [
+    "Émerson Luiz Firmino",
+    "Wikidata label is wrong, real name Émerson"
+   ],
+   [
+    "Armando Cooper",
+    "only 7 league apps"
+   ],
+   [
+    "Dimitris Diamantakos",
+    "Wikidata label is wrong, real name Dimitrios Diamantakos"
+   ],
+   [
+    "Rudolf Krčil",
+    "only 0 league apps"
+   ],
+   [
+    "Christian Maicon Hening",
+    "Wikidata label is wrong, real name Chris"
+   ]
+  ],
+  "added": [
+   "Leo Østigård",
+   "Émerson",
+   "Taichi Hara",
+   "Dimitrios Diamantakos",
+   "Chris",
+   "Mathias Rasmussen",
+   "Patrick Funk",
+   "Deniz Barış"
+  ]
+ },
+ "stuttgart": {
+  "removed": [
+   [
+    "Serhou Guirassy",
+    "50 apps, but less famous than the 50 chosen"
+   ],
+   [
+    "Thomas Berthold",
+    "191 apps, but less famous than the 50 chosen"
+   ]
+  ],
+  "added": [
+   "Serdar Tasci",
+   "Julian Green"
+  ]
+ },
+ "union": {
+  "removed": [
+   [
+    "Leonardo Bonucci",
+    "only 7 league apps"
+   ],
+   [
+    "Atsuto Uchida",
+    "only 2 league apps"
+   ],
+   [
+    "Loris Karius",
+    "only 4 league apps"
+   ],
+   [
+    "Michel Aebischer",
+    "only 8 league apps"
+   ],
+   [
+    "Émerson Luiz Firmino",
+    "Wikidata label is wrong, real name Émerson"
+   ],
+   [
+    "Mohamed Amsif",
+    "only 6 league apps"
+   ],
+   [
+    "Cedric Teuchert",
+    "30 apps, but less famous than the 50 chosen"
+   ],
+   [
+    "Marco Stiepermann",
+    "no senior spell at the club"
+   ]
+  ],
+  "added": [
+   "Joel Pohjanpalo",
+   "Robert Skov",
+   "Christian Gentner",
+   "Levin Öztunalı",
+   "Miloš Pantović",
+   "Tijani Belaïd",
+   "Adalbert Zafirov",
+   "Stephan Fürstner"
+  ]
+ },
+ "werder": {
+  "removed": [
+   [
+    "André Silva",
+    "only 7 league apps"
+   ],
+   [
+    "Aggelos Charisteas",
+    "Wikidata label is wrong, real name Angelos Charisteas"
+   ],
+   [
+    "Naby Keïta",
+    "only 5 league apps"
+   ],
+   [
+    "Simon Rolfes",
+    "only 0 league apps"
+   ],
+   [
+    "Diego Ribas da Cunha",
+    "Wikidata label is wrong, real name Diego"
+   ],
+   [
+    "Koen Casteels",
+    "only 6 league apps"
+   ]
+  ],
+  "added": [
+   "Angelos Charisteas",
+   "Diego",
+   "Tahith Chong",
+   "Naldo",
+   "Mladen Krstajić",
+   "Duško Tošić"
+  ]
+ },
+ "wolfsburg": {
+  "removed": [
+   [
+    "Yoshito Okubo",
+    "only 9 league apps"
+   ],
+   [
+    "Aliaksandr Hleb",
+    "Wikidata label is wrong, real name Alexander Hleb"
+   ],
+   [
+    "Joshua Kennedy",
+    "only 8 league apps"
+   ],
+   [
+    "Thomas Hitzlsperger",
+    "only 6 league apps"
+   ],
+   [
+    "Diego Ribas da Cunha",
+    "Wikidata label is wrong, real name Diego"
+   ],
+   [
+    "Václav Pilař",
+    "only 0 league apps"
+   ],
+   [
+    "Dušan Petković",
+    "only 4 league apps"
+   ],
+   [
+    "Sotiris Kyrgiakos",
+    "Wikidata label is wrong, real name Sotirios Kyrgiakos"
+   ],
+   [
+    "Alexandra Popp",
+    "no senior spell at the club"
+   ]
+  ],
+  "added": [
+   "Jakub Błaszczykowski",
+   "Diego",
+   "Salih Özcan",
+   "Micky van de Ven",
+   "Mike Hanke",
+   "Koo Ja-cheol",
+   "Koen Casteels",
+   "Borja Mayoral",
+   "Lovro Majer"
+  ]
+ },
+ "angers": {
+  "removed": [
+   [
+    "Anthony Lopez",
+    "not a footballer with a Wikidata spell at the club"
+   ],
+   [
+    "Cheikh Ndoye",
+    "Wikidata label is wrong, real name Cheikh N'Doye"
+   ],
+   [
+    "Norio Suzuki",
+    "only 8 league apps"
+   ],
+   [
+    "Mustafa El Hadaoui",
+    "Wikidata label is wrong, real name Mustafa El Haddaoui"
+   ],
+   [
+    "Alfred Aston",
+    "only 0 league apps"
+   ],
+   [
+    "Youcef Belaïli",
+    "only 1 league apps"
+   ]
+  ],
+  "added": [
+   "Anthony Lopes",
+   "Nabil Bentaleb",
+   "Cheikh N'Doye",
+   "Baptiste Santamaria",
+   "Mustafa El Haddaoui",
+   "Fahid Ben Khalfallah"
+  ]
+ },
+ "auxerre": {
+  "removed": [
+   [
+    "Mbaye Niang",
+    "Wikidata label is wrong, real name M'Baye Niang"
+   ],
+   [
+    "Mohamed Sissoko",
+    "only 0 league apps"
+   ],
+   [
+    "Aurélien Chedjou",
+    "only 4 league apps"
+   ],
+   [
+    "Hassan Yebda",
+    "only 0 league apps"
+   ],
+   [
+    "Guy Roux",
+    "only 0 league apps"
+   ]
+  ],
+  "added": [
+   "M'Baye Niang",
+   "Taribo West",
+   "Bruno Martini",
+   "Benjani Mwaruwari",
+   "Anthony Le Tallec"
+  ]
+ },
+ "brest": {
+  "removed": [
+   [
+    "Claude Makelélé",
+    "no senior spell at the club"
+   ],
+   [
+    "Loïc Rémy",
+    "only 0 league apps"
+   ],
+   [
+    "Moustapha Salifou",
+    "only 7 league apps"
+   ],
+   [
+    "Mouhamadou Diallo",
+    "Wikidata label is wrong, real name Habib Diallo"
+   ],
+   [
+    "Alex Thépot",
+    "no senior spell at the club"
+   ],
+   [
+    "Magaye Gueye",
+    "only 7 league apps"
+   ]
+  ],
+  "added": [
+   "Marco Bizot",
+   "Jean-Charles Castelletto",
+   "Habib Diallo",
+   "Kenny Lala",
+   "Haris Belkebla",
+   "Granddi Ngoyi"
+  ]
+ },
+ "lehavre": {
+  "removed": [
+   [
+    "Carlos Kameni",
+    "only 2 league apps"
+   ],
+   [
+    "Modeste Mbami",
+    "Wikidata label is wrong, real name Modeste M'bami"
+   ],
+   [
+    "Nicolas Douchez",
+    "only 0 league apps"
+   ],
+   [
+    "Johnny Placide",
+    "Wikidata label is wrong, real name Johny Placide"
+   ],
+   [
+    "Ahmed Hassan Mahgoub",
+    "Wikidata label is wrong, real name Ahmed Hassan"
+   ],
+   [
+    "Jean Armel Kana Biyik",
+    "Wikidata label is wrong, real name Jean-Armel Kana-Biyik"
+   ],
+   [
+    "Raymond Kaelbel",
+    "28 apps, but less famous than the 50 chosen"
+   ],
+   [
+    "Ardian Kozniku",
+    "30 apps, but less famous than the 50 chosen"
+   ],
+   [
+    "Paul Pogba",
+    "not a footballer with a Wikidata spell at the club"
+   ]
+  ],
+  "added": [
+   "Terence Kongolo",
+   "Fodé Ballo-Touré",
+   "Mbwana Samatta",
+   "Johny Placide",
+   "Ahmed Hassan",
+   "Jean-Armel Kana-Biyik",
+   "Didier Digard",
+   "Patrice Garande",
+   "Ladislav Vízek"
+  ]
+ },
+ "lens": {
+  "removed": [
+   [
+    "Jean-Clair Todibo",
+    "only 5 league apps"
+   ],
+   [
+    "Adel Taarabt",
+    "only 1 league apps"
+   ],
+   [
+    "Michał Skóraś",
+    "only 8 league apps"
+   ],
+   [
+    "Jussiê Ferreira Vieira",
+    "Wikidata label is wrong, real name Jussiê"
+   ],
+   [
+    "Bonaventure Kalou",
+    "only 4 league apps"
+   ],
+   [
+    "Benjamin Moukandjo",
+    "only 4 league apps"
+   ],
+   [
+    "Adam Buksa",
+    "only 9 league apps"
+   ]
+  ],
+  "added": [
+   "Gaël Kakuta",
+   "Allan Saint-Maximin",
+   "Seko Fofana",
+   "Malang Sarr",
+   "Patrick Berg",
+   "Jussiê",
+   "Wilson Oruma"
+  ]
+ },
+ "lille": {
+  "removed": [
+   [
+    "Samuel Umtiti",
+    "only 6 league apps"
+   ],
+   [
+    "Ayase Ueda",
+    "only 5 league apps"
+   ],
+   [
+    "Florian Thauvin",
+    "only 0 league apps"
+   ],
+   [
+    "Aliou Cissé",
+    "only 6 league apps"
+   ]
+  ],
+  "added": [
+   "Rémy Cabella",
    "Serhou Guirassy",
-   "Thomas Berthold"
+   "Nabil Bentaleb",
+   "Aïssa Mandi"
+  ]
+ },
+ "lorient": {
+  "removed": [
+   [
+    "Medhi Benatia",
+    "only 0 league apps"
+   ],
+   [
+    "Djamel Mesbah",
+    "only 0 league apps"
+   ],
+   [
+    "Ryan Mason",
+    "only 4 league apps"
+   ],
+   [
+    "Mohammed Abu",
+    "only 7 league apps"
+   ],
+   [
+    "Didier Ibrahim Ndong",
+    "Wikidata label is wrong, real name Didier Ndong"
+   ],
+   [
+    "Vincent Le Goff",
+    "303 apps, but less famous than the 50 chosen"
+   ]
+  ],
+  "added": [
+   "Vito Mannone",
+   "Didier Ndong",
+   "Terem Moffi",
+   "Rafik Saïfi",
+   "Lamine Koné",
+   "Denis Bouanga"
+  ]
+ },
+ "lyon": {
+  "removed": [
+   [
+    "Anthony Martial",
+    "only 3 league apps"
+   ],
+   [
+    "Rafael Pereira da Silva",
+    "Wikidata label is wrong, real name Rafael"
+   ],
+   [
+    "Valentín morón",
+    "not a footballer with a Wikidata spell at the club"
+   ],
+   [
+    "Wilfried Zaha",
+    "only 4 league apps"
+   ],
+   [
+    "Keito Nakamura",
+    "only 8 league apps"
+   ],
+   [
+    "Sonny Anderson",
+    "110 apps, but less famous than the 50 chosen"
+   ]
+  ],
+  "added": [
+   "Rafael",
+   "Lucas Paquetá",
+   "Jean Tigana",
+   "Georges Mikautadze",
+   "Nicolas Nkoulou",
+   "Islam Slimani"
+  ]
+ },
+ "marseille": {
+  "removed": [
+   [
+    "Koji Nakata",
+    "only 9 league apps"
+   ],
+   [
+    "Paulo Futre",
+    "only 8 league apps"
+   ],
+   [
+    "Medhi Benatia",
+    "only 0 league apps"
+   ],
+   [
+    "Seydou Keita",
+    "only 6 league apps"
+   ],
+   [
+    "Abou Diaby",
+    "only 5 league apps"
+   ],
+   [
+    "Chris Waddle",
+    "107 apps, but less famous than the 50 chosen"
+   ]
+  ],
+  "added": [
+   "Eric Cantona",
+   "Mauricio Isla",
+   "Basile Boli",
+   "Lassana Diarra",
+   "Gerónimo Rulli",
+   "Florian Thauvin"
+  ]
+ },
+ "metz": {
+  "removed": [
+   [
+    "Oguchi Onyewu",
+    "only 3 league apps"
+   ],
+   [
+    "Bernard Lama",
+    "only 0 league apps"
+   ],
+   [
+    "Igor Jovićević",
+    "only 0 league apps"
+   ],
+   [
+    "Fakhreddine Ben Youssef",
+    "only 8 league apps"
+   ],
+   [
+    "Mamadou Niang Babacar Ndiaye",
+    "Wikidata label is wrong, real name Mamadou Niang"
+   ],
+   [
+    "Wim Suurbier",
+    "24 apps, but less famous than the 50 chosen"
+   ]
+  ],
+  "added": [
+   "Benjamin Stambouli",
+   "Fodé Ballo-Touré",
+   "John Boye",
+   "Jemerson",
+   "Mamadou Niang",
+   "Jacques Songo'o"
+  ]
+ },
+ "monaco": {
+  "removed": [
+   [
+    "Paul Pogba",
+    "only 6 league apps"
+   ],
+   [
+    "Sergio Romero",
+    "only 9 league apps"
+   ],
+   [
+    "Rafael Márquez El piojo",
+    "not a footballer with a Wikidata spell at the club"
+   ],
+   [
+    "Maarten Stekelenburg",
+    "only 1 league apps"
+   ],
+   [
+    "Christian Vieri",
+    "only 7 league apps"
+   ],
+   [
+    "Eiður Guðjohnsen",
+    "only 9 league apps"
+   ]
+  ],
+  "added": [
+   "Rafael Márquez",
+   "Stevan Jovetić",
+   "Oliver Bierhoff",
+   "Thomas Lemar",
+   "Nacer Chadli",
+   "Jan Koller"
+  ]
+ },
+ "nantes": {
+  "removed": [
+   [
+    "Anthony Lopez",
+    "not a footballer with a Wikidata spell at the club"
+   ],
+   [
+    "Emerse Faé",
+    "106 apps, but less famous than the 50 chosen"
+   ],
+   [
+    "Filip Đorđević",
+    "181 apps, but less famous than the 50 chosen"
+   ],
+   [
+    "Julio César Cáceres",
+    "12 apps, but less famous than the 50 chosen"
+   ]
+  ],
+  "added": [
+   "Anthony Lopes",
+   "Rémy Cabella",
+   "Rene Krhin",
+   "Eray Cömert"
+  ]
+ },
+ "nice": {
+  "removed": [
+   [
+    "Wesley Sneijder",
+    "only 5 league apps"
+   ],
+   [
+    "Axel Witsel",
+    "only 6 league apps"
+   ],
+   [
+    "Salvatore Sirigu",
+    "only 0 league apps"
+   ],
+   [
+    "Ricardo Zamora",
+    "only 9 league apps"
+   ],
+   [
+    "David Ginola",
+    "no senior spell at the club"
+   ],
+   [
+    "Moussa Wagué",
+    "only 5 league apps"
+   ],
+   [
+    "Jean Seri",
+    "Wikidata label is wrong, real name Jean Michaël Seri"
+   ],
+   [
+    "Marco Simone",
+    "only 7 league apps"
+   ]
+  ],
+  "added": [
+   "Younès Belhanda",
+   "Jean Michaël Seri",
+   "Rony Lopes",
+   "Bruno Metsu",
+   "Darío Cvitanich",
+   "Roger Piantoni",
+   "Morgan Sanson",
+   "Timothée Kolodziejczak"
+  ]
+ },
+ "parisfc": {
+  "removed": [
+   [
+    "Dragoslav Šekularac",
+    "only 9 league apps"
+   ],
+   [
+    "Mordechai Spiegler",
+    "no senior spell at the club"
+   ],
+   [
+    "Hamary Traoré",
+    "Wikidata label is wrong, real name Hamari Traoré"
+   ],
+   [
+    "Bakari Koné",
+    "only 7 league apps"
+   ],
+   [
+    "Nicolas Douchez",
+    "no senior spell at the club"
+   ],
+   [
+    "Didier Ovono",
+    "only 7 league apps"
+   ],
+   [
+    "Mickaël Madar",
+    "no senior spell at the club"
+   ],
+   [
+    "Philippe Mahut",
+    "no senior spell at the club"
+   ],
+   [
+    "Zbigniew Gut",
+    "only 0 league apps"
+   ],
+   [
+    "Pius Ndiefi",
+    "Wikidata label is wrong, real name Pius N'Diefi"
+   ],
+   [
+    "Vincent Koziello",
+    "only 6 league apps"
+   ],
+   [
+    "Kacem Slimani",
+    "only 0 league apps"
+   ],
+   [
+    "Halim Benmabrouk",
+    "no senior spell at the club"
+   ],
+   [
+    "Pierre Lechantre",
+    "only 0 league apps"
+   ],
+   [
+    "Francis Smerecki",
+    "only 0 league apps"
+   ],
+   [
+    "Andrea Blede",
+    "not a footballer with a Wikidata spell at the club"
+   ],
+   [
+    "Jean-Paul Rostagni",
+    "no football infobox (not a footballer)"
+   ],
+   [
+    "Henryk Maculewicz",
+    "only 0 league apps"
+   ],
+   [
+    "Eugène Ekéké",
+    "no senior spell at the club"
+   ],
+   [
+    "Zakaria Alaoui",
+    "no senior spell at the club"
+   ]
+  ],
+  "added": [
+   "Moses Simon",
+   "Hamari Traoré",
+   "Pius N'Diefi",
+   "Gilles Cioni",
+   "Julian Palmieri",
+   "Cheikh N'Diaye",
+   "Maxime Barthelmé",
+   "Cheick Fantamady Diarra",
+   "Arnaud Souquet",
+   "Georges Mouyémé",
+   "Bocundji Cá",
+   "Lamine Diaby-Fadiga",
+   "Stéphane N'Guéma",
+   "Anthony Weber",
+   "Thomas Gamiette",
+   "Mouritala Ogunbiyi",
+   "Catilina Aubameyang",
+   "David Pollet",
+   "Thomas Delaine",
+   "Demba Camara"
+  ]
+ },
+ "psg": {
+  "removed": [
+   [
+    "Daniel Alves",
+    "Wikidata label is wrong, real name Dani Alves"
+   ],
+   [
+    "Kingsley Coman",
+    "only 3 league apps"
+   ],
+   [
+    "Bixente Lizarazu",
+    "no senior spell at the club"
+   ],
+   [
+    "Raí",
+    "147 apps, but less famous than the 50 chosen"
+   ],
+   [
+    "Pauleta",
+    "168 apps, but less famous than the 50 chosen"
+   ]
+  ],
+  "added": [
+   "Sergio Ramos",
+   "Dani Alves",
+   "Nuno Mendes",
+   "Bradley Barcola",
+   "Ezequiel Lavezzi"
+  ]
+ },
+ "rennes": {
+  "removed": [
+   [
+    "Junichi Inamoto",
+    "only 5 league apps"
+   ],
+   [
+    "Emerson Sheik",
+    "only 3 league apps"
+   ],
+   [
+    "Mbaye Niang",
+    "Wikidata label is wrong, real name M'Baye Niang"
+   ],
+   [
+    "Kyogo Furuhashi",
+    "only 6 league apps"
+   ]
+  ],
+  "added": [
+   "M'Baye Niang",
+   "Yacine Brahimi",
+   "Amine Gouiri",
+   "Leo Østigård"
+  ]
+ },
+ "strasbourg": {
+  "removed": [
+   [
+    "Edvaldo Oliveira Chaves",
+    "Wikidata label is wrong, real name Pita"
+   ],
+   [
+    "Julio César Enciso",
+    "Wikidata label is wrong, real name Julio Enciso"
+   ],
+   [
+    "Ernst Wilimowski",
+    "no senior spell at the club"
+   ],
+   [
+    "Henri Camara",
+    "only 0 league apps"
+   ],
+   [
+    "Rémy Vercoutre",
+    "only 5 league apps"
+   ],
+   [
+    "Mamadou Niang Babacar Ndiaye",
+    "Wikidata label is wrong, real name Mamadou Niang"
+   ],
+   [
+    "Rodrigo Lacerda Ramos",
+    "Wikidata label is wrong, real name Rodrigo"
+   ],
+   [
+    "Pape Thiaw",
+    "only 9 league apps"
+   ]
+  ],
+  "added": [
+   "Julio Enciso",
+   "Stefan Mitrović",
+   "Abdul Majeed Waris",
+   "Mamadou Niang",
+   "Rodrigo",
+   "Mikael Dorsin",
+   "Jeff Strasser",
+   "Dominique Dropsy"
+  ]
+ },
+ "toulouse": {
+  "removed": [
+   [
+    "Stéphane Mbia",
+    "only 5 league apps"
+   ],
+   [
+    "Lovre Kalinić",
+    "only 4 league apps"
+   ],
+   [
+    "Dodi Lukebakio",
+    "only 5 league apps"
+   ],
+   [
+    "François Clerc",
+    "only 7 league apps"
+   ],
+   [
+    "Colin Kâzım-Richards",
+    "Wikidata label is wrong, real name Colin Kazim-Richards"
+   ],
+   [
+    "Kévin Constant",
+    "only 4 league apps"
+   ],
+   [
+    "Daniel Congré",
+    "201 apps, but less famous than the 50 chosen"
+   ]
+  ],
+  "added": [
+   "Issa Diop",
+   "Colin Kazim-Richards",
+   "Max Gradel",
+   "Ado Onaiwu",
+   "Nicolas Douchez",
+   "Daniel Braaten",
+   "Emmanuel Rivière"
   ]
  }
 }
