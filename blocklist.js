@@ -28,3 +28,14 @@ window.BLOCKED_PLAYERS = [
   "Benjamin Mendy",     // charged with rape and sexual assault, acquitted 2022-23; removed at Matt's call
   "Julio Iglesias",     // former Real Madrid youth keeper; accused 2026 of sexual assault by former employees, prosecutors investigating
 ];
+
+// Players Matt has reviewed and chosen to keep (2026-12-10), so the weekly checker
+// (scripts/check-players.mjs) doesn't keep flagging them. Accused but acquitted or not charged,
+// or convicted of offences that aren't this kind.
+window.KEPT_PLAYERS = [
+  "Cristiano Ronaldo", "Kylian Mbappé", "Neymar", "Dani Alves", "Daniel Alves", "Gylfi Sigurðsson",
+  "Yves Bissouma", "Antony dos Santos", "Mauro Icardi", "Christian Cueva", "Kolbeinn Sigþórsson",
+  "Franck Ribéry", "Diego Maradona", "George Best", "Karim Benzema", "Jonathan Woodgate",
+  "Duncan Ferguson", "Nicklas Bendtner", "Troy Deeney", "Vinnie Jones", "Lee Hughes", "Edmundo",
+  "Kurt Zouma",
+];

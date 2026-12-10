@@ -31,3 +31,20 @@ test("the game, the service worker and both Wikidata scripts use the blocklist",
   assert.match(read("sw.js"), /"blocklist.js"/);
   for (const f of ["scripts/fetch-club-packs.mjs", "scripts/fetch-wikidata.mjs"]) assert.match(read(f), /blocklist\.js/, f);
 });
+
+test("the weekly check's findings are added to the blocklist, with the evidence as a comment", async () => {
+  const { addToBlocklist } = await import("../scripts/apply-player-check.mjs");
+  const src = readFileSync(path.join(ROOT, "blocklist.js"), "utf8");
+  const out = addToBlocklist(src, [{ name: "Test Player", packs: ["x"],
+    evidence: ["Wikidata Q1: convicted of rape (https://www.wikidata.org/wiki/Q1)"] }]);
+  const c = { window: {} }; vm.createContext(c); vm.runInContext(out, c);
+  assert.ok(c.window.BLOCKED_PLAYERS.includes("Test Player"));
+  assert.equal(c.window.BLOCKED_PLAYERS.length, BLOCKED_PLAYERS.length + 1);
+  assert.match(out, /"Test Player", \/\/ weekly check: Wikidata Q1: convicted of rape - confirm/);
+  assert.ok(c.window.KEPT_PLAYERS.length > 0);
+});
+
+test("nobody is both blocked and kept", () => {
+  const kept = new Set(ctx.window.KEPT_PLAYERS.map(key));
+  assert.deepEqual([...BLOCKED_PLAYERS.filter((n) => kept.has(key(n)))], []);
+});
