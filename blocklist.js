@@ -34,7 +34,7 @@ window.BLOCKED_PLAYERS = [
 // or convicted of offences that aren't this kind.
 window.KEPT_PLAYERS = [
   "Cristiano Ronaldo", "Kylian Mbappé", "Neymar", "Dani Alves", "Daniel Alves", "Gylfi Sigurðsson",
-  "Yves Bissouma", "Antony dos Santos", "Mauro Icardi", "Christian Cueva", "Kolbeinn Sigþórsson",
+  "Yves Bissouma", "Antony dos Santos", "Antony", "Mauro Icardi", "Christian Cueva", "Kolbeinn Sigþórsson",
   "Franck Ribéry", "Diego Maradona", "George Best", "Karim Benzema", "Jonathan Woodgate",
   "Duncan Ferguson", "Nicklas Bendtner", "Troy Deeney", "Vinnie Jones", "Lee Hughes", "Edmundo",
   "Kurt Zouma",
