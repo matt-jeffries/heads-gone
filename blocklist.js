@@ -1,7 +1,7 @@
 // Players we never show in Head's Gone, whatever pack or data source they come from.
 // The bar: convicted of, charged with, or publicly admitted serious offences against people,
 // such as sexual offences, offences involving children, and domestic violence. Not driving
-// offences, on-pitch incidents or cases that ended in an acquittal.
+// offences or on-pitch incidents. Acquittals stay in unless Matt decides otherwise case by case.
 // Used three ways: the game filters every pack with it at start-up, the Wikidata scripts drop these
 // names when they rebuild club-packs.js and wikidata-categories.js, and tests/blocklist.test.mjs
 // fails if any of them is back in the data. Matching ignores case and accents.
@@ -24,5 +24,7 @@ window.BLOCKED_PLAYERS = [
   "Lucas Hernández",
   "Stan Collymore",     // publicly admitted assaulting his then-partner, 1998
   "Paul Gascoigne",     // publicly admitted assaulting his then-wife, 1996
+  "Ched Evans",         // convicted 2012 of rape; quashed and acquitted at retrial 2016, removed at Matt's call
+  "Benjamin Mendy",     // charged with rape and sexual assault, acquitted 2022-23; removed at Matt's call
   "Julio Iglesias",     // former Real Madrid youth keeper; accused 2026 of sexual assault by former employees, prosecutors investigating
 ];
