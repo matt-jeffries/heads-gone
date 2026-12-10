@@ -1,0 +1,38 @@
+name: Weekly player check
+# Looks for players in any pack with a recorded conviction or charge for a serious offence
+# (scripts/check-players.mjs). If it finds any, it opens a PR adding them to blocklist.js:
+# merging that PR removes them from the game. If Actions can't open PRs here, it opens an issue.
+on:
+  schedule:
+    - cron: "0 7 * * 1" # Mondays 07:00 UTC
+  workflow_dispatch:
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4.3.1
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with: { node-version: 20 }
+      - run: node scripts/check-players.mjs
+      - name: Open a PR (or an issue) for anything found
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ ! -s scripts/player-check.md ]; then echo "Nothing new found."; exit 0; fi
+          TITLE="Player check: remove $(node -p 'require("./scripts/player-check.json").map(p=>p.name).join(", ")')"
+          node scripts/apply-player-check.mjs
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -B player-check
+          git add blocklist.js
+          git commit -m "$TITLE"
+          git push -f origin player-check
+          if [ -n "$(gh pr list --head player-check --state open --json number --jq '.[].number')" ]; then
+            gh pr edit player-check --title "$TITLE" --body-file scripts/player-check.md
+          elif ! gh pr create --head player-check --base main --title "$TITLE" --body-file scripts/player-check.md; then
+            gh issue create --title "$TITLE" --body-file scripts/player-check.md
+          fi
