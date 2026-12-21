@@ -27,6 +27,17 @@ window.BLOCKED_PLAYERS = [
   "Ched Evans",         // convicted 2012 of rape; quashed and acquitted at retrial 2016, removed at Matt's call
   "Benjamin Mendy",     // charged with rape and sexual assault, acquitted 2022-23; removed at Matt's call
   "Julio Iglesias",     // former Real Madrid youth keeper; accused 2026 of sexual assault by former employees, prosecutors investigating
+  "Adam Hammill", // weekly check: Wikipedia category "English people convicted of assault" - confirm before merging
+  "Ally McCoist", // weekly check: Wikipedia category "Scottish people convicted of assault" - confirm before merging
+  "Chris Killen", // weekly check: Wikipedia category "People convicted of sexual assault" - confirm before merging
+  "Eric Cantona", // weekly check: Wikipedia category "People convicted of assault" - confirm before merging
+  "Jason Puncheon", // weekly check: Wikipedia category "English people convicted of assault" - confirm before merging
+  "Jordan Robertson", // weekly check: Wikipedia category "People convicted of vehicular homicide" - confirm before merging
+  "Kerry Dixon", // weekly check: Wikipedia category "English people convicted of assault" - confirm before merging
+  "Lucas Akins", // weekly check: Wikipedia category "People convicted of vehicular homicide" - confirm before merging
+  "Neil Shipperley", // weekly check: Wikipedia category "English sex offenders" - confirm before merging
+  "Patrick Kluivert", // weekly check: Wikipedia category "People convicted of vehicular homicide" - confirm before merging
+  "Ryan Crowther", // weekly check: Wikipedia category "English people convicted of assault" - confirm before merging
 ];
 
 // Players Matt has reviewed and chosen to keep (2026-12-10), so the weekly checker
